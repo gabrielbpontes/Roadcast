@@ -1,278 +1,530 @@
-# Roadcast 🚦
 
-### Previsão de Ocorrência de Sinistros em Rodovias Federais Brasileiras com Técnicas de Machine Learning
+# Roadcast
 
-O **Roadcast** é um projeto desenvolvido como parte do Trabalho de Conclusão de Curso (TCC) da graduação em Ciência de Dados para Negócios da Universidade Federal da Paraíba (UFPB).
+**Previsão de Ocorrência de Sinistros em Rodovias Federais Brasileiras com Técnicas de Machine Learning**
 
-A pesquisa investiga a aplicação de técnicas de *Machine Learning* na previsão da ocorrência diária de sinistros de trânsito em rodovias federais brasileiras, utilizando dados históricos disponibilizados pela Polícia Rodoviária Federal (PRF).
+![Python](https://img.shields.io/badge/Python-3.11.2-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?logo=pandas)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-Classification-006600)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
-## 🎓 Sobre o Projeto
+## Sobre o projeto
 
-Os sinistros de trânsito representam um importante desafio para a segurança viária, tornando relevante o desenvolvimento de abordagens analíticas capazes de identificar padrões associados à sua ocorrência.
+O Roadcast é um projeto de pesquisa desenvolvido como Trabalho de Conclusão de Curso (TCC) do Bacharelado em Ciência de Dados para Negócios da Universidade Federal da Paraíba (UFPB).
 
-Nesse contexto, o Roadcast investiga a capacidade de modelos preditivos de estimar a ocorrência de sinistros a partir de informações históricas e temporais.
+O projeto investiga a capacidade de modelos de Machine Learning de prever a ocorrência diária de sinistros registrados em rodovias federais brasileiras, utilizando dados históricos disponibilizados pela Polícia Rodoviária Federal (PRF).
 
-O problema foi estruturado como uma tarefa de **classificação binária**, na qual cada observação representa uma combinação de Unidade Federativa (UF), Rodovia Federal (BR) e dia.
+O problema é estruturado como uma tarefa de classificação binária, cuja unidade de análise corresponde à combinação entre unidade federativa, rodovia federal e dia (UF × BR × dia).
 
-A variável-alvo possui duas classes:
+Além do desempenho preditivo, o estudo investiga a contribuição dos atributos, a calibração das probabilidades, a heterogeneidade entre rodovias e as limitações da previsão temporal.
 
-- **Classe 1 — Ocorrência:** registro de pelo menos um sinistro na combinação UF × BR durante o dia analisado.
-- **Classe 0 — Não ocorrência registrada:** ausência de registros de sinistros na combinação UF × BR durante o dia analisado.
+## Objetivos
 
-A unidade de análise adotada é, portanto, **UF × BR × dia**.
+- Construir uma base de dados histórica consolidada e estruturada para modelagem preditiva.
+- Estimar a probabilidade diária de ocorrência de pelo menos um sinistro registrado por combinação UF × BR.
+- Comparar modelos de Machine Learning com um baseline histórico.
+- Avaliar o desempenho dos modelos em diferentes perfis de frequência de sinistros.
+- Investigar a importância, a redundância e a contribuição preditiva dos atributos.
+- Disponibilizar um pipeline experimental documentado e reproduzível.
 
-O estudo busca avaliar o desempenho de diferentes abordagens preditivas, investigar a contribuição dos atributos utilizados e compreender as limitações dos modelos em diferentes contextos de frequência de sinistros.
+## Dados
 
-O projeto não pretende prever a localização exata, a gravidade ou a quantidade de sinistros, mas estimar a probabilidade de ocorrência de pelo menos um registro diário na unidade espacial considerada.
+Os dados utilizados são provenientes do portal de Dados Abertos da Polícia Rodoviária Federal, na modalidade de registros agrupados por ocorrência.
 
-## 🎯 Objetivos
+**Fonte:** [Dados Abertos da PRF](https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf)
 
-### Objetivo geral
+### Caracterização da base
 
-Investigar a aplicação de técnicas de *Machine Learning* na previsão da ocorrência diária de sinistros de trânsito em rodovias federais brasileiras, a partir de dados históricos da Polícia Rodoviária Federal.
-
-### Objetivos específicos
-
-- Obter, consolidar e preparar dados históricos de sinistros de trânsito registrados pela PRF.
-- Investigar a distribuição temporal e espacial dos registros e sua adequação ao problema preditivo.
-- Construir uma base analítica diária contemplando períodos com e sem sinistros registrados.
-- Desenvolver atributos temporais e históricos, respeitando a disponibilidade das informações anteriores ao dia previsto.
-- Implementar e comparar diferentes abordagens de classificação binária.
-- Avaliar o desempenho preditivo utilizando métricas apropriadas e divisão cronológica dos dados.
-- Investigar a importância dos atributos e as diferenças de desempenho entre rodovias.
-- Analisar as limitações dos modelos e possíveis estratégias de melhoria.
-
-## 📊 Fontes de Dados
-
-A principal fonte de dados do Roadcast é a base pública de sinistros da **Polícia Rodoviária Federal (PRF)**, na modalidade de registros agrupados por ocorrência.
-
-Foram utilizados dados referentes ao período de **2017 a 2025**, inicialmente consolidados em uma base com **632.713 registros de sinistros**.
-
-Após os procedimentos de preparação, foi construída uma base diária com as seguintes características:
-
-| Característica | Quantidade |
+| Indicador | Valor |
 |---|---:|
-| Combinações UF × BR | 230 |
+| Período dos dados originais | 2017–2025 |
+| Registros consolidados | 632.713 |
 | Período de modelagem | 2018–2025 |
-| Observações diárias | 672.060 |
-| Dias com sinistros registrados | 228.575 (34,01%) |
-| Dias sem sinistros registrados | 443.485 (65,99%) |
+| Combinações UF × BR | 230 |
+| Dias analisados | 2.922 |
+| Observações do painel diário | 672.060 |
+| Observações positivas | 228.575 |
+| Observações negativas | 443.485 |
+| Proporção da classe positiva | 34,01% |
+| Atributos preditivos originais | 19 |
 
-As 230 combinações UF × BR foram definidas com base nas unidades observadas em 2017, utilizado também para fornecer informações históricas necessárias à construção dos atributos iniciais.
+Os registros de 2017 são utilizados para definir o universo de rodovias elegíveis e inicializar os atributos históricos necessários à modelagem a partir de janeiro de 2018.
 
-A ausência de registros em determinada combinação UF × BR e dia é interpretada como ausência de sinistros **registrados na base utilizada**, não constituindo necessariamente uma confirmação de que nenhum evento ocorreu.
+### Variável-alvo
 
-**Fontes oficiais:**
+A variável `ocorreu_sinistro` representa:
 
-- [Dados Abertos da PRF](https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf)
-- [Dicionário de Acidentes da PRF](https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dicionario-acidentes)
+- **1:** pelo menos um sinistro registrado pela PRF naquela combinação UF × BR durante o dia.
+- **0:** nenhum sinistro registrado pela PRF naquela combinação durante o dia.
 
-## 🧪 Metodologia
+A ausência de registros não implica necessariamente a ausência real de sinistros.
 
-O desenvolvimento experimental foi organizado nas seguintes etapas:
+## Metodologia
 
-1. **Aquisição e consolidação dos dados:** integração dos arquivos anuais da PRF, padronização de campos e análise de consistência.
-2. **Análise exploratória:** investigação da distribuição dos registros, das características das rodovias e da qualidade das informações disponíveis.
-3. **Construção da base analítica:** definição das combinações UF × BR e criação de um painel diário com a variável-alvo binária.
-4. **Engenharia de atributos:** construção de variáveis temporais e históricas utilizando informações disponíveis antes do dia previsto.
-5. **Desenvolvimento dos modelos:** implementação de abordagens de referência e algoritmos de classificação.
-6. **Avaliação temporal:** treinamento, validação, escolha de limiares e avaliação em períodos cronologicamente posteriores.
-7. **Interpretação dos resultados:** análise das métricas, importância dos atributos e desempenho por rodovia.
-8. **Experimento complementar:** investigação de limiares adaptativos para rodovias com diferentes frequências históricas de sinistros.
+O pipeline experimental contempla as seguintes etapas:
+
+```mermaid
+flowchart TD
+    A[Dados abertos da PRF] --> B[Consolidação dos arquivos anuais]
+    B --> C[Validação e padronização]
+    C --> D[Construção do painel diário]
+    D --> E[Engenharia de atributos]
+    E --> F[Divisão temporal]
+    F --> G[Treinamento dos modelos]
+    G --> H[Otimização dos limiares]
+    H --> I[Avaliação preditiva]
+    I --> J[Experimentos complementares]
+    J --> K[Análise e discussão dos resultados]
+```
 
 ### Engenharia de atributos
 
-Os modelos utilizam informações relacionadas a:
+A configuração completa utiliza 19 atributos, organizados em cinco grupos.
 
-- Unidade Federativa e rodovia federal;
-- Ano, mês, dia da semana, dia do ano e trimestre;
-- Indicadores de finais de semana e feriados nacionais;
-- Quantidade de sinistros registrados nos últimos 7, 14 e 30 dias;
-- Quantidade de dias com sinistros registrados nessas mesmas janelas;
-- Indicadores de ocorrência em dias anteriores.
+| Grupo | Quantidade | Atributos |
+|---|---:|---|
+| Identificação espacial | 2 | UF e BR |
+| Calendário | 7 | Ano, mês, dia da semana, dia do ano, fim de semana, trimestre e feriado nacional |
+| Contagem histórica | 3 | Quantidade de sinistros nos últimos 7, 14 e 30 dias |
+| Frequência histórica | 3 | Quantidade de dias com sinistros nos últimos 7, 14 e 30 dias |
+| Defasagens temporais | 4 | Ocorrência de sinistros em 1, 7, 14 e 30 dias anteriores |
 
-Os atributos históricos foram construídos utilizando informações anteriores ao dia previsto, com o objetivo de evitar vazamento temporal de informações.
+Os atributos históricos são construídos por meio de janelas móveis e defasagens temporais, considerando exclusivamente registros anteriores ao dia previsto.
 
-### Modelos avaliados
-
-Foram implementadas três abordagens:
-
-| Modelo | Descrição |
-|---|---|
-| Baseline histórico | Estimativa baseada na proporção de dias com sinistros registrados nos últimos 30 dias |
-| Regressão Logística | Modelo linear de classificação utilizado como referência |
-| XGBoost | Algoritmo de *gradient boosting* baseado em árvores de decisão |
+As variáveis categóricas são transformadas por One-Hot Encoding. Na Regressão Logística, os atributos numéricos também são padronizados.
 
 ### Divisão temporal
 
-Para respeitar a natureza temporal do problema, foi adotada uma divisão cronológica:
+A separação dos dados respeita a ordem cronológica das observações.
 
 | Conjunto | Período | Observações |
 |---|---|---:|
+| Inicialização histórica | 2017 | — |
 | Treinamento | 2018–2023 | 503.930 |
 | Validação | 2024 | 84.180 |
 | Teste | 2025 | 83.950 |
 
-O conjunto de treinamento foi utilizado para ajustar os modelos, enquanto a validação permitiu comparar abordagens e selecionar os limiares de classificação.
+Os modelos são ajustados no conjunto de treinamento. O conjunto de validação é utilizado para selecionar os limiares de classificação, enquanto o conjunto de teste é destinado à avaliação temporal posterior.
 
-O conjunto de teste de 2025 foi utilizado na avaliação final dos modelos originais.
+## Modelos preditivos
 
-### Métricas de avaliação
+### Baseline histórico de 30 dias
 
-Foram consideradas as seguintes métricas:
+Estima a probabilidade de ocorrência a partir da proporção de dias com registros de sinistros nos 30 dias anteriores.
 
-- Average Precision (AP);
-- ROC-AUC;
-- Precisão (*precision*);
-- Revocação (*recall*);
-- F1-score;
-- F2-score;
-- Matriz de confusão.
+O baseline constitui uma referência para avaliar os ganhos proporcionados pelos modelos de Machine Learning.
 
-A Average Precision foi calculada utilizando a implementação `average_precision_score` do Scikit-learn.
+### Regressão Logística
 
-O **F2-score** foi utilizado como critério para selecionar os limiares de classificação, atribuindo maior importância à revocação, considerando o interesse em reduzir a quantidade de dias com sinistros não identificados.
+Modelo de classificação probabilística utilizado como referência de aprendizado supervisionado, com regularização L2 e possibilidade de interpretação dos coeficientes estimados.
 
-## 📈 Resultados
+### XGBoost
 
-Os resultados obtidos no conjunto de teste de **2025** foram:
+Modelo baseado em Gradient Boosting de árvores de decisão, utilizado para investigar relações não lineares e interações entre os atributos preditivos.
 
-| Modelo | AP | ROC-AUC | Precisão | Revocação | F1-score | F2-score |
-|---|---:|---:|---:|---:|---:|---:|
-| Baseline histórico | 0,8121 | 0,8789 | 52,62% | **92,61%** | 0,6711 | 0,8039 |
-| Regressão Logística | 0,8261 | 0,8812 | 53,59% | 92,60% | 0,6789 | **0,8083** |
-| XGBoost | **0,8285** | **0,8833** | **53,97%** | 92,25% | **0,6810** | 0,8079 |
+Principais hiperparâmetros:
 
-O XGBoost apresentou os maiores valores de Average Precision, ROC-AUC, precisão e F1-score.
-
-A Regressão Logística obteve o maior F2-score, embora a diferença em relação ao XGBoost tenha sido pequena.
-
-O baseline histórico também apresentou desempenho competitivo, evidenciando a relevância das informações sobre ocorrências anteriores.
-
-### Resultados do XGBoost
-
-O XGBoost foi mantido como principal referência para as análises detalhadas, utilizando o limiar de classificação de **0,17**, selecionado na validação de 2024.
-
-No conjunto de teste de 2025, foram obtidos:
-
-| Resultado | Quantidade |
+| Parâmetro | Valor |
 |---|---:|
-| Verdadeiros positivos | 26.985 |
-| Falsos positivos | 23.011 |
-| Falsos negativos | 2.267 |
-| Verdadeiros negativos | 31.687 |
+| `n_estimators` | 300 |
+| `max_depth` | 4 |
+| `learning_rate` | 0.05 |
+| `subsample` | 0.8 |
+| `colsample_bytree` | 0.8 |
+| `objective` | binary:logistic |
+| `tree_method` | hist |
+| `random_state` | 42 |
 
-O modelo identificou corretamente **26.985 dos 29.252 dias com sinistros registrados**, correspondendo a uma revocação global de **92,25%**.
+### Seleção dos limiares
 
-Entretanto, esse desempenho agregado não representa necessariamente a capacidade preditiva em todas as rodovias analisadas.
+Os limiares dos três modelos são selecionados mediante maximização do F2-Score no conjunto de validação de 2024.
 
-### Importância dos atributos
+A busca utiliza 46 valores candidatos, entre 0,05 e 0,50, com incrementos de 0,01.
 
-A análise de importância dos atributos do XGBoost indicou maior contribuição das variáveis relacionadas ao histórico recente de sinistros, especialmente:
-
-- Quantidade de sinistros nos últimos 30 dias;
-- Quantidade de sinistros nos últimos 14 dias;
-- Quantidade de dias com sinistros nos últimos 30 dias.
-
-Esses resultados reforçam a relevância do comportamento histórico das ocorrências para a capacidade preditiva do modelo.
-
-A importância dos atributos representa sua contribuição para o funcionamento do modelo e não estabelece relações de causalidade.
-
-## 🔎 Análise Complementar
-
-### Desempenho por frequência de sinistros
-
-A avaliação individual das combinações UF × BR revelou diferenças importantes de desempenho.
-
-No teste de 2025, as combinações foram agrupadas retrospectivamente de acordo com a frequência observada de dias com sinistros:
-
-| Frequência de ocorrência | Revocação agregada |
+| Modelo | Limiar selecionado |
 |---|---:|
-| Muito baixa (0–10%) | 5,64% |
-| Baixa (10–30%) | 70,27% |
-| Moderada (30–60%) | 99,48% |
-| Alta (60–100%) | 100,00% |
+| Baseline histórico | 0,14 |
+| Regressão Logística | 0,15 |
+| XGBoost | 0,17 |
 
-Embora o modelo tenha alcançado revocação global superior a 92%, apresentou desempenho substancialmente inferior nas rodovias com sinistros pouco frequentes.
+O F2-Score atribui maior peso à revocação, priorizando a identificação de dias com registros de sinistros.
 
-As combinações com frequência de até 30% concentraram **2.230 dos 2.267 falsos negativos**, correspondendo a aproximadamente 98,37% dos dias positivos não identificados.
+## Resultados
 
-Essa análise evidencia a importância de investigar o desempenho dos modelos além das métricas globais.
+### Desempenho na validação — 2024
 
-### Experimento com limiares adaptativos
+| Métrica | Baseline | Regressão Logística | XGBoost |
+|---|---:|---:|---:|
+| Average Precision | 0,8176 | 0,8308 | **0,8330** |
+| ROC-AUC | 0,8810 | 0,8835 | **0,8852** |
+| Precisão | 0,5403 | 0,5465 | **0,5505** |
+| Revocação | **0,9279** | 0,9253 | 0,9233 |
+| F1-Score | 0,6830 | 0,6872 | **0,6898** |
+| F2-Score | 0,8115 | 0,8126 | **0,8132** |
+| Brier Score | 0,1291 | 0,1280 | **0,1270** |
+| Log Loss | 0,5072 | 0,3993 | **0,3954** |
 
-Diante da heterogeneidade observada, foi realizado um experimento complementar para investigar a utilização de diferentes limiares de classificação conforme a frequência histórica de sinistros de cada combinação UF × BR.
+### Desempenho no teste — 2025
 
-As faixas históricas foram definidas com dados de treinamento de 2018 a 2023, e as configurações foram comparadas utilizando a validação de 2024.
+| Métrica | Baseline | Regressão Logística | XGBoost |
+|---|---:|---:|---:|
+| Average Precision | 0,8121 | 0,8261 | **0,8285** |
+| ROC-AUC | 0,8789 | 0,8812 | **0,8833** |
+| Precisão | 0,5262 | 0,5359 | **0,5397** |
+| Revocação | **0,9261** | 0,9260 | 0,9225 |
+| F1-Score | 0,6711 | 0,6789 | **0,6810** |
+| F2-Score | 0,8039 | **0,8083** | 0,8079 |
+| Brier Score | 0,1292 | 0,1281 | **0,1270** |
+| Log Loss | 0,4992 | 0,4000 | **0,3953** |
 
-Os resultados demonstraram que limiares menores conseguem aumentar a revocação nas rodovias de menor frequência, mas também provocam crescimento significativo na quantidade de falsos positivos.
+Valores em negrito representam o melhor resultado observado para cada métrica entre os três modelos originais.
 
-Nenhuma das 25 configurações adaptativas avaliadas apresentou F2-score global superior ao limiar original de 0,17 na validação.
+Para Brier Score e Log Loss, valores menores representam melhor desempenho.
 
-Por esse motivo, os limiares adaptativos foram mantidos como um experimento complementar, sem substituir a configuração principal do XGBoost.
+A métrica Average Precision (AP) é calculada por meio da função `average_precision_score`, não correspondendo necessariamente à integração trapezoidal da curva Precision-Recall.
 
-## 🤖 Tecnologias
+### Matrizes de confusão — 2025
 
-O projeto foi desenvolvido utilizando ferramentas e bibliotecas do ecossistema Python:
+| Modelo | VP | FP | FN | VN |
+|---|---:|---:|---:|---:|
+| Baseline histórico | 27.091 | 24.391 | 2.161 | 30.307 |
+| Regressão Logística | 27.087 | 23.461 | 2.165 | 31.237 |
+| XGBoost | 26.985 | 23.011 | 2.267 | 31.687 |
 
-- **Python:** processamento de dados e desenvolvimento dos experimentos;
-- **Pandas e NumPy:** manipulação, transformação e análise de dados;
-- **Scikit-learn:** pré-processamento, modelagem e avaliação;
-- **XGBoost:** implementação do modelo baseado em *gradient boosting*;
-- **Holidays:** identificação de feriados nacionais;
-- **Jupyter Notebook:** execução e documentação dos experimentos;
-- **VS Code:** ambiente de desenvolvimento;
-- **Git e GitHub:** versionamento e disponibilização do projeto.
+### Desempenho por frequência histórica
 
-## 📁 Estrutura do Repositório
+As combinações UF × BR são estratificadas de acordo com a proporção de dias com registros de sinistros no período de treinamento.
+
+| Faixa histórica | Combinações | Observações no teste |
+|---|---:|---:|
+| Muito baixa (0–10%) | 69 | 25.185 |
+| Baixa (>10–30%) | 65 | 23.725 |
+| Moderada (>30–70%) | 53 | 19.345 |
+| Alta (>70–100%) | 43 | 15.695 |
+
+A estratificação permite investigar diferenças de desempenho que não são evidenciadas pelas métricas globais.
+
+## Experimentos complementares
+
+O notebook inclui dez análises complementares destinadas ao aprofundamento dos resultados e à avaliação da consistência metodológica.
+
+| Seção | Experimento | Objetivo |
+|---|---|---|
+| 10.1 | Verificação dos limiares | Confirmar a seleção simétrica dos limiares dos modelos |
+| 10.2 | Desempenho por frequência histórica | Investigar diferenças entre perfis de rodovias |
+| 10.3 | Análise de ablação | Avaliar a contribuição dos atributos de calendário |
+| 10.4 | Discriminação temporal intrarrodovia | Investigar a capacidade de distinguir dias positivos dentro de cada rodovia |
+| 10.5 | Consolidação das métricas | Sistematizar e reproduzir os resultados preditivos |
+| 10.6 | Calibração probabilística | Avaliar a qualidade das probabilidades estimadas |
+| 10.7 | Universo de rodovias | Investigar cobertura e critérios de elegibilidade |
+| 10.8 | Correlação e multicolinearidade | Identificar associações e redundâncias entre atributos |
+| 10.9 | Interpretabilidade | Avaliar coeficientes, Total Gain e Permutation Feature Importance |
+| 10.10 | Redução de atributos | Investigar o desempenho de uma configuração mais parcimoniosa |
+
+### Discriminação temporal intrarrodovia
+
+A avaliação intrarrodovia evidencia diferenças importantes entre o desempenho agregado e a capacidade de antecipar variações temporais dentro de uma mesma combinação UF × BR.
+
+| Modelo | ROC-AUC global | ROC-AUC macro intrarrodovia |
+|---|---:|---:|
+| Frequência histórica fixa | 0,8832 | 0,5000 |
+| Baseline de 30 dias | 0,8789 | 0,4871 |
+| Regressão Logística | 0,8812 | 0,5259 |
+| XGBoost | 0,8833 | 0,5225 |
+
+As métricas globais consideram as 230 combinações, enquanto as métricas macro intrarrodovia consideram as 214 combinações que apresentam ambas as classes no teste de 2025.
+
+Os resultados indicam que parte relevante do desempenho global está associada à heterogeneidade histórica entre rodovias.
+
+### Calibração probabilística
+
+A avaliação da calibração contempla Brier Score, Brier Skill Score, Log Loss, Expected Calibration Error (ECE), Maximum Calibration Error (MCE) e curvas de calibração.
+
+| Modelo | Brier Score | ECE | Log Loss |
+|---|---:|---:|---:|
+| Baseline histórico | 0,1292 | 0,0132 | 0,4992 |
+| Regressão Logística | 0,1281 | 0,0121 | 0,4000 |
+| XGBoost | **0,1270** | **0,0041** | **0,3953** |
+
+Resultados referentes ao teste de 2025.
+
+### Interpretabilidade
+
+A interpretação dos modelos utiliza diferentes abordagens:
+
+- Coeficientes padronizados e Odds Ratio para a Regressão Logística.
+- Gain e Total Gain para o XGBoost.
+- Permutation Feature Importance (PFI) individual e agrupada para ambos os modelos.
+- Correlações de Pearson e Spearman.
+- Variance Inflation Factor (VIF).
+
+Os resultados destacam a relevância dos atributos históricos, especialmente aqueles construídos a partir da janela de 30 dias.
+
+No XGBoost, a contagem de sinistros nos últimos 30 dias representa aproximadamente 86,77% do Total Gain.
+
+As medidas de importância são interpretadas como indicadores de contribuição preditiva, não como evidências de causalidade.
+
+### Redução de atributos
+
+Com base nas análises de correlação, multicolinearidade e importância preditiva, foi avaliada uma configuração reduzida de oito atributos.
+
+| Atributo mantido |
+|---|
+| `uf` |
+| `br` |
+| `ano` |
+| `dia_semana` |
+| `dia_ano` |
+| `sinistros_ultimos_14d` |
+| `sinistros_ultimos_30d` |
+| `dias_com_sinistro_ultimos_30d` |
+
+A configuração representa uma redução de 57,89% na quantidade de atributos originais.
+
+| Modelo | Configuração | AP | F2-Score | Brier Score |
+|---|---|---:|---:|---:|
+| Regressão Logística | Completa | 0,8261 | 0,8083 | 0,1281 |
+| Regressão Logística | Reduzida | 0,8259 | 0,8076 | 0,1282 |
+| XGBoost | Completa | 0,8285 | 0,8079 | 0,1270 |
+| XGBoost | Reduzida | 0,8285 | 0,8087 | 0,1270 |
+
+Resultados referentes ao teste de 2025.
+
+A configuração reduzida do XGBoost apresentou desempenho global próximo ao da configuração completa. Entretanto, essa proximidade não constitui demonstração de equivalência estatística.
+
+Os modelos completos permanecem como referências principais do estudo.
+
+## Principais conclusões
+
+- O XGBoost apresentou a maior Average Precision entre os modelos originais.
+- A Regressão Logística apresentou o maior F2-Score entre os modelos originais no teste de 2025.
+- O baseline histórico apresentou desempenho competitivo, evidenciando a relevância do histórico recente de sinistros.
+- Os ganhos globais dos modelos de Machine Learning foram incrementais.
+- A discriminação temporal intrarrodovia permaneceu limitada.
+- O XGBoost apresentou os melhores indicadores globais de calibração probabilística.
+- Os atributos históricos de 30 dias concentraram parte relevante da importância preditiva.
+- A redução de atributos demonstrou potencial de simplificação dos modelos, especialmente do XGBoost.
+
+## Limitações e considerações éticas
+
+A interpretação dos resultados deve considerar as seguintes limitações:
+
+- A granularidade UF × BR não permite identificar pontos críticos específicos ao longo das rodovias.
+- A ausência de informações sobre exposição ao tráfego impede a estimação direta do risco por veículo ou quilômetro percorrido.
+- A ausência de registros na PRF não comprova a ausência real de sinistros.
+- Os dados estão sujeitos à cobertura institucional, à subnotificação e a possíveis vieses de registro e fiscalização.
+- A definição do universo de rodovias a partir de 2017 restringe a generalização para combinações não contempladas.
+- O desempenho global pode refletir diferenças históricas entre rodovias, sem representar capacidade equivalente de antecipação temporal.
+- Os experimentos complementares possuem caráter exploratório, considerando a inspeção prévia dos resultados de 2025.
+- As probabilidades estimadas não devem ser utilizadas isoladamente para decisões operacionais de fiscalização ou alocação de recursos públicos.
+
+## Estrutura do repositório
 
 ```text
 Roadcast/
 ├── data/
-│   └── ...                  # Dados utilizados localmente
+│   └── .gitkeep
 ├── notebooks/
-│   └── roadcast_pipeline.ipynb       # Notebook completo do projeto
-├── src/                     # Diretório reservado para código-fonte
+│   └── roadcast_pipeline.ipynb
+├── .gitignore
 ├── LICENSE
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
-O notebook `notebooks/roadcast_pipeline.ipynb` contém as etapas de preparação dos dados, construção da base analítica, engenharia de atributos, treinamento, avaliação e experimentos complementares.
+O notebook principal contém todas as etapas de processamento, modelagem, avaliação e análise dos resultados.
 
-Os arquivos CSV utilizados no desenvolvimento são provenientes dos dados abertos da PRF. Sua inclusão no repositório depende das configurações de versionamento e das limitações de tamanho do GitHub.
+Os arquivos de dados originais e consolidados não são versionados no repositório.
 
-## ⚠️ Considerações e Limitações
+## Reprodutibilidade
 
-O Roadcast possui finalidade acadêmica e investigativa, não constituindo um sistema operacional de prevenção de sinistros ou gerenciamento de tráfego.
+Esta seção descreve os procedimentos necessários para reproduzir os experimentos, desde a obtenção dos dados até a avaliação dos modelos.
 
-Entre as principais limitações do estudo estão:
+### 1. Pré-requisitos
 
-- A ausência de registros na PRF não garante a inexistência de sinistros em determinado dia.
-- A unidade espacial UF × BR não permite identificar o local exato de uma possível ocorrência.
-- O modelo não incorpora diretamente informações sobre volume de tráfego, extensão das rodovias ou condições meteorológicas detalhadas.
-- A seleção das combinações UF × BR com base nos registros de 2017 limita a abrangência das unidades analisadas.
-- O desempenho é heterogêneo, especialmente nas rodovias com baixa frequência de sinistros registrados.
-- A utilização operacional dos atributos históricos dependeria da disponibilidade e atualização dos registros da PRF antes do momento da previsão.
+- Python 3.11.2 (versão utilizada na validação experimental)
+- Git
+- Jupyter Notebook ou Visual Studio Code com a extensão Jupyter
 
-Os resultados devem ser interpretados como associações preditivas, sem estabelecer relações de causalidade entre os atributos utilizados e a ocorrência de sinistros.
+Recomenda-se a utilização de um ambiente virtual exclusivo para o projeto, evitando conflitos com dependências instaladas em outros ambientes Python.
 
-A avaliação realizada é retrospectiva e não representa uma validação operacional de um sistema de alertas em tempo real.
+### 2. Clonar o repositório
 
-## 🎓 Contexto Acadêmico
+```bash
+git clone https://github.com/gabrielbpontes/Roadcast.git
+cd Roadcast
+```
 
-- **Curso:** Ciência de Dados para Negócios
-- **Instituição:** Universidade Federal da Paraíba (UFPB)
-- **Modalidade:** Trabalho de Conclusão de Curso — Relato Monográfico
-- **Área de pesquisa:** Ciência de Dados, Aprendizado de Máquina e Segurança Viária
+### 3. Criar um ambiente virtual
 
-### Status do Projeto
+```bash
+python -m venv .venv
+```
 
-A etapa experimental do Roadcast foi concluída, contemplando preparação dos dados, desenvolvimento dos modelos, avaliação temporal e investigação das limitações identificadas.
+Ativação no Windows (PowerShell):
 
-O projeto encontra-se na fase de **redação da monografia em LaTeX, utilizando o Overleaf**.
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 
----
+Ativação no Linux ou macOS:
 
-*Roadcast — Ciência de Dados aplicada à compreensão e à previsão de sinistros de trânsito.*
+```bash
+source .venv/bin/activate
+```
+
+### 4. Instalar as dependências
+
+Com o ambiente virtual ativado, execute:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+O arquivo `requirements.txt` especifica as versões das dependências diretas utilizadas durante o desenvolvimento e a validação experimental do projeto.
+
+| Biblioteca | Versão |
+|---|---|
+| Pandas | 2.2.3 |
+| NumPy | 1.26.4 |
+| Scikit-learn | 1.6.1 |
+| XGBoost | 3.0.5 |
+| Holidays | 0.108 |
+| Matplotlib | 3.10.0 |
+| IPykernel | 6.25.0 |
+
+Após a instalação, verifique a consistência das dependências:
+
+```bash
+python -m pip check
+```
+
+A saída esperada é:
+
+```text
+No broken requirements found.
+```
+
+A utilização de um ambiente virtual isolado e de versões fixas das dependências diretas contribui para a reprodutibilidade dos experimentos.
+
+### 5. Obter os dados
+
+Acesse o portal de [Dados Abertos da PRF](https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf).
+
+Localize os arquivos de sinistros de trânsito agrupados por ocorrência e realize o download dos arquivos anuais referentes ao período de 2017 a 2025.
+
+Extraia os arquivos compactados e disponibilize os CSVs diretamente na pasta `data/`, respeitando a seguinte nomenclatura:
+
+```text
+data/
+├── datatran2017.csv
+├── datatran2018.csv
+├── datatran2019.csv
+├── datatran2020.csv
+├── datatran2021.csv
+├── datatran2022.csv
+├── datatran2023.csv
+├── datatran2024.csv
+└── datatran2025.csv
+```
+
+Os arquivos devem preservar a estrutura original disponibilizada pela PRF. O pipeline utiliza o separador `;` e a codificação `cp1252` na leitura dos arquivos anuais.
+
+### 6. Executar o notebook
+
+Abra o arquivo:
+
+```text
+notebooks/roadcast_pipeline.ipynb
+```
+
+No Visual Studio Code ou Jupyter Notebook:
+
+1. Selecione o interpretador Python do ambiente virtual criado anteriormente.
+2. Reinicie o kernel.
+3. Execute todas as células sequencialmente utilizando a opção **Run All**.
+
+A consolidação inicial gera automaticamente o arquivo:
+
+```text
+data/acidentes_prf_2017_2025.csv
+```
+
+Não é necessário realizar a consolidação manualmente.
+
+### 7. Etapas da execução
+
+| Seção | Procedimento |
+|---|---|
+| 1 | Consolidação dos arquivos anuais |
+| 2 | Validação da integridade dos dados |
+| 3 | Padronização e tratamento dos registros |
+| 4 | Definição das unidades espaciais e construção do painel diário |
+| 5 | Engenharia de atributos |
+| 6 | Preparação dos conjuntos de modelagem |
+| 7 | Treinamento e validação dos modelos |
+| 8 | Avaliação no conjunto de teste |
+| 9 | Avaliação de limiares adaptativos |
+| 10 | Experimentos complementares |
+| 11 | Considerações finais |
+
+### 8. Verificar os resultados
+
+Ao final da execução, o notebook apresenta:
+
+- Estatísticas descritivas e verificações da base de dados.
+- Métricas de validação e teste.
+- Limiares de classificação.
+- Matrizes de confusão.
+- Resultados estratificados por frequência histórica.
+- Curvas de calibração.
+- Análises de correlação e multicolinearidade.
+- Importância dos atributos.
+- Comparação entre configurações completas e reduzidas.
+- Verificações computacionais de consistência.
+
+A semente aleatória 42 é utilizada nos procedimentos estocásticos pertinentes.
+
+Os experimentos foram executados e validados utilizando Python 3.11.2 em ambiente Windows, com as versões das dependências diretas especificadas no arquivo `requirements.txt`.
+
+A reprodução dos resultados depende da utilização das mesmas versões dos dados e de um ambiente computacional compatível. Diferenças nas dependências transitivas, no sistema operacional e nas atualizações retrospectivas dos arquivos disponibilizados pela PRF podem produzir variações nos resultados.
+
+## Tecnologias
+
+| Tecnologia | Aplicação |
+|---|---|
+| Python | Desenvolvimento do pipeline |
+| Pandas | Manipulação e tratamento dos dados |
+| NumPy | Operações numéricas |
+| Scikit-learn | Pré-processamento, modelagem e avaliação |
+| XGBoost | Classificação supervisionada |
+| Holidays | Identificação de feriados nacionais |
+| Matplotlib | Visualização dos resultados |
+| Jupyter Notebook | Desenvolvimento e documentação experimental |
+| Git e GitHub | Controle de versão e disponibilização do código |
+
+## Contexto acadêmico
+
+**Instituição:** Universidade Federal da Paraíba (UFPB)
+
+**Centro:** Centro de Ciências Sociais Aplicadas (CCSA)
+
+**Curso:** Ciência de Dados para Negócios
+
+**Modalidade:** Trabalho de Conclusão de Curso — Relato Monográfico
+
+**Título:** Previsão de Ocorrência de Sinistros em Rodovias Federais Brasileiras com Técnicas de Machine Learning
+
+**Autor:** Gabriel Pontes
+
+**Orientador:** Prof. Dr. Hilton Martins de Brito Ramalho
+
+**Ano:** 2026
+
+## Licença
+
+As informações sobre a licença do código estão disponíveis no arquivo [LICENSE](LICENSE).
+
+Os dados utilizados são disponibilizados publicamente pela Polícia Rodoviária Federal e estão sujeitos às condições estabelecidas pela fonte original.

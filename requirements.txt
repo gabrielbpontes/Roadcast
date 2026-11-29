@@ -1,6 +1,19 @@
+# Roadcast - Dependências do projeto
+# Python 3.11.2
 
-pandas
-numpy
-scikit-learn
-xgboost
-holidays
+# Processamento de dados
+pandas==2.2.3
+numpy==1.26.4
+
+# Machine Learning
+scikit-learn==1.6.1
+xgboost==3.0.5
+
+# Engenharia de atributos
+holidays==0.108
+
+# Visualização de dados
+matplotlib==3.10.0
+
+# Ambiente Jupyter
+ipykernel==6.25.0
