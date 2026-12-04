@@ -1,0 +1,11 @@
+[NbConvertApp] Converting notebook notebooks/roadcast_pipeline.ipynb to notebook
+site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[NbConvertApp] Writing 3295149 bytes to notebooks\roadcast_reproduzido.ipynb
+
+Tempo de execução registrado:
+real    9m45.432s
+user    0m0.156s
+sys     0m0.328s
+
+Código de saída: 0

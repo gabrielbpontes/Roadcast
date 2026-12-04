@@ -75,7 +75,7 @@ Roadcast/
 ├── scripts/checksums.py
 ├── docs/REPRODUTIBILIDADE.md
 ├── MODEL_CARD.md
-├── CHECKSUMS.txt              # estado pendente dos dados
+├── CHECKSUMS.txt              # hashes de referência dos nove CSVs
 ├── requirements.txt
 ├── .gitignore
 └── LICENSE
@@ -95,13 +95,12 @@ python -m pip install -r requirements.txt
 Baixe os nove CSVs agrupados por ocorrência e coloque em `data/datatran2017.csv` até `data/datatran2025.csv`. O notebook espera separador `;` e codificação cp1252. A primeira etapa gera `data/acidentes_prf_2017_2025.csv`.
 
 ```bash
-python scripts/checksums.py gerar
 python scripts/checksums.py verificar
 ```
 
 Abra o notebook em um editor Jupyter com o kernel do ambiente virtual, reinicie o kernel e execute todas as células em ordem. Para execução automatizada, consulte [o protocolo de reprodução](docs/REPRODUTIBILIDADE.md).
 
-**Estado:** saídas experimentais preservadas; execução integral em ambiente limpo e comparação independente ainda pendentes. Os resultados exportados não representam uma nova execução.
+**Estado:** execução integral em ambiente virtual isolado (Windows, Python 3.11.2) concluída em 04/12/2026, com equivalência das métricas exibidas e das 30 figuras RGB. Consulte o [relatório de reprodutibilidade](docs/RELATORIO_REPRODUTIBILIDADE.md). Os resultados exportados continuam sendo snapshots da execução original. Reprodução independente e multiplataforma não realizadas.
 
 ## Limitações e uso responsável
 
