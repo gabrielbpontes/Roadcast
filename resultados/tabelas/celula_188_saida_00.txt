@@ -1,0 +1,50 @@
+Verificações de consistência
+
+                                 verificacao  resultado
+            Quatro configurações — validacao       True
+      Universo comum de rodovias — validacao       True
+       Uma avaliação por unidade — validacao       True
+                Quatro configurações — teste       True
+          Universo comum de rodovias — teste       True
+           Uma avaliação por unidade — teste       True
+       856 avaliações completas reproduzidas       True
+Reprodução da seção 11.2 — average_precision       True
+          Reprodução da seção 11.2 — roc_auc       True
+   Reprodução da seção 11.2 — ap_skill_score       True
+     214 rodovias por configuração e período       True
+                 1712 avaliações individuais       True
+                       Oito avaliações macro       True
+               32 avaliações macro por faixa       True
+                Métricas individuais finitas       True
+
+Parcimônia intrarrodovia — métricas macro
+
+ conjunto              modelo configuracao  rodovias_avaliadas  prevalencia_media  average_precision_macro  roc_auc_macro  roc_auc_mediana  ap_skill_macro
+validacao Regressão Logística     Completa                 214           0.356902                 0.378257       0.533990         0.530894        0.046380
+validacao Regressão Logística     Reduzida                 214           0.356902                 0.375584       0.530976         0.527355        0.041309
+validacao             XGBoost     Completa                 214           0.356902                 0.377670       0.527533         0.523882        0.056182
+validacao             XGBoost     Reduzida                 214           0.356902                 0.377984       0.526749         0.524820        0.057105
+    teste Regressão Logística     Completa                 214           0.360479                 0.378293       0.525923         0.525061        0.035088
+    teste Regressão Logística     Reduzida                 214           0.360479                 0.376304       0.525969         0.522893        0.030396
+    teste             XGBoost     Completa                 214           0.360479                 0.380592       0.522535         0.524637        0.056704
+    teste             XGBoost     Reduzida                 214           0.360479                 0.380036       0.522317         0.521726        0.052471
+
+Parcimônia intrarrodovia por faixa — teste
+
+conjunto    faixa_frequencia              modelo configuracao  rodovias_avaliadas  average_precision_macro  roc_auc_macro  ap_skill_macro
+   teste      Baixa (10-30%) Regressão Logística     Completa                  64                 0.229799       0.518008        0.024847
+   teste   Moderada (30-70%) Regressão Logística     Completa                  53                 0.497658       0.512060        0.037573
+   teste Muito baixa (0-10%) Regressão Logística     Completa                  57                 0.068472       0.542259        0.019170
+   teste      Alta (70-100%) Regressão Logística     Completa                  40                 0.899220       0.533676        0.070864
+   teste      Baixa (10-30%) Regressão Logística     Reduzida                  64                 0.227054       0.514141        0.021284
+   teste   Moderada (30-70%) Regressão Logística     Reduzida                  53                 0.495360       0.511182        0.033242
+   teste Muito baixa (0-10%) Regressão Logística     Reduzida                  57                 0.066828       0.546517        0.017350
+   teste      Alta (70-100%) Regressão Logística     Reduzida                  40                 0.898357       0.535209        0.059796
+   teste      Baixa (10-30%)             XGBoost     Completa                  64                 0.231366       0.514637        0.027509
+   teste   Moderada (30-70%)             XGBoost     Completa                  53                 0.506494       0.524038        0.058052
+   teste Muito baixa (0-10%)             XGBoost     Completa                  57                 0.062899       0.513902        0.013161
+   teste      Alta (70-100%)             XGBoost     Completa                  40                 0.905246       0.545482        0.163679
+   teste      Baixa (10-30%)             XGBoost     Reduzida                  64                 0.231198       0.515256        0.027356
+   teste   Moderada (30-70%)             XGBoost     Reduzida                  53                 0.505545       0.523699        0.055723
+   teste Muito baixa (0-10%)             XGBoost     Reduzida                  57                 0.062374       0.510976        0.012631
+   teste      Alta (70-100%)             XGBoost     Reduzida                  40                 0.904545       0.547947        0.145120

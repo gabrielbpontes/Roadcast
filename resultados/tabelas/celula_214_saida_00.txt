@@ -1,0 +1,46 @@
+Coluna de contagem identificada: total_sinistros
+
+Cobertura dos registros individuais — global
+
+                   modelo  total_sinistros  sinistros_em_unidades_dias_sinalizadas  sinistros_em_unidades_dias_nao_sinalizadas  cobertura_registros_pct  revocacao_dias_positivos_pct  registros_nao_sinalizados_dia  delta_cobertura_revocacao_pp
+Frequência histórica fixa            72143                                   69503                                        2640                  96.3406                       91.6382                         7.2329                        4.7024
+        Histórico 30 dias            72143                                   69801                                        2342                  96.7537                       92.6125                         6.4164                        4.1412
+    Histórico com Laplace            72143                                   69801                                        2342                  96.7537                       92.6125                         6.4164                        4.1412
+      Histórico suavizado            72143                                   69530                                        2613                  96.3780                       91.6929                         7.1589                        4.6852
+      Regressão Logística            72143                                   69816                                        2327                  96.7745                       92.5988                         6.3753                        4.1757
+                  XGBoost            72143                                   69708                                        2435                  96.6248                       92.2501                         6.6712                        4.3747
+    Regra estática (>10%)            72143                                   71040                                        1103                  98.4711                       96.4105                         3.0219                        2.0606
+
+Cobertura dos registros por faixa histórica
+
+                   modelo    faixa_frequencia  total_sinistros  sinistros_sinalizados  sinistros_nao_sinalizados  cobertura_registros_pct  revocacao_dias_positivos_pct
+Frequência histórica fixa Muito baixa (0-10%)             1103                      0                       1103                   0.0000                        0.0000
+Frequência histórica fixa      Baixa (10-30%)             5756                   4219                       1537                  73.2974                       71.5798
+Frequência histórica fixa   Moderada (30-70%)            13539                  13539                          0                 100.0000                      100.0000
+Frequência histórica fixa      Alta (70-100%)            51745                  51745                          0                 100.0000                      100.0000
+        Histórico 30 dias Muito baixa (0-10%)             1103                    122                        981                  11.0607                       10.8571
+        Histórico 30 dias      Baixa (10-30%)             5756                   4460                       1296                  77.4844                       76.2011
+        Histórico 30 dias   Moderada (30-70%)            13539                  13474                         65                  99.5199                       99.3953
+        Histórico 30 dias      Alta (70-100%)            51745                  51745                          0                 100.0000                      100.0000
+    Histórico com Laplace Muito baixa (0-10%)             1103                    122                        981                  11.0607                       10.8571
+    Histórico com Laplace      Baixa (10-30%)             5756                   4460                       1296                  77.4844                       76.2011
+    Histórico com Laplace   Moderada (30-70%)            13539                  13474                         65                  99.5199                       99.3953
+    Histórico com Laplace      Alta (70-100%)            51745                  51745                          0                 100.0000                      100.0000
+      Histórico suavizado Muito baixa (0-10%)             1103                      0                       1103                   0.0000                        0.0000
+      Histórico suavizado      Baixa (10-30%)             5756                   4246                       1510                  73.7665                       71.9055
+      Histórico suavizado   Moderada (30-70%)            13539                  13539                          0                 100.0000                      100.0000
+      Histórico suavizado      Alta (70-100%)            51745                  51745                          0                 100.0000                      100.0000
+      Regressão Logística Muito baixa (0-10%)             1103                    100                       1003                   9.0662                        8.7619
+      Regressão Logística      Baixa (10-30%)             5756                   4463                       1293                  77.5365                       75.9772
+      Regressão Logística   Moderada (30-70%)            13539                  13508                         31                  99.7710                       99.7085
+      Regressão Logística      Alta (70-100%)            51745                  51745                          0                 100.0000                      100.0000
+                  XGBoost Muito baixa (0-10%)             1103                     86                       1017                   7.7969                        7.6190
+                  XGBoost      Baixa (10-30%)             5756                   4405                       1351                  76.5288                       74.8371
+                  XGBoost   Moderada (30-70%)            13539                  13472                         67                  99.5051                       99.3413
+                  XGBoost      Alta (70-100%)            51745                  51745                          0                 100.0000                      100.0000
+    Regra estática (>10%) Muito baixa (0-10%)             1103                      0                       1103                   0.0000                        0.0000
+    Regra estática (>10%)      Baixa (10-30%)             5756                   5756                          0                 100.0000                      100.0000
+    Regra estática (>10%)   Moderada (30-70%)            13539                  13539                          0                 100.0000                      100.0000
+    Regra estática (>10%)      Alta (70-100%)            51745                  51745                          0                 100.0000                      100.0000
+
+Verificações da cobertura dos registros: True

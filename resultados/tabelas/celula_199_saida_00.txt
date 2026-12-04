@@ -1,0 +1,72 @@
+Discriminação intrarrodovia — métricas macro
+
+ conjunto                    modelo  rodovias_avaliadas  prevalencia_media  average_precision_macro  roc_auc_macro  roc_auc_mediana  ap_skill_macro
+    teste Frequência histórica fixa                 214           0.360479                 0.360479       0.500000         0.500000        0.000000
+    teste         Histórico 30 dias                 214           0.360479                 0.359472       0.487051         0.486629       -0.002217
+    teste       Histórico suavizado                 214           0.360479                 0.359472       0.487051         0.486629       -0.002217
+    teste       Regressão Logística                 214           0.360479                 0.378293       0.525923         0.525061        0.035088
+    teste                   XGBoost                 214           0.360479                 0.380592       0.522535         0.524637        0.056704
+validacao Frequência histórica fixa                 214           0.356902                 0.356902       0.500000         0.500000        0.000000
+validacao         Histórico 30 dias                 214           0.356902                 0.357929       0.488526         0.488039       -0.005754
+validacao       Histórico suavizado                 214           0.356902                 0.357929       0.488526         0.488039       -0.005754
+validacao       Regressão Logística                 214           0.356902                 0.378257       0.533990         0.530894        0.046380
+validacao                   XGBoost                 214           0.356902                 0.377670       0.527533         0.523882        0.056182
+
+Invariância da discriminação temporal
+
+Referência temporal: Histórico 30 dias
+          metrica  maior_diferenca_absoluta  ordenacao_preservada
+average_precision                       0.0                  True
+          roc_auc                       0.0                  True
+   ap_skill_score                       0.0                  True
+
+Discriminação intrarrodovia por faixa — teste
+
+conjunto    faixa_frequencia                    modelo  rodovias_avaliadas  average_precision_macro  roc_auc_macro  ap_skill_macro
+   teste      Alta (70-100%) Frequência histórica fixa                  40                 0.885890       0.500000        0.000000
+   teste      Alta (70-100%)         Histórico 30 dias                  40                 0.888296       0.503358        0.003552
+   teste      Alta (70-100%)       Histórico suavizado                  40                 0.888296       0.503358        0.003552
+   teste      Alta (70-100%)       Regressão Logística                  40                 0.899220       0.533676        0.070864
+   teste      Alta (70-100%)                   XGBoost                  40                 0.905246       0.545482        0.163679
+   teste      Baixa (10-30%) Frequência histórica fixa                  64                 0.210274       0.500000        0.000000
+   teste      Baixa (10-30%)         Histórico 30 dias                  64                 0.207418       0.484447       -0.003940
+   teste      Baixa (10-30%)       Histórico suavizado                  64                 0.207418       0.484447       -0.003940
+   teste      Baixa (10-30%)       Regressão Logística                  64                 0.229799       0.518008        0.024847
+   teste      Baixa (10-30%)                   XGBoost                  64                 0.231366       0.514637        0.027509
+   teste   Moderada (30-70%) Frequência histórica fixa                  53                 0.478728       0.500000        0.000000
+   teste   Moderada (30-70%)         Histórico 30 dias                  53                 0.474994       0.489064       -0.008124
+   teste   Moderada (30-70%)       Histórico suavizado                  53                 0.474994       0.489064       -0.008124
+   teste   Moderada (30-70%)       Regressão Logística                  53                 0.497658       0.512060        0.037573
+   teste   Moderada (30-70%)                   XGBoost                  53                 0.506494       0.524038        0.058052
+   teste Muito baixa (0-10%) Frequência histórica fixa                  57                 0.050469       0.500000        0.000000
+   teste Muito baixa (0-10%)         Histórico 30 dias                  57                 0.051680       0.476660        0.001161
+   teste Muito baixa (0-10%)       Histórico suavizado                  57                 0.051680       0.476660        0.001161
+   teste Muito baixa (0-10%)       Regressão Logística                  57                 0.068472       0.542259        0.019170
+   teste Muito baixa (0-10%)                   XGBoost                  57                 0.062899       0.513902        0.013161
+
+Desempenho agregado por faixa — teste
+
+   faixa_frequencia                    modelo  rodovias  prevalencia  average_precision  roc_auc  precisao  revocacao  f2_score  brier_score  log_loss
+Muito baixa (0-10%) Frequência histórica fixa        69     0.041691           0.078033 0.723414  0.000000   0.000000  0.000000     0.039030  0.158698
+Muito baixa (0-10%)         Histórico 30 dias        69     0.041691           0.072707 0.691370  0.093519   0.108571  0.105185     0.039923  0.355467
+Muito baixa (0-10%)       Histórico suavizado        69     0.041691           0.083440 0.733851  0.000000   0.000000  0.000000     0.038939  0.157403
+Muito baixa (0-10%)       Regressão Logística        69     0.041691           0.074178 0.658735  0.120261   0.087619  0.092649     0.040127  0.169811
+Muito baixa (0-10%)                   XGBoost        69     0.041691           0.086638 0.727801  0.112360   0.076190  0.081433     0.039411  0.161358
+     Baixa (10-30%) Frequência histórica fixa        65     0.207039           0.280993 0.623783  0.260348   0.715798  0.530269     0.159245  0.495177
+     Baixa (10-30%)         Histórico 30 dias        65     0.207039           0.276283 0.614434  0.242469   0.762011  0.533419     0.162116  0.534753
+     Baixa (10-30%)       Histórico suavizado        65     0.207039           0.293225 0.632529  0.262661   0.719055  0.533615     0.158391  0.492343
+     Baixa (10-30%)       Regressão Logística        65     0.207039           0.295755 0.628735  0.250739   0.759772  0.540368     0.159388  0.495257
+     Baixa (10-30%)                   XGBoost        65     0.207039           0.297456 0.629785  0.253902   0.748371  0.538592     0.159171  0.494753
+  Moderada (30-70%) Frequência histórica fixa        53     0.478728           0.595583 0.633430  0.478728   1.000000  0.821171     0.236636  0.665964
+  Moderada (30-70%)         Histórico 30 dias        53     0.478728           0.586510 0.628991  0.481156   0.993953  0.819315     0.239244  0.672913
+  Moderada (30-70%)       Histórico suavizado        53     0.478728           0.604801 0.640692  0.478728   1.000000  0.821171     0.234813  0.662165
+  Moderada (30-70%)       Regressão Logística        53     0.478728           0.599093 0.634182  0.480837   0.997085  0.820829     0.238671  0.671314
+  Moderada (30-70%)                   XGBoost        53     0.478728           0.608949 0.642245  0.481398   0.993413  0.819161     0.235557  0.664323
+     Alta (70-100%) Frequência histórica fixa        43     0.893852           0.961863 0.756818  0.893852   1.000000  0.976800     0.087508  0.297716
+     Alta (70-100%)         Histórico 30 dias        43     0.893852           0.953521 0.747722  0.893852   1.000000  0.976800     0.087229  0.461934
+     Alta (70-100%)       Histórico suavizado        43     0.893852           0.964258 0.766925  0.893852   1.000000  0.976800     0.086119  0.292754
+     Alta (70-100%)       Regressão Logística        43     0.893852           0.965046 0.770912  0.893852   1.000000  0.976800     0.085729  0.290769
+     Alta (70-100%)                   XGBoost        43     0.893852           0.966200 0.776690  0.893852   1.000000  0.976800     0.085111  0.288521
+
+Verificações da avaliação intrarrodovia: True
+Verificações da avaliação por faixa: True

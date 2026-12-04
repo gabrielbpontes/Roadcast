@@ -1,0 +1,46 @@
+Verificações de consistência
+
+                                 verificacao  resultado
+            Quatro configurações — validacao       True
+      Universo comum de rodovias — validacao       True
+       Uma avaliação por unidade — validacao       True
+                Quatro configurações — teste       True
+          Universo comum de rodovias — teste       True
+           Uma avaliação por unidade — teste       True
+             214 rodovias elegíveis no teste       True
+           428 avaliações completas no teste       True
+Reprodução da seção 10.4 — average_precision       True
+          Reprodução da seção 10.4 — roc_auc       True
+   Reprodução da seção 10.4 — ap_skill_score       True
+
+Discriminação intrarrodovia — métricas macro
+
+ conjunto              modelo configuracao  rodovias_avaliadas  prevalencia_media  average_precision_macro  roc_auc_macro  roc_auc_mediana  ap_skill_macro
+validacao Regressão Logística     Completa                 214           0.356902                 0.378257       0.533990         0.530894        0.046380
+validacao Regressão Logística    Histórico                 214           0.356902                 0.360132       0.493172         0.491178        0.003085
+validacao             XGBoost     Completa                 214           0.356902                 0.377670       0.527533         0.523882        0.056182
+validacao             XGBoost    Histórico                 214           0.356902                 0.360429       0.494615         0.493452        0.011150
+    teste Regressão Logística     Completa                 214           0.360479                 0.378293       0.525923         0.525061        0.035088
+    teste Regressão Logística    Histórico                 214           0.360479                 0.361563       0.487040         0.489381       -0.004737
+    teste             XGBoost     Completa                 214           0.360479                 0.380592       0.522535         0.524637        0.056704
+    teste             XGBoost    Histórico                 214           0.360479                 0.362393       0.487474         0.494064       -0.001230
+
+Discriminação intrarrodovia por faixa — teste
+
+conjunto    faixa_frequencia              modelo configuracao  rodovias_avaliadas  average_precision_macro  roc_auc_macro  ap_skill_macro
+   teste      Baixa (10-30%) Regressão Logística     Completa                  64                 0.229799       0.518008        0.024847
+   teste   Moderada (30-70%) Regressão Logística     Completa                  53                 0.497658       0.512060        0.037573
+   teste Muito baixa (0-10%) Regressão Logística     Completa                  57                 0.068472       0.542259        0.019170
+   teste      Alta (70-100%) Regressão Logística     Completa                  40                 0.899220       0.533676        0.070864
+   teste      Baixa (10-30%) Regressão Logística    Histórico                  64                 0.208625       0.483741       -0.002624
+   teste   Moderada (30-70%) Regressão Logística    Histórico                  53                 0.476924       0.492348       -0.003802
+   teste Muito baixa (0-10%) Regressão Logística    Histórico                  57                 0.054345       0.480314        0.003983
+   teste      Alta (70-100%) Regressão Logística    Histórico                  40                 0.891196       0.494873       -0.021785
+   teste      Baixa (10-30%)             XGBoost     Completa                  64                 0.231366       0.514637        0.027509
+   teste   Moderada (30-70%)             XGBoost     Completa                  53                 0.506494       0.524038        0.058052
+   teste Muito baixa (0-10%)             XGBoost     Completa                  57                 0.062899       0.513902        0.013161
+   teste      Alta (70-100%)             XGBoost     Completa                  40                 0.905246       0.545482        0.163679
+   teste      Baixa (10-30%)             XGBoost    Histórico                  64                 0.208734       0.484590       -0.002538
+   teste   Moderada (30-70%)             XGBoost    Histórico                  53                 0.479211       0.496105        0.002443
+   teste Muito baixa (0-10%)             XGBoost    Histórico                  57                 0.053343       0.476383        0.002957
+   teste      Alta (70-100%)             XGBoost    Histórico                  40                 0.893858       0.496458       -0.009973

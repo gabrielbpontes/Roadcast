@@ -1,0 +1,42 @@
+Verificações de consistência
+
+                            verificacao  resultado
+         Dez configurações modelo-grupo       True
+        Dez repetições por configuração       True
+          Cem avaliações por permutação       True
+      Permutações restritas às rodovias       True
+Importância nula dos grupos invariantes       True
+        Preservação dos dados originais       True
+    Preservação das previsões originais       True
+   Comparação completa com a seção 10.9       True
+
+PFI intrarrodovia — métricas macro
+
+             modelo                  grupo  queda_ap_macro_media  queda_roc_macro_media  queda_roc_macro_desvio  queda_ap_skill_macro_media  ranking_roc_macro
+Regressão Logística             Calendário              0.013544               0.037125                0.003833                    0.034519                  1
+Regressão Logística Identificação espacial              0.000000               0.000000                0.000000                    0.000000                  2
+Regressão Logística   Defasagens temporais             -0.000144              -0.000128                0.000128                   -0.000219                  3
+Regressão Logística     Contagem histórica             -0.001867              -0.002770                0.001369                   -0.004530                  4
+Regressão Logística   Frequência histórica             -0.004355              -0.005863                0.001737                   -0.010895                  5
+            XGBoost             Calendário              0.012749               0.031477                0.003353                    0.039653                  1
+            XGBoost   Defasagens temporais             -0.000044               0.000009                0.000052                   -0.000034                  2
+            XGBoost Identificação espacial              0.000000               0.000000                0.000000                    0.000000                  3
+            XGBoost   Frequência histórica             -0.001499              -0.002269                0.000704                   -0.002705                  4
+            XGBoost     Contagem histórica             -0.003592              -0.004754                0.003501                   -0.003069                  5
+
+Comparação das importâncias globais e temporais
+
+             modelo                  grupo  pfi_global_ap_109  pfi_global_roc_109  queda_ap_global_media  queda_roc_global_media  queda_ap_macro_media  queda_roc_macro_media  queda_ap_skill_macro_media
+Regressão Logística     Contagem histórica           0.161296            0.047746              -0.001569               -0.001282             -0.001867              -0.002770                   -0.004530
+Regressão Logística   Frequência histórica           0.154468            0.107663              -0.001875               -0.001356             -0.004355              -0.005863                   -0.010895
+Regressão Logística Identificação espacial           0.024508            0.033869               0.000000                0.000000              0.000000               0.000000                    0.000000
+Regressão Logística             Calendário           0.003769            0.003251               0.003043                0.002590              0.013544               0.037125                    0.034519
+Regressão Logística   Defasagens temporais           0.000019            0.000055              -0.000123               -0.000092             -0.000144              -0.000128                   -0.000219
+            XGBoost     Contagem histórica           0.431479            0.308604              -0.000072               -0.000841             -0.003592              -0.004754                   -0.003069
+            XGBoost             Calendário           0.005874            0.004009               0.004044                0.002851              0.012749               0.031477                    0.039653
+            XGBoost Identificação espacial           0.004270            0.004851               0.000000                0.000000              0.000000               0.000000                    0.000000
+            XGBoost   Frequência histórica           0.002154            0.002087              -0.000835               -0.001033             -0.001499              -0.002269                   -0.002705
+            XGBoost   Defasagens temporais           0.000018            0.000007               0.000003               -0.000000             -0.000044               0.000009                   -0.000034
+
+Grupos invariantes dentro das rodovias:
+['Identificação espacial']

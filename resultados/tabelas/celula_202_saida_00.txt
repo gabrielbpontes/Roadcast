@@ -1,0 +1,27 @@
+Diagnóstico das probabilidades extremas
+
+conjunto                       validacao      teste
+observacoes                        84180      83950
+probabilidades_zero                11499      11984
+probabilidades_um                   4290       3851
+probabilidades_extremas            15789      15835
+pct_probabilidades_extremas    18.756237  18.862418
+zeros_contraditos                    205        177
+uns_contraditos                       76         81
+total_contradicoes                   281        258
+pct_observacoes_contraditas     0.333809   0.307326
+pct_extremos_contraditos         1.77972   1.629302
+pct_log_loss_dos_extremos      23.721854  22.190235
+pct_log_loss_das_contradicoes  23.721854  22.190235
+
+Comparação probabilística
+
+ conjunto                modelo  probabilidade_minima  probabilidade_maxima  probabilidade_media  probabilidades_extremas  average_precision  roc_auc  brier_score  log_loss
+validacao     Histórico 30 dias               0.00000               1.00000             0.353308                    15789           0.817600 0.881005     0.129062  0.507198
+validacao Histórico com Laplace               0.03125               0.96875             0.362477                        0           0.817600 0.881005     0.129044  0.403933
+    teste     Histórico 30 dias               0.00000               1.00000             0.348512                    15835           0.812128 0.878853     0.129231  0.499190
+    teste Histórico com Laplace               0.03125               0.96875             0.357980                        0           0.812128 0.878853     0.129225  0.404375
+
+Invariância da discriminação global: True
+Eliminação das probabilidades extremas: True
+Reprodução do Log Loss: True

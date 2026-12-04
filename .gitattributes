@@ -1,0 +1,9 @@
+# Normalize text files to LF
+* text=auto eol=lf
+
+# Preserve binary artifacts
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.ipynb -text

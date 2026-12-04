@@ -1,0 +1,34 @@
+Reprodução das matrizes anteriores: True
+
+Verificações de consistência
+
+                       verificacao  resultado
+      Sete configurações avaliadas       True
+         365 dias por configuração       True
+230 unidades avaliadas diariamente       True
+          2.555 avaliações diárias       True
+587.650 classificações individuais       True
+          Consistência dos alertas       True
+   Consistência dos dias positivos       True
+
+Indicadores operacionais — teste de 2025
+
+                   modelo  total_alertas  alertas_dia  alertas_verdadeiros_dia  alertas_falsos_dia  ocorrencias_nao_identificadas_dia  unidades_sinalizadas_pct  precisao  revocacao  alertas_por_verdadeiro_positivo  pct_alertas_falsos
+Frequência histórica fixa          48545     133.0000                  73.4411             59.5589                             6.7014                   57.8261    0.5522     0.9164                           1.8110             44.7811
+        Histórico 30 dias          51482     141.0466                  74.2219             66.8247                             5.9205                   61.3246    0.5262     0.9261                           1.9003             47.3777
+    Histórico com Laplace          51482     141.0466                  74.2219             66.8247                             5.9205                   61.3246    0.5262     0.9261                           1.9003             47.3777
+      Histórico suavizado          48487     132.8411                  73.4849             59.3562                             6.6575                   57.7570    0.5532     0.9169                           1.8077             44.6821
+      Regressão Logística          50548     138.4877                  74.2110             64.2767                             5.9315                   60.2120    0.5359     0.9260                           1.8661             46.4133
+                  XGBoost          49996     136.9753                  73.9315             63.0438                             6.2110                   59.5545    0.5397     0.9225                           1.8527             46.0257
+    Regra estática (>10%)          58765     161.0000                  77.2658             83.7342                             2.8767                   70.0000    0.4799     0.9641                           2.0837             52.0088
+
+Variabilidade do volume diário de alertas
+
+                   modelo    media  desvio_padrao  minimo   p05   p25  mediana   p75   p95  maximo
+Frequência histórica fixa 133.0000         0.0000     133 133.0 133.0    133.0 133.0 133.0     133
+        Histórico 30 dias 141.0466         4.5820     128 132.0 139.0    142.0 144.0 148.0     151
+    Histórico com Laplace 141.0466         4.5820     128 132.0 139.0    142.0 144.0 148.0     151
+      Histórico suavizado 132.8411         2.0427     128 129.0 132.0    133.0 134.0 136.0     139
+      Regressão Logística 138.4877        10.7314     119 124.2 131.0    135.0 149.0 157.8     163
+                  XGBoost 136.9753         8.2925     118 125.0 131.0    136.0 143.0 152.0     157
+    Regra estática (>10%) 161.0000         0.0000     161 161.0 161.0    161.0 161.0 161.0     161

@@ -1,0 +1,66 @@
+Prevalência global do treinamento: 0.336434
+
+Brier Skill Score global — validacao
+
+                   modelo  brier_score  brier_ref_prevalencia  brier_ref_fixa  bss_prevalencia  bss_fixa  bss_fixa_pct
+Frequência histórica fixa     0.127553               0.228931        0.127553         0.442834  0.000000      0.000000
+        Histórico 30 dias     0.129062               0.228931        0.127553         0.436240 -0.011834     -1.183358
+    Histórico com Laplace     0.129044               0.228931        0.127553         0.436318 -0.011694     -1.169354
+      Histórico suavizado     0.126584               0.228931        0.127553         0.447064  0.007593      0.759278
+      Regressão Logística     0.128029               0.228931        0.127553         0.440755 -0.003731     -0.373076
+                  XGBoost     0.127004               0.228931        0.127553         0.445232  0.004304      0.430356
+
+Brier Skill Score global — teste
+
+                   modelo  brier_score  brier_ref_prevalencia  brier_ref_fixa  bss_prevalencia  bss_fixa  bss_fixa_pct
+Frequência histórica fixa     0.127602               0.227176        0.127602         0.438310  0.000000      0.000000
+        Histórico 30 dias     0.129231               0.227176        0.127602         0.431142 -0.012761     -1.276051
+    Histórico com Laplace     0.129225               0.227176        0.127602         0.431165 -0.012721     -1.272076
+      Histórico suavizado     0.126654               0.227176        0.127602         0.442484  0.007431      0.743089
+      Regressão Logística     0.128108               0.227176        0.127602         0.436082 -0.003966     -0.396603
+                  XGBoost     0.126999               0.227176        0.127602         0.440965  0.004728      0.472798
+
+Brier Skill Score por faixa — teste de 2025
+
+   faixa_frequencia                    modelo  brier_score  bss_prevalencia  bss_fixa  bss_fixa_pct
+Muito baixa (0-10%) Frequência histórica fixa     0.039030         0.692258  0.000000      0.000000
+Muito baixa (0-10%)         Histórico 30 dias     0.039923         0.685215 -0.022888     -2.288785
+Muito baixa (0-10%)     Histórico com Laplace     0.040599         0.679881 -0.040218     -4.021793
+Muito baixa (0-10%)       Histórico suavizado     0.038939         0.692973  0.002322      0.232192
+Muito baixa (0-10%)       Regressão Logística     0.040127         0.683603 -0.028126     -2.812586
+Muito baixa (0-10%)                   XGBoost     0.039411         0.689256 -0.009757     -0.975659
+     Baixa (10-30%) Frequência histórica fixa     0.159245         0.119790  0.000000      0.000000
+     Baixa (10-30%)         Histórico 30 dias     0.162116         0.103920 -0.018029     -1.802930
+     Baixa (10-30%)     Histórico com Laplace     0.161842         0.105434 -0.016309     -1.630945
+     Baixa (10-30%)       Histórico suavizado     0.158391         0.124508  0.005360      0.536022
+     Baixa (10-30%)       Regressão Logística     0.159388         0.118998 -0.000900     -0.089963
+     Baixa (10-30%)                   XGBoost     0.159171         0.120197  0.000462      0.046221
+  Moderada (30-70%) Frequência histórica fixa     0.236636         0.122905  0.000000      0.000000
+  Moderada (30-70%)         Histórico 30 dias     0.239244         0.113239 -0.011021     -1.102121
+  Moderada (30-70%)     Histórico com Laplace     0.238417         0.116305 -0.007525     -0.752501
+  Moderada (30-70%)       Histórico suavizado     0.234813         0.129663  0.007704      0.770424
+  Moderada (30-70%)       Regressão Logística     0.238671         0.115362 -0.008600     -0.860002
+  Moderada (30-70%)                   XGBoost     0.235557         0.126903  0.004558      0.455768
+     Alta (70-100%) Frequência histórica fixa     0.087508         0.784248  0.000000      0.000000
+     Alta (70-100%)         Histórico 30 dias     0.087229         0.784935  0.003184      0.318393
+     Alta (70-100%)     Histórico com Laplace     0.087551         0.784143 -0.000487     -0.048695
+     Alta (70-100%)       Histórico suavizado     0.086119         0.787672  0.015872      1.587233
+     Alta (70-100%)       Regressão Logística     0.085729         0.788635  0.020335      2.033522
+     Alta (70-100%)                   XGBoost     0.085111         0.790159  0.027397      2.739652
+
+Efeito da suavização de Laplace
+
+ conjunto    faixa_frequencia  delta_brier_score  delta_log_loss  delta_bss_prevalencia  delta_bss_fixa  reducao_relativa_log_loss_pct
+validacao              Global          -0.000018       -0.103265               0.000078        0.000140                      20.359965
+validacao Muito baixa (0-10%)           0.000666       -0.220335              -0.005240       -0.016859                      55.844331
+validacao      Baixa (10-30%)          -0.000321       -0.031671               0.001772        0.002008                       5.944185
+validacao   Moderada (30-70%)          -0.000831       -0.002348               0.003021        0.003492                       0.347905
+validacao      Alta (70-100%)           0.000346       -0.148020              -0.000849       -0.004131                      33.440982
+    teste              Global          -0.000005       -0.094815               0.000022        0.000040                      18.993690
+    teste Muito baixa (0-10%)           0.000676       -0.183730              -0.005333       -0.017330                      51.686953
+    teste      Baixa (10-30%)          -0.000274       -0.033055               0.001514        0.001720                       6.181320
+    teste   Moderada (30-70%)          -0.000827       -0.002422               0.003067        0.003496                       0.359936
+    teste      Alta (70-100%)           0.000321       -0.159373              -0.000792       -0.003671                      34.501350
+
+Verificações do Brier Skill Score: True
+Consistência da agregação por faixa: True

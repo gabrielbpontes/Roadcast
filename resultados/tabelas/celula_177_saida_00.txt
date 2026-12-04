@@ -1,0 +1,33 @@
+Habilidade discriminatória reproduzida — AP
+
+ conjunto              modelo  prevalencia  ap_fixa  ap_modelo  delta_ap  habilidade_ap_reproduzida_pct
+validacao   Histórico 30 dias     0.353813 0.830457   0.817600 -0.012857                     102.772213
+validacao Regressão Logística     0.353813 0.830457   0.830812  0.000355                      99.925525
+validacao             XGBoost     0.353813 0.830457   0.833022  0.002566                      99.464635
+    teste   Histórico 30 dias     0.348446 0.824955   0.812128 -0.012827                     102.766356
+    teste Regressão Logística     0.348446 0.824955   0.826062  0.001107                      99.768302
+    teste             XGBoost     0.348446 0.824955   0.828483  0.003527                      99.265179
+
+Habilidade discriminatória reproduzida — ROC-AUC
+
+ conjunto              modelo  roc_auc_fixa  roc_auc_modelo  delta_roc_auc  habilidade_roc_reproduzida_pct  delta_f2
+validacao   Histórico 30 dias      0.885362        0.881005      -0.004356                      101.143372 -0.002599
+validacao Regressão Logística      0.885362        0.883462      -0.001900                      100.495526 -0.001478
+validacao             XGBoost      0.885362        0.885178      -0.000184                      100.047690 -0.000934
+    teste   Histórico 30 dias      0.883172        0.878853      -0.004319                      101.139895 -0.005655
+    teste Regressão Logística      0.883172        0.881182      -0.001989                      100.521929 -0.001293
+    teste             XGBoost      0.883172        0.883328       0.000156                       99.959281 -0.001675
+
+Escada de referências
+
+ conjunto                     modelo  average_precision  roc_auc
+validacao Acaso (referência teórica)           0.353813 0.500000
+validacao  Frequência histórica fixa           0.830457 0.885362
+validacao          Histórico 30 dias           0.817600 0.881005
+validacao        Regressão Logística           0.830812 0.883462
+validacao                    XGBoost           0.833022 0.885178
+    teste Acaso (referência teórica)           0.348446 0.500000
+    teste  Frequência histórica fixa           0.824955 0.883172
+    teste          Histórico 30 dias           0.812128 0.878853
+    teste        Regressão Logística           0.826062 0.881182
+    teste                    XGBoost           0.828483 0.883328

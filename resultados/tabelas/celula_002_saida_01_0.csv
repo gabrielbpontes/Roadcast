@@ -1,0 +1,6 @@
+Unnamed: 0,ano_fonte,id,data_inversa,dia_semana,horario,uf,br,km,municipio,causa_acidente,...,feridos_graves,ilesos,ignorados,feridos,veiculos,latitude,longitude,regional,delegacia,uop
+0,2017,17,2017-01-01,domingo,01:45:00,RS,116,349,VACARIA,Defeito Mecânico no Veículo,...,0,2,0,4,2,-285071196,-50941176,SPRF-RS,DEL05-RS,UOP03-DEL05-RS
+1,2017,20,2017-01-01,domingo,01:00:00,PR,376,636,TIJUCAS DO SUL,Velocidade Incompatível,...,0,1,0,0,2,-25754,-491266,SPRF-PR,DEL01-PR,DEL7/1-UOP08/PR
+2,2017,69,2017-01-01,domingo,04:40:00,BA,101,65,ENTRE RIOS,Condutor Dormindo,...,1,2,0,2,2,-119618,-380953,SPRF-BA,DEL01-BA,UOP04-DEL01-BA
+3,2017,106,2017-01-01,domingo,06:30:00,PA,316,725,CASTANHAL,Falta de Atenção à Condução,...,0,3,0,0,3,-12899799,-4783483207,SPRF-PA,DEL01-PA,DEL19/1-UOP02/PA
+4,2017,109,2017-01-01,domingo,09:00:00,GO,20,2205,POSSE,Defeito na Via,...,1,0,1,3,2,-1414220931,-4632258922,SPRF-DF,DEL02-DF,UOP03-DEL02-DF

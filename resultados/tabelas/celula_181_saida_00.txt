@@ -1,0 +1,29 @@
+Ganhos incrementais do calendário — macro
+
+ conjunto              modelo  rodovias_avaliadas  delta_ap_macro  delta_roc_auc_macro  delta_roc_auc_mediana  delta_ap_skill_macro  rodovias_superiores  rodovias_empatadas  rodovias_inferiores  pct_rodovias_superiores
+    teste Regressão Logística                 214        0.016730             0.038883               0.030393              0.039825                  178                   1                   35                83.177570
+    teste             XGBoost                 214        0.018199             0.035061               0.028646              0.057935                  179                   0                   35                83.644860
+validacao Regressão Logística                 214        0.018125             0.040817               0.028565              0.043296                  176                   0                   38                82.242991
+validacao             XGBoost                 214        0.017241             0.032917               0.030876              0.045032                  180                   0                   34                84.112150
+
+Ganhos incrementais por faixa — teste
+
+conjunto    faixa_frequencia              modelo  rodovias_avaliadas  delta_ap_macro  delta_roc_auc_macro  delta_ap_skill_macro  rodovias_superiores  rodovias_empatadas  rodovias_inferiores  pct_rodovias_superiores
+   teste      Baixa (10-30%) Regressão Logística                  64        0.021174             0.034268              0.027471                   54                   0                   10                84.375000
+   teste   Moderada (30-70%) Regressão Logística                  53        0.020735             0.019712              0.041375                   45                   0                    8                84.905660
+   teste Muito baixa (0-10%) Regressão Logística                  57        0.014128             0.061946              0.015186                   46                   1                   10                80.701754
+   teste      Alta (70-100%) Regressão Logística                  40        0.008024             0.038804              0.092649                   33                   0                    7                82.500000
+   teste      Baixa (10-30%)             XGBoost                  64        0.022632             0.030047              0.030047                   58                   0                    6                90.625000
+   teste   Moderada (30-70%)             XGBoost                  53        0.027283             0.027933              0.055609                   47                   0                    6                88.679245
+   teste Muito baixa (0-10%)             XGBoost                  57        0.009556             0.037519              0.010204                   42                   0                   15                73.684211
+   teste      Alta (70-100%)             XGBoost                  40        0.011388             0.049025              0.173652                   32                   0                    8                80.000000
+
+Comparação dos ganhos globais e intrarrodovia
+
+ conjunto              modelo  delta_ap_global  delta_ap_macro  delta_roc_auc_global  delta_roc_auc_macro  delta_ap_skill_macro
+validacao Regressão Logística         0.001305        0.018125              0.001078             0.040817              0.043296
+validacao             XGBoost         0.001592        0.017241              0.001148             0.032917              0.045032
+    teste Regressão Logística         0.001284        0.016730              0.001035             0.038883              0.039825
+    teste             XGBoost         0.001741        0.018199              0.001310             0.035061              0.057935
+
+Verificações dos ganhos incrementais: True

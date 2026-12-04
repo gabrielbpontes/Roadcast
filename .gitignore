@@ -42,3 +42,7 @@ desktop.ini
 # Arquivos temporarios e logs
 *.log
 *.tmp
+
+# Artefatos locais de reprodução
+notebooks/roadcast_reproduzido.ipynb
+.env-repro/
