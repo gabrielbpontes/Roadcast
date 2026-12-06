@@ -1,6 +1,6 @@
 # Roadcast
 
-**Previsão de Ocorrência de Sinistros em Rodovias Federais Brasileiras: Potencial e Limites do Machine Learning**
+**Previsão de Ocorrência de Sinistros em Rodovias Federais Brasileiras: Potencial e Limites do *Machine Learning***
 
 Trabalho de Conclusão de Curso — Bacharelado em Ciência de Dados para Negócios, UFPB. Modalidade: Relato Monográfico. Orientador: Prof. Dr. Hilton Martins de Brito Ramalho.
 
@@ -8,7 +8,7 @@ Trabalho de Conclusão de Curso — Bacharelado em Ciência de Dados para Negóc
 
 Classificação binária diária por UF × BR: estimar a ocorrência de pelo menos um sinistro registrado pela PRF. O Roadcast é um artefato experimental de pesquisa, não um sistema operacional implantado.
 
-A elevada discriminação global não implica capacidade equivalente de antecipar variações temporais dentro de uma rodovia. A frequência histórica fixa reproduz quase toda a habilidade discriminatória global do XGBoost acima do acaso; os modelos supervisionados apresentam ROC-AUC macro intrarrodovia próxima de 0,5.
+A elevada discriminação global não implica capacidade equivalente de antecipar variações temporais dentro de uma rodovia. A frequência histórica fixa reproduz quase toda a habilidade discriminatória global do XGBoost acima da prevalência em AP. A referência suavizada S apresenta a melhor ROC-AUC global e as menores perdas probabilísticas no teste; os intervalos básicos não sustentam superioridade consistente dos modelos supervisionados frente a F ou S. A referência semanal W, complementar e retrospectiva, supera RL e XGB em ROC-AUC macro intrarrodovia, sem dominar todas as métricas. O sinal temporal identificado permanece limitado.
 
 ## Dados e protocolo
 
@@ -50,26 +50,16 @@ AP de F: 0,8250; AP do XGB: 0,8285. Macro ROC considera unidades com ambas as cl
 
 ## Experimentos complementares
 
-Seções 10.1–10.10: limiares, estratos, ablação, discriminação intrarrodovia, consolidação de métricas, calibração, universo elegível, redundância, interpretabilidade e redução de atributos.
-
-Seções 11.1–11.9:
-1. Frequência histórica fixa.
-2. Ablação do calendário intrarrodovia.
-3. Importância por permutação intrarrodovia.
-4. Parcimônia intrarrodovia.
-5. Bootstrap pareado por unidade rodoviária.
-6. Suavização inspirada em Bayes Empírico.
-7. Laplace e Brier Skill Score relativo a F.
-8. Saturação do alvo e autocorrelação temporal.
-9. Volume de alertas e implicações operacionais.
+O notebook inclui avaliações de limiares, estratos, ablação, discriminação intrarrodovia, calibração, redundância, interpretabilidade, parcimônia, bootstrap pareado, suavização, saturação, autocorrelação e alertas retrospectivos. Os intervalos básicos constituem a análise principal; os percentílicos e BCa são análises de sensibilidade.
 
 ## Estrutura
 
-- `data/`: nove CSVs anuais da PRF.
+- `data/`: nove CSVs anuais da PRF, obtidos separadamente.
 - `notebooks/roadcast_pipeline.ipynb`: fluxo científico.
 - `resultados/`: tabelas e figuras de referência.
 - `docs/`: protocolo de reprodução e model card.
 - `requirements.txt`: dependências.
+- `CHECKSUMS.txt`: registro estático de integridade dos nove CSVs.
 
 ## Reprodução
 
@@ -81,7 +71,7 @@ python -m pip install -r requirements.txt
 
 Coloque os nove arquivos `datatran2017.csv` a `datatran2025.csv` em `data/` (separador `;`, cp1252). A primeira célula consolida os dados. Abra o notebook em Jupyter ou VS Code/Cursor, selecione o kernel e execute Run All. A última seção exporta os resultados finais. Consulte `docs/REPRODUTIBILIDADE.md`.
 
-A versão refatorada foi verificada estaticamente, mas ainda não foi executada integralmente. As tabelas e imagens distribuídas são referências da execução anterior. A referência W é pós-hoc; intervalos básicos são a análise principal, com percentílico e BCa como sensibilidade.
+A revisão científica de base é `afbf700d9a7f7e01c1f3581bc243e68ae3617f00`; a identificação de distribuição da V07 para a banca é `v1.1-banca`. A tag anterior, `v1.0-defesa`, preserva a revisão que foi reexecutada em ambiente isolado em 04/12/2026. Para a revisão refatorada, o autor informou a execução completa em kernel limpo, com 120 células de código executadas e sem saídas de erro no notebook salvo. Não se trata de reprodução independente. Em 06/12/2026, os nove hashes locais coincidiram com o registro histórico. A data original de download não foi recuperada.
 
 ## Limitações e uso responsável
 
