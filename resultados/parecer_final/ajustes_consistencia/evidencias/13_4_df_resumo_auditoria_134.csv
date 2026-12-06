@@ -1,0 +1,5 @@
+verificacao,esperado,validado,maior_diferenca_absoluta,aprovado
+Métricas globais originais,42,42,0,True
+Intervalos de calibração originais,60,60,0,True
+Consistência com a seção 12.2,24,24,0,True
+Reconstrução matemática,48,48,0,True

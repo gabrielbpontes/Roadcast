@@ -1,0 +1,5 @@
+modelo,referencia,delta_vp,delta_fp,delta_fn,delta_vn,delta_alertas
+Regressão Logística,Frequência histórica fixa,281,1722,-281,-1722,2003
+Regressão Logística,Histórico 30 dias,-4,-930,4,930,-934
+XGBoost,Frequência histórica fixa,179,1272,-179,-1272,1451
+XGBoost,Histórico 30 dias,-106,-1380,106,1380,-1486

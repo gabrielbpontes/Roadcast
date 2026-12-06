@@ -1,0 +1,19 @@
+contraste,modelo,referencia,metrica,delta_pontual,ic_basico_inf,ic_basico_sup,basico_inclui_zero,inclui_zero_reconstruido,interpretacao,ordem_contraste,ordem_metrica
+XGB - F,XGBoost,Frequência histórica fixa,average_precision,0.0035274131273103082,-0.00087511534884699912,0.0042229855804910982,True,True,Inconclusivo,0,0
+RL - F,Regressão Logística,Frequência histórica fixa,average_precision,0.0011066271571180675,-0.003074893403451056,0.0016726338702763299,True,True,Inconclusivo,1,0
+XGB - H,XGBoost,Histórico 30 dias,average_precision,0.016354522238659186,0.014017810398713585,0.01836406245259534,False,False,Favorece ML,2,0
+RL - H,Regressão Logística,Histórico 30 dias,average_precision,0.013933736268466945,0.012062545651636541,0.015614295441609485,False,False,Favorece ML,3,0
+XGB - S,XGBoost,Histórico suavizado,average_precision,0.00010010616925859583,-0.0016529404832858552,0.0010926623179919742,True,True,Inconclusivo,4,0
+RL - S,Regressão Logística,Histórico suavizado,average_precision,-0.0023206798009336449,-0.0040939068694818975,-0.0011682569694645901,False,False,Favorece referência,5,0
+XGB - F,XGBoost,Frequência histórica fixa,roc_auc,0.00015608684873447132,-0.0018769475921667613,0.0018273582536980886,True,True,Inconclusivo,0,1
+RL - F,Regressão Logística,Frequência histórica fixa,roc_auc,-0.0019894993624527402,-0.004088593896489425,-0.00026015787913870889,False,False,Favorece referência,1,1
+XGB - H,XGBoost,Histórico 30 dias,roc_auc,0.004474617578314577,0.0036225919100367713,0.0050640400885723332,False,False,Favorece ML,2,1
+RL - H,Regressão Logística,Histórico 30 dias,roc_auc,0.0023290313671273655,0.0009984235393554839,0.003520682624749358,False,False,Favorece ML,3,1
+XGB - S,XGBoost,Histórico suavizado,roc_auc,-0.0012735668873199435,-0.0023591925713055571,-0.00034118150813443587,False,False,Favorece referência,4,1
+RL - S,Regressão Logística,Histórico suavizado,roc_auc,-0.003419153098507155,-0.0047949795157076723,-0.002122251535291839,False,False,Favorece referência,5,1
+XGB - F,XGBoost,Frequência histórica fixa,f2_score,-0.0016748977456326752,-0.0052797208915973939,0.0012617538269187514,True,True,Inconclusivo,0,2
+RL - F,Regressão Logística,Frequência histórica fixa,f2_score,-0.0012927506355758789,-0.0043830163066519356,0.0013876823460596708,True,True,Inconclusivo,1,2
+XGB - H,XGBoost,Histórico 30 dias,f2_score,0.0039798288551229355,0.0022536934722915212,0.0054061123018686961,False,False,Favorece ML,2,2
+RL - H,Regressão Logística,Histórico 30 dias,f2_score,0.0043619759651797319,0.0021914727869602841,0.0065626014213247871,False,False,Favorece ML,3,2
+XGB - S,XGBoost,Histórico suavizado,f2_score,-0.0024420278784906824,-0.0048577875312577398,-0.00046082420448118055,False,False,Favorece referência,4,2
+RL - S,Regressão Logística,Histórico suavizado,f2_score,-0.002059880768433886,-0.0041013916583715979,-7.1599434280947456e-05,False,False,Favorece referência,5,2

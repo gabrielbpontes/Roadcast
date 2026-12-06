@@ -1,0 +1,8 @@
+indicador,valor_esperado,valor_observado,diferenca_absoluta,validado
+delta_vp,179,179,0,True
+delta_fp,1272,1272,0,True
+delta_fn,-179,-179,0,True
+delta_vn,-1272,-1272,0,True
+delta_alertas,1451,1451,0,True
+alertas_por_vp_adicional,8.1061452513966472,8.1061452513966472,0,True
+fp_por_vp_adicional,7.1061452513966481,7.1061452513966481,0,True

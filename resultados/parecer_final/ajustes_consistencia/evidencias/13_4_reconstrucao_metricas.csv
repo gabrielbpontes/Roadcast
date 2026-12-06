@@ -1,0 +1,49 @@
+modelo,conjunto,metrica,valor_original,valor_reconstruido,diferenca_absoluta,validado
+Frequência histórica fixa,validacao,brier_score,0.12755290621497253,0.12755290621497253,0,True
+Frequência histórica fixa,validacao,brier_referencia,0.22893148764820642,0.22893148764820642,0,True
+Frequência histórica fixa,validacao,brier_skill_score,0.44283371621216194,0.44283371621216194,0,True
+Frequência histórica fixa,validacao,vies_probabilidade,-0.017379625650583153,-0.017379625650583153,0,True
+Frequência histórica fixa,teste,brier_score,0.12760226440823735,0.12760226440823735,0,True
+Frequência histórica fixa,teste,brier_referencia,0.22717551958249119,0.22717551958249119,0,True
+Frequência histórica fixa,teste,brier_skill_score,0.43830979393049052,0.43830979393049052,0,True
+Frequência histórica fixa,teste,vies_probabilidade,-0.012011871620569214,-0.012011871620569214,0,True
+Histórico 30 dias,validacao,brier_score,0.12906231356088804,0.12906231356088804,0,True
+Histórico 30 dias,validacao,brier_referencia,0.22893148764820642,0.22893148764820642,0,True
+Histórico 30 dias,validacao,brier_skill_score,0.43624044517976035,0.43624044517976035,0,True
+Histórico 30 dias,validacao,vies_probabilidade,-0.00050487051556191709,-0.00050487051556191709,0,True
+Histórico 30 dias,teste,brier_score,0.12923053404804449,0.12923053404804449,0,True
+Histórico 30 dias,teste,brier_referencia,0.22717551958249119,0.22717551958249119,0,True
+Histórico 30 dias,teste,brier_skill_score,0.43114234189692802,0.43114234189692802,0,True
+Histórico 30 dias,teste,vies_probabilidade,6.6309311097800805e-05,6.6309311097800805e-05,0,True
+Histórico suavizado,validacao,brier_score,0.12658442443158649,0.12658442443158649,0,True
+Histórico suavizado,validacao,brier_referencia,0.22893148764820642,0.22893148764820642,0,True
+Histórico suavizado,validacao,brier_skill_score,0.44706415997214954,0.44706415997214954,0,True
+Histórico suavizado,validacao,vies_probabilidade,-0.011754707272242648,-0.011754707272242648,0,True
+Histórico suavizado,teste,brier_score,0.12665406581734928,0.12665406581734928,0,True
+Histórico suavizado,teste,brier_referencia,0.22717551958249119,0.22717551958249119,0,True
+Histórico suavizado,teste,brier_skill_score,0.44248365294765357,0.44248365294765357,0,True
+Histórico suavizado,teste,vies_probabilidade,-0.0079858113100135797,-0.0079858113100135797,0,True
+Histórico semanal,validacao,brier_score,0.12713236675559639,0.12713236675559639,0,True
+Histórico semanal,validacao,brier_referencia,0.22893148764820642,0.22893148764820642,0,True
+Histórico semanal,validacao,brier_skill_score,0.44467068265000886,0.44467068265000886,0,True
+Histórico semanal,validacao,vies_probabilidade,-0.01748072174565829,-0.01748072174565829,0,True
+Histórico semanal,teste,brier_score,0.12716622087145008,0.12716622087145008,0,True
+Histórico semanal,teste,brier_referencia,0.22717551958249119,0.22717551958249119,0,True
+Histórico semanal,teste,brier_skill_score,0.44022920645164887,0.44022920645164887,0,True
+Histórico semanal,teste,vies_probabilidade,-0.012080292734721554,-0.012080292734721554,0,True
+Regressão Logística,validacao,brier_score,0.12802877576059524,0.12802877576059524,0,True
+Regressão Logística,validacao,brier_referencia,0.22893148764820642,0.22893148764820642,0,True
+Regressão Logística,validacao,brier_skill_score,0.44075506136869202,0.44075506136869202,0,True
+Regressão Logística,validacao,vies_probabilidade,-0.0023536683911249967,-0.0023536683911249967,0,True
+Regressão Logística,teste,brier_score,0.12810833852701958,0.12810833852701958,0,True
+Regressão Logística,teste,brier_referencia,0.22717551958249119,0.22717551958249119,0,True
+Regressão Logística,teste,brier_skill_score,0.43608211499874516,0.43608211499874516,0,True
+Regressão Logística,teste,vies_probabilidade,-0.00066731224104227271,-0.00066731224104227271,0,True
+XGBoost,validacao,brier_score,0.12700397440173172,0.12700397440173172,0,True
+XGBoost,validacao,brier_referencia,0.22893148764820642,0.22893148764820642,0,True
+XGBoost,validacao,brier_skill_score,0.44523151574109499,0.44523151574109499,0,True
+XGBoost,validacao,vies_probabilidade,-0.0033451014792221789,-0.0033451014792221789,0,True
+XGBoost,teste,brier_score,0.12699896315914619,0.12699896315914619,0,True
+XGBoost,teste,brier_referencia,0.22717551958249119,0.22717551958249119,0,True
+XGBoost,teste,brier_skill_score,0.4409654552896014,0.4409654552896014,0,True
+XGBoost,teste,vies_probabilidade,-0.0015523401204831644,-0.0015523401204831644,0,True

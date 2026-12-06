@@ -1,0 +1,8 @@
+verificacao,esperado,observado,validado
+Registros individuais pareados,6420,6420,True
+Correspondência do universo binário,6420,6420,True
+Agregações pareadas reconstruídas,120,120,True
+Agregações por faixa reconstruídas,600,600,True
+Médias ponderadas reconstruídas,30,30,True
+Valores de autocorrelação preservados,180,180,True
+Quantidades de unidades preservadas,180,180,True

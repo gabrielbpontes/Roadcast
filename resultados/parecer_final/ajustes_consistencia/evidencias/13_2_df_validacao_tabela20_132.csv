@@ -1,0 +1,9 @@
+modelo,metrica,valor_esperado,valor_observado,validado
+Regressão Logística,delta_ap_global,0.001284,0.001284,True
+Regressão Logística,delta_ap_macro,0.016729999999999998,0.016729999999999998,True
+Regressão Logística,delta_roc_auc_global,0.0010349999999999999,0.0010349999999999999,True
+Regressão Logística,delta_roc_auc_macro,0.038883000000000001,0.038883000000000001,True
+XGBoost,delta_ap_global,0.0017409999999999999,0.0017409999999999999,True
+XGBoost,delta_ap_macro,0.018199,0.018199,True
+XGBoost,delta_roc_auc_global,0.00131,0.00131,True
+XGBoost,delta_roc_auc_macro,0.035061000000000002,0.035061000000000002,True

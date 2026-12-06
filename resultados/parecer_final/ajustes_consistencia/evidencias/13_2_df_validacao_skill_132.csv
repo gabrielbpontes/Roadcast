@@ -1,0 +1,5 @@
+modelo,configuracao,ap_skill_original,ap_skill_reconstruido,diferenca_absoluta,validado
+Regressão Logística,Completa,0.035087823114300164,0.035087823114300164,0,True
+Regressão Logística,Histórico,-0.0047372839081440896,-0.0047372839081440896,0,True
+XGBoost,Completa,0.056704190526616363,0.056704190526616363,0,True
+XGBoost,Histórico,-0.0012303363273743668,-0.0012303363273743668,0,True

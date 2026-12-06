@@ -1,0 +1,61 @@
+modelo,sigla,intervalo,observacoes
+Frequência histórica fixa,F,"(-0.001, 0.1]",25185
+Frequência histórica fixa,F,"(0.1, 0.2]",12410
+Frequência histórica fixa,F,"(0.2, 0.3]",11315
+Frequência histórica fixa,F,"(0.3, 0.4]",7665
+Frequência histórica fixa,F,"(0.4, 0.5]",4015
+Frequência histórica fixa,F,"(0.5, 0.6]",5110
+Frequência histórica fixa,F,"(0.6, 0.7]",2555
+Frequência histórica fixa,F,"(0.7, 0.8]",3285
+Frequência histórica fixa,F,"(0.8, 0.9]",5475
+Frequência histórica fixa,F,"(0.9, 1.0]",6935
+Histórico 30 dias,H,"(-0.001, 0.1]",28320
+Histórico 30 dias,H,"(0.1, 0.2]",11029
+Histórico 30 dias,H,"(0.2, 0.3]",8717
+Histórico 30 dias,H,"(0.3, 0.4]",6833
+Histórico 30 dias,H,"(0.4, 0.5]",5282
+Histórico 30 dias,H,"(0.5, 0.6]",4701
+Histórico 30 dias,H,"(0.6, 0.7]",3320
+Histórico 30 dias,H,"(0.7, 0.8]",3047
+Histórico 30 dias,H,"(0.8, 0.9]",4197
+Histórico 30 dias,H,"(0.9, 1.0]",8504
+Histórico suavizado,S,"(-0.001, 0.1]",25313
+Histórico suavizado,S,"(0.1, 0.2]",12997
+Histórico suavizado,S,"(0.2, 0.3]",9502
+Histórico suavizado,S,"(0.3, 0.4]",7852
+Histórico suavizado,S,"(0.4, 0.5]",4938
+Histórico suavizado,S,"(0.5, 0.6]",4647
+Histórico suavizado,S,"(0.6, 0.7]",3304
+Histórico suavizado,S,"(0.7, 0.8]",2527
+Histórico suavizado,S,"(0.8, 0.9]",5318
+Histórico suavizado,S,"(0.9, 1.0]",7552
+Histórico semanal,W,"(-0.001, 0.1]",26027
+Histórico semanal,W,"(0.1, 0.2]",12511
+Histórico semanal,W,"(0.2, 0.3]",10069
+Histórico semanal,W,"(0.3, 0.4]",7507
+Histórico semanal,W,"(0.4, 0.5]",4796
+Histórico semanal,W,"(0.5, 0.6]",4169
+Histórico semanal,W,"(0.6, 0.7]",3231
+Histórico semanal,W,"(0.7, 0.8]",2973
+Histórico semanal,W,"(0.8, 0.9]",5319
+Histórico semanal,W,"(0.9, 1.0]",7348
+Regressão Logística,RL,"(-0.001, 0.1]",23629
+Regressão Logística,RL,"(0.1, 0.2]",16110
+Regressão Logística,RL,"(0.2, 0.3]",9186
+Regressão Logística,RL,"(0.3, 0.4]",6632
+Regressão Logística,RL,"(0.4, 0.5]",4880
+Regressão Logística,RL,"(0.5, 0.6]",3935
+Regressão Logística,RL,"(0.6, 0.7]",3279
+Regressão Logística,RL,"(0.7, 0.8]",2843
+Regressão Logística,RL,"(0.8, 0.9]",3895
+Regressão Logística,RL,"(0.9, 1.0]",9561
+XGBoost,XGB,"(-0.001, 0.1]",24389
+XGBoost,XGB,"(0.1, 0.2]",13059
+XGBoost,XGB,"(0.2, 0.3]",10607
+XGBoost,XGB,"(0.3, 0.4]",7126
+XGBoost,XGB,"(0.4, 0.5]",4839
+XGBoost,XGB,"(0.5, 0.6]",4869
+XGBoost,XGB,"(0.6, 0.7]",3232
+XGBoost,XGB,"(0.7, 0.8]",2663
+XGBoost,XGB,"(0.8, 0.9]",4647
+XGBoost,XGB,"(0.9, 1.0]",8519

@@ -1,0 +1,9 @@
+verificacao,esperado,observado,validado
+Configurações originais recuperadas,4,4,True
+Configurações consolidadas,6,6,True
+Referência S incorporada,1,1,True
+Referência W incorporada como pós-hoc,1,1,True
+Avaliações individuais intrarrodovia,1284,1284,True
+Unidades rodoviárias elegíveis,214,214,True
+Configurações com universo comum,6,6,True
+Métricas ROC-AUC válidas,12,12,True

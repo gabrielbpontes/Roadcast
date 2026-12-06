@@ -1,0 +1,8 @@
+verificacao,esperado,observado,validado
+Painéis representados,2,2,True
+Curvas representadas,6,6,True
+Defasagens representadas,30,30,True
+Pontos gráficos representados,180,180,True
+Valores de autocorrelação preservados,180,180,True
+Curvas integralmente preservadas,6,6,True
+Escala vertical compartilhada,1,1,True

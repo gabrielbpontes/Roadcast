@@ -1,0 +1,6 @@
+contraste,modelo,referencia,delta_vp,delta_fp,delta_fn,delta_vn,delta_alertas,alertas_por_vp_adicional,fp_por_vp_adicional,comportamento_operacional,tipo_analise
+H - F,Histórico 30 dias,Frequência histórica fixa,285,2652,-285,-2652,2937,10.305263157894737,9.3052631578947373,Ganho de VP com aumento de FP,Comparação com referência principal
+S - F,Histórico suavizado,Frequência histórica fixa,16,-74,-16,74,-58,-3.625,-4.625,Ganho de VP com redução de FP,Comparação com referência principal
+W - F,Histórico semanal,Frequência histórica fixa,102,152,-102,-152,254,2.4901960784313726,1.4901960784313726,Ganho de VP com aumento de FP,Complementar pós-hoc
+RL - F,Regressão Logística,Frequência histórica fixa,281,1722,-281,-1722,2003,7.1281138790035588,6.1281138790035588,Ganho de VP com aumento de FP,Comparação com referência principal
+XGB - F,XGBoost,Frequência histórica fixa,179,1272,-179,-1272,1451,8.1061452513966472,7.1061452513966481,Ganho de VP com aumento de FP,Comparação com referência principal

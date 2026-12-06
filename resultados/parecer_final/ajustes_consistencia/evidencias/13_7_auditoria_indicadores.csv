@@ -1,0 +1,41 @@
+modelo,metrica,valor_original,valor_reconstruido,diferenca_absoluta,validado
+Frequência histórica fixa,total_alertas,48545,48545,0,True
+Frequência histórica fixa,alertas_dia,133,133,0,True
+Frequência histórica fixa,alertas_verdadeiros_dia,73.441095890410963,73.441095890410963,0,True
+Frequência histórica fixa,alertas_falsos_dia,59.558904109589044,59.558904109589044,0,True
+Frequência histórica fixa,ocorrencias_nao_identificadas_dia,6.7013698630136984,6.7013698630136984,0,True
+Histórico 30 dias,total_alertas,51482,51482,0,True
+Histórico 30 dias,alertas_dia,141.04657534246576,141.04657534246576,0,True
+Histórico 30 dias,alertas_verdadeiros_dia,74.221917808219175,74.221917808219175,0,True
+Histórico 30 dias,alertas_falsos_dia,66.824657534246569,66.824657534246569,0,True
+Histórico 30 dias,ocorrencias_nao_identificadas_dia,5.9205479452054792,5.9205479452054792,0,True
+Histórico com Laplace,total_alertas,51482,51482,0,True
+Histórico com Laplace,alertas_dia,141.04657534246576,141.04657534246576,0,True
+Histórico com Laplace,alertas_verdadeiros_dia,74.221917808219175,74.221917808219175,0,True
+Histórico com Laplace,alertas_falsos_dia,66.824657534246569,66.824657534246569,0,True
+Histórico com Laplace,ocorrencias_nao_identificadas_dia,5.9205479452054792,5.9205479452054792,0,True
+Histórico suavizado,total_alertas,48487,48487,0,True
+Histórico suavizado,alertas_dia,132.84109589041097,132.84109589041097,0,True
+Histórico suavizado,alertas_verdadeiros_dia,73.484931506849321,73.484931506849321,0,True
+Histórico suavizado,alertas_falsos_dia,59.356164383561641,59.356164383561641,0,True
+Histórico suavizado,ocorrencias_nao_identificadas_dia,6.6575342465753424,6.6575342465753424,0,True
+Histórico semanal,total_alertas,48799,48799,0,True
+Histórico semanal,alertas_dia,133.6958904109589,133.6958904109589,0,True
+Histórico semanal,alertas_verdadeiros_dia,73.720547945205482,73.720547945205482,0,True
+Histórico semanal,alertas_falsos_dia,59.975342465753428,59.975342465753428,0,True
+Histórico semanal,ocorrencias_nao_identificadas_dia,6.4219178082191783,6.4219178082191783,0,True
+Regressão Logística,total_alertas,50548,50548,0,True
+Regressão Logística,alertas_dia,138.48767123287672,138.48767123287672,0,True
+Regressão Logística,alertas_verdadeiros_dia,74.210958904109589,74.210958904109589,0,True
+Regressão Logística,alertas_falsos_dia,64.276712328767118,64.276712328767118,0,True
+Regressão Logística,ocorrencias_nao_identificadas_dia,5.9315068493150687,5.9315068493150687,0,True
+XGBoost,total_alertas,49996,49996,0,True
+XGBoost,alertas_dia,136.97534246575341,136.97534246575341,0,True
+XGBoost,alertas_verdadeiros_dia,73.93150684931507,73.93150684931507,0,True
+XGBoost,alertas_falsos_dia,63.043835616438358,63.043835616438358,0,True
+XGBoost,ocorrencias_nao_identificadas_dia,6.2109589041095887,6.2109589041095887,0,True
+Regra estática (>10%),total_alertas,58765,58765,0,True
+Regra estática (>10%),alertas_dia,161,161,0,True
+Regra estática (>10%),alertas_verdadeiros_dia,77.265753424657532,77.265753424657532,0,True
+Regra estática (>10%),alertas_falsos_dia,83.734246575342468,83.734246575342468,0,True
+Regra estática (>10%),ocorrencias_nao_identificadas_dia,2.8767123287671232,2.8767123287671232,0,True

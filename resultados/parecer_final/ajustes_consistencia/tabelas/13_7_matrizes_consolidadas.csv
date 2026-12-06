@@ -1,0 +1,9 @@
+modelo,vp,fp,fn,vn,total_alertas,observacoes,sigla
+Frequência histórica fixa,26806,21739,2446,32959,48545,83950,F
+Histórico 30 dias,27091,24391,2161,30307,51482,83950,H
+Histórico com Laplace,27091,24391,2161,30307,51482,83950,H + Laplace
+Histórico suavizado,26822,21665,2430,33033,48487,83950,S
+Histórico semanal,26908,21891,2344,32807,48799,83950,W*
+Regressão Logística,27087,23461,2165,31237,50548,83950,RL
+XGBoost,26985,23011,2267,31687,49996,83950,XGB
+Regra estática (>10%),28202,30563,1050,24135,58765,83950,Regra (>10%)

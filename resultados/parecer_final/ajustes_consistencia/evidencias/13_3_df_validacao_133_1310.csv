@@ -1,0 +1,10 @@
+verificacao,esperado,observado,maior_diferenca_absoluta,validado
+Reconstrução de delta_vp,4,4,0,True
+Reconstrução de delta_fp,4,4,0,True
+Reconstrução de delta_fn,4,4,0,True
+Reconstrução de delta_vn,4,4,0,True
+Reconstrução de delta_alertas,4,4,0,True
+Conservação dos positivos reais,4,4,,True
+Conservação dos negativos reais,4,4,,True
+Consistência do total de alertas,4,4,,True
+Hierarquia das referências preservada,4,4,,True

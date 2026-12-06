@@ -1,0 +1,11 @@
+grupo,modelo,valor_esperado,valor_renderizado,diferenca_absoluta,validado
+Contagem histórica,Regressão Logística,0.16129584862997576,0.16129584862997576,0,True
+Contagem histórica,XGBoost,0.43147854087619181,0.43147854087619181,0,True
+Frequência histórica,Regressão Logística,0.15446841837720673,0.15446841837720673,0,True
+Frequência histórica,XGBoost,0.0021539801500378374,0.0021539801500378374,0,True
+Identificação espacial,Regressão Logística,0.02450808509390353,0.02450808509390353,0,True
+Identificação espacial,XGBoost,0.004269679478209454,0.004269679478209454,0,True
+Calendário,Regressão Logística,0.0037691680841173913,0.0037691680841173913,0,True
+Calendário,XGBoost,0.0058742611825058026,0.0058742611825058026,0,True
+Defasagens temporais,Regressão Logística,1.881118928647174e-05,1.881118928647174e-05,0,True
+Defasagens temporais,XGBoost,1.8228124878261197e-05,1.8228124878261197e-05,0,True

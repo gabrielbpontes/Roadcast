@@ -1,0 +1,5 @@
+contraste,modelo,referencia,prioridade_referencia,delta_vp,delta_fp,delta_fn,delta_vn,delta_alertas
+RL - F,Regressão Logística,Frequência histórica fixa,Principal,281,1722,-281,-1722,2003
+XGB - F,XGBoost,Frequência histórica fixa,Principal,179,1272,-179,-1272,1451
+RL - H,Regressão Logística,Histórico 30 dias,Secundária,-4,-930,4,930,-934
+XGB - H,XGBoost,Histórico 30 dias,Secundária,-106,-1380,106,1380,-1486

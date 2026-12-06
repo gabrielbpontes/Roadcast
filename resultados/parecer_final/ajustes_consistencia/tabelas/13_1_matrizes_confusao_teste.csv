@@ -1,0 +1,7 @@
+modelo,verdadeiros_positivos,falsos_positivos,falsos_negativos,verdadeiros_negativos,total_observacoes,positivos_reais,negativos_reais,total_alertas
+Frequência histórica fixa,26806,21739,2446,32959,83950,29252,54698,48545
+Histórico 30 dias,27091,24391,2161,30307,83950,29252,54698,51482
+Histórico suavizado,26822,21665,2430,33033,83950,29252,54698,48487
+Histórico semanal,26908,21891,2344,32807,83950,29252,54698,48799
+Regressão Logística,27087,23461,2165,31237,83950,29252,54698,50548
+XGBoost,26985,23011,2267,31687,83950,29252,54698,49996

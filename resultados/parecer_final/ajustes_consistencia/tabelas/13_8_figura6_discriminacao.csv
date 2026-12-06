@@ -1,0 +1,7 @@
+modelo,prevalencia_global,roc_auc_global,rodovias_avaliadas,prevalencia_media,roc_auc_macro,roc_auc_mediana,sigla,tipo_analise,situacao_figura
+Frequência histórica fixa,0.34844550327575941,0.88317182492651347,214,0.36047881193189091,0.5,0.5,F,Análise original,Configuração original preservada
+Histórico 30 dias,0.34844550327575941,0.87885329419693337,214,0.36047881193189091,0.487051265407908,0.48662945430494209,H,Análise original,Configuração original preservada
+Histórico suavizado,0.34844550327575941,0.88460147866256789,214,0.36047881193189091,0.487051265407908,0.48662945430494209,S,Análise original,Inclusão solicitada no parecer
+Histórico semanal,0.34844550327575941,0.88410698791590059,214,0.36047881193189091,0.54660389364115614,0.5478298525173525,W*,Complementar pós-hoc,Inclusão complementar pós-hoc
+Regressão Logística,0.34844550327575941,0.88118232556406073,214,0.36047881193189091,0.52592323550499498,0.5250612796884474,RL,Análise original,Configuração original preservada
+XGBoost,0.34844550327575941,0.88332791177524794,214,0.36047881193189091,0.52253503817861668,0.5246370125605504,XGB,Análise original,Configuração original preservada

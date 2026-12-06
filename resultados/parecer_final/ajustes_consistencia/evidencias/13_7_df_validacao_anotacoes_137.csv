@@ -1,0 +1,17 @@
+modelo,painel,valor_esperado,valor_renderizado,validado
+Frequência histórica fixa,A,"133,0","133,0",True
+Frequência histórica fixa,B,"6,7","6,7",True
+Histórico 30 dias,A,"141,0","141,0",True
+Histórico 30 dias,B,"5,9","5,9",True
+Histórico com Laplace,A,"141,0","141,0",True
+Histórico com Laplace,B,"5,9","5,9",True
+Histórico suavizado,A,"132,8","132,8",True
+Histórico suavizado,B,"6,7","6,7",True
+Histórico semanal,A,"133,7","133,7",True
+Histórico semanal,B,"6,4","6,4",True
+Regressão Logística,A,"138,5","138,5",True
+Regressão Logística,B,"5,9","5,9",True
+XGBoost,A,"137,0","137,0",True
+XGBoost,B,"6,2","6,2",True
+Regra estática (>10%),A,"161,0","161,0",True
+Regra estática (>10%),B,"2,9","2,9",True

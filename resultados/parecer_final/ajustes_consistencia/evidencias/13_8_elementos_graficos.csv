@@ -1,0 +1,13 @@
+modelo,metrica,valor_esperado,valor_renderizado,diferenca_absoluta,validado
+Frequência histórica fixa,ROC-AUC global,0.88317182492651347,0.88317182492651347,0,True
+Frequência histórica fixa,ROC-AUC macro intrarrodovia,0.5,0.5,0,True
+Histórico 30 dias,ROC-AUC global,0.87885329419693337,0.87885329419693337,0,True
+Histórico 30 dias,ROC-AUC macro intrarrodovia,0.487051265407908,0.487051265407908,0,True
+Histórico suavizado,ROC-AUC global,0.88460147866256789,0.88460147866256789,0,True
+Histórico suavizado,ROC-AUC macro intrarrodovia,0.487051265407908,0.487051265407908,0,True
+Histórico semanal,ROC-AUC global,0.88410698791590059,0.88410698791590059,0,True
+Histórico semanal,ROC-AUC macro intrarrodovia,0.54660389364115614,0.54660389364115614,0,True
+Regressão Logística,ROC-AUC global,0.88118232556406073,0.88118232556406073,0,True
+Regressão Logística,ROC-AUC macro intrarrodovia,0.52592323550499498,0.52592323550499498,0,True
+XGBoost,ROC-AUC global,0.88332791177524794,0.88332791177524794,0,True
+XGBoost,ROC-AUC macro intrarrodovia,0.52253503817861668,0.52253503817861668,0,True

@@ -1,0 +1,7 @@
+verificacao,esperado,observado,validado
+Defasagens da comparação pareada,30,30,True
+Resultados por faixa histórica,120,120,True
+Faixas históricas recuperadas,4,4,True
+Unidades elegíveis por defasagem,214,214,True
+Curvas recuperadas,6,6,True
+Pontos gráficos recuperados,180,180,True

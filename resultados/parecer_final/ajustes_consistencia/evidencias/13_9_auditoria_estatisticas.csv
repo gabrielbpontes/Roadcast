@@ -1,0 +1,81 @@
+modelo,grupo,metrica,valor_original,valor_reconstruido,diferenca_absoluta,validado
+Regressão Logística,Contagem histórica,quantidade_atributos,3,3,0,True
+Regressão Logística,Frequência histórica,quantidade_atributos,3,3,0,True
+Regressão Logística,Identificação espacial,quantidade_atributos,2,2,0,True
+Regressão Logística,Calendário,quantidade_atributos,7,7,0,True
+Regressão Logística,Defasagens temporais,quantidade_atributos,4,4,0,True
+XGBoost,Contagem histórica,quantidade_atributos,3,3,0,True
+XGBoost,Calendário,quantidade_atributos,7,7,0,True
+XGBoost,Identificação espacial,quantidade_atributos,2,2,0,True
+XGBoost,Frequência histórica,quantidade_atributos,3,3,0,True
+XGBoost,Defasagens temporais,quantidade_atributos,4,4,0,True
+Regressão Logística,Contagem histórica,repeticoes,10,10,0,True
+Regressão Logística,Frequência histórica,repeticoes,10,10,0,True
+Regressão Logística,Identificação espacial,repeticoes,10,10,0,True
+Regressão Logística,Calendário,repeticoes,10,10,0,True
+Regressão Logística,Defasagens temporais,repeticoes,10,10,0,True
+XGBoost,Contagem histórica,repeticoes,10,10,0,True
+XGBoost,Calendário,repeticoes,10,10,0,True
+XGBoost,Identificação espacial,repeticoes,10,10,0,True
+XGBoost,Frequência histórica,repeticoes,10,10,0,True
+XGBoost,Defasagens temporais,repeticoes,10,10,0,True
+Regressão Logística,Contagem histórica,ap_original,0.82725908328207809,0.82725908328207809,0,True
+Regressão Logística,Frequência histórica,ap_original,0.82725908328207809,0.82725908328207809,0,True
+Regressão Logística,Identificação espacial,ap_original,0.82725908328207809,0.82725908328207809,0,True
+Regressão Logística,Calendário,ap_original,0.82725908328207809,0.82725908328207809,0,True
+Regressão Logística,Defasagens temporais,ap_original,0.82725908328207809,0.82725908328207809,0,True
+XGBoost,Contagem histórica,ap_original,0.83026481210040892,0.83026481210040892,0,True
+XGBoost,Calendário,ap_original,0.83026481210040892,0.83026481210040892,0,True
+XGBoost,Identificação espacial,ap_original,0.83026481210040892,0.83026481210040892,0,True
+XGBoost,Frequência histórica,ap_original,0.83026481210040892,0.83026481210040892,0,True
+XGBoost,Defasagens temporais,ap_original,0.83026481210040892,0.83026481210040892,0,True
+Regressão Logística,Contagem histórica,ap_permutada_media,0.66596323465210228,0.66596323465210228,0,True
+Regressão Logística,Frequência histórica,ap_permutada_media,0.67279066490487138,0.67279066490487138,0,True
+Regressão Logística,Identificação espacial,ap_permutada_media,0.80275099818817464,0.80275099818817464,0,True
+Regressão Logística,Calendário,ap_permutada_media,0.82348991519796066,0.82348991519796066,0,True
+Regressão Logística,Defasagens temporais,ap_permutada_media,0.82724027209279161,0.82724027209279161,0,True
+XGBoost,Contagem histórica,ap_permutada_media,0.39878627122421706,0.39878627122421706,0,True
+XGBoost,Calendário,ap_permutada_media,0.82439055091790314,0.82439055091790314,0,True
+XGBoost,Identificação espacial,ap_permutada_media,0.82599513262219948,0.82599513262219948,0,True
+XGBoost,Frequência histórica,ap_permutada_media,0.82811083195037105,0.82811083195037105,0,True
+XGBoost,Defasagens temporais,ap_permutada_media,0.83024658397553064,0.83024658397553064,0,True
+Regressão Logística,Contagem histórica,queda_ap_media,0.16129584862997576,0.16129584862997576,0,True
+Regressão Logística,Frequência histórica,queda_ap_media,0.15446841837720673,0.15446841837720673,0,True
+Regressão Logística,Identificação espacial,queda_ap_media,0.02450808509390353,0.02450808509390353,0,True
+Regressão Logística,Calendário,queda_ap_media,0.0037691680841173913,0.0037691680841173913,0,True
+Regressão Logística,Defasagens temporais,queda_ap_media,1.881118928647174e-05,1.881118928647174e-05,0,True
+XGBoost,Contagem histórica,queda_ap_media,0.43147854087619181,0.43147854087619181,0,True
+XGBoost,Calendário,queda_ap_media,0.0058742611825058026,0.0058742611825058026,0,True
+XGBoost,Identificação espacial,queda_ap_media,0.004269679478209454,0.004269679478209454,0,True
+XGBoost,Frequência histórica,queda_ap_media,0.0021539801500378374,0.0021539801500378374,0,True
+XGBoost,Defasagens temporais,queda_ap_media,1.8228124878261197e-05,1.8228124878261197e-05,0,True
+Regressão Logística,Contagem histórica,queda_ap_desvio,0.0043772765860259008,0.0043772765860259008,0,True
+Regressão Logística,Frequência histórica,queda_ap_desvio,0.0039789915396445759,0.0039789915396445759,0,True
+Regressão Logística,Identificação espacial,queda_ap_desvio,0.001656570530947029,0.001656570530947029,0,True
+Regressão Logística,Calendário,queda_ap_desvio,0.0006413366810739293,0.0006413366810739293,0,True
+Regressão Logística,Defasagens temporais,queda_ap_desvio,9.0441968483074198e-05,9.0441968483074198e-05,0,True
+XGBoost,Contagem histórica,queda_ap_desvio,0.0046422045879227171,0.0046422045879227171,0,True
+XGBoost,Calendário,queda_ap_desvio,0.00076576332830079576,0.00076576332830079576,0,True
+XGBoost,Identificação espacial,queda_ap_desvio,0.00099142263782062124,0.00099142263782062124,0,True
+XGBoost,Frequência histórica,queda_ap_desvio,0.000629936505690097,0.000629936505690097,0,True
+XGBoost,Defasagens temporais,queda_ap_desvio,1.5424728080290377e-05,1.5424728080290377e-05,0,True
+Regressão Logística,Contagem histórica,queda_roc_media,0.047746221598089632,0.047746221598089632,0,True
+Regressão Logística,Frequência histórica,queda_roc_media,0.10766255929475184,0.10766255929475184,0,True
+Regressão Logística,Identificação espacial,queda_roc_media,0.03386931223328956,0.03386931223328956,0,True
+Regressão Logística,Calendário,queda_roc_media,0.0032514008006153893,0.0032514008006153893,0,True
+Regressão Logística,Defasagens temporais,queda_roc_media,5.4581631248229454e-05,5.4581631248229454e-05,0,True
+XGBoost,Contagem histórica,queda_roc_media,0.30860412423103822,0.30860412423103822,0,True
+XGBoost,Calendário,queda_roc_media,0.0040089034942813462,0.0040089034942813462,0,True
+XGBoost,Identificação espacial,queda_roc_media,0.0048505066355167045,0.0048505066355167045,0,True
+XGBoost,Frequência histórica,queda_roc_media,0.0020872090348410311,0.0020872090348410311,0,True
+XGBoost,Defasagens temporais,queda_roc_media,6.9296084670100729e-06,6.9296084670100729e-06,0,True
+Regressão Logística,Contagem histórica,queda_roc_desvio,0.0017109644893812321,0.0017109644893812321,0,True
+Regressão Logística,Frequência histórica,queda_roc_desvio,0.0030981994243104755,0.0030981994243104755,0,True
+Regressão Logística,Identificação espacial,queda_roc_desvio,0.0026457083204084507,0.0026457083204084507,0,True
+Regressão Logística,Calendário,queda_roc_desvio,0.00038026483420443156,0.00038026483420443156,0,True
+Regressão Logística,Defasagens temporais,queda_roc_desvio,6.2770264433114142e-05,6.2770264433114142e-05,0,True
+XGBoost,Contagem histórica,queda_roc_desvio,0.0050785385887901022,0.0050785385887901022,0,True
+XGBoost,Calendário,queda_roc_desvio,0.00048627992943415648,0.00048627992943415648,0,True
+XGBoost,Identificação espacial,queda_roc_desvio,0.00080915330418942436,0.00080915330418942436,0,True
+XGBoost,Frequência histórica,queda_roc_desvio,0.00058112141743522623,0.00058112141743522623,0,True
+XGBoost,Defasagens temporais,queda_roc_desvio,2.0537100468357931e-05,2.0537100468357931e-05,0,True

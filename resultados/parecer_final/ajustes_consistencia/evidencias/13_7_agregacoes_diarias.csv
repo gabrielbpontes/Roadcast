@@ -1,0 +1,2556 @@
+modelo,data_inversa,unidades_avaliadas,dias_positivos,alertas,alertas_verdadeiros,alertas_falsos,ocorrencias_nao_identificadas,negativos_corretos
+Frequência histórica fixa,2025-01-01,230,77,133,72,61,5,92
+Frequência histórica fixa,2025-01-02,230,67,133,63,70,4,93
+Frequência histórica fixa,2025-01-03,230,66,133,59,74,7,90
+Frequência histórica fixa,2025-01-04,230,80,133,74,59,6,91
+Frequência histórica fixa,2025-01-05,230,69,133,63,70,6,91
+Frequência histórica fixa,2025-01-06,230,72,133,68,65,4,93
+Frequência histórica fixa,2025-01-07,230,63,133,60,73,3,94
+Frequência histórica fixa,2025-01-08,230,64,133,61,72,3,94
+Frequência histórica fixa,2025-01-09,230,69,133,65,68,4,93
+Frequência histórica fixa,2025-01-10,230,75,133,69,64,6,91
+Frequência histórica fixa,2025-01-11,230,91,133,80,53,11,86
+Frequência histórica fixa,2025-01-12,230,82,133,75,58,7,90
+Frequência histórica fixa,2025-01-13,230,75,133,71,62,4,93
+Frequência histórica fixa,2025-01-14,230,72,133,67,66,5,92
+Frequência histórica fixa,2025-01-15,230,86,133,78,55,8,89
+Frequência histórica fixa,2025-01-16,230,59,133,56,77,3,94
+Frequência histórica fixa,2025-01-17,230,76,133,64,69,12,85
+Frequência histórica fixa,2025-01-18,230,80,133,70,63,10,87
+Frequência histórica fixa,2025-01-19,230,83,133,79,54,4,93
+Frequência histórica fixa,2025-01-20,230,81,133,77,56,4,93
+Frequência histórica fixa,2025-01-21,230,64,133,62,71,2,95
+Frequência histórica fixa,2025-01-22,230,74,133,69,64,5,92
+Frequência histórica fixa,2025-01-23,230,70,133,65,68,5,92
+Frequência histórica fixa,2025-01-24,230,69,133,65,68,4,93
+Frequência histórica fixa,2025-01-25,230,91,133,85,48,6,91
+Frequência histórica fixa,2025-01-26,230,91,133,84,49,7,90
+Frequência histórica fixa,2025-01-27,230,71,133,66,67,5,92
+Frequência histórica fixa,2025-01-28,230,63,133,59,74,4,93
+Frequência histórica fixa,2025-01-29,230,69,133,64,69,5,92
+Frequência histórica fixa,2025-01-30,230,71,133,66,67,5,92
+Frequência histórica fixa,2025-01-31,230,75,133,70,63,5,92
+Frequência histórica fixa,2025-02-01,230,79,133,74,59,5,92
+Frequência histórica fixa,2025-02-02,230,84,133,76,57,8,89
+Frequência histórica fixa,2025-02-03,230,71,133,66,67,5,92
+Frequência histórica fixa,2025-02-04,230,70,133,66,67,4,93
+Frequência histórica fixa,2025-02-05,230,77,133,70,63,7,90
+Frequência histórica fixa,2025-02-06,230,76,133,68,65,8,89
+Frequência histórica fixa,2025-02-07,230,81,133,78,55,3,94
+Frequência histórica fixa,2025-02-08,230,91,133,83,50,8,89
+Frequência histórica fixa,2025-02-09,230,87,133,80,53,7,90
+Frequência histórica fixa,2025-02-10,230,72,133,67,66,5,92
+Frequência histórica fixa,2025-02-11,230,78,133,76,57,2,95
+Frequência histórica fixa,2025-02-12,230,76,133,72,61,4,93
+Frequência histórica fixa,2025-02-13,230,68,133,62,71,6,91
+Frequência histórica fixa,2025-02-14,230,77,133,74,59,3,94
+Frequência histórica fixa,2025-02-15,230,85,133,78,55,7,90
+Frequência histórica fixa,2025-02-16,230,83,133,74,59,9,88
+Frequência histórica fixa,2025-02-17,230,84,133,78,55,6,91
+Frequência histórica fixa,2025-02-18,230,72,133,64,69,8,89
+Frequência histórica fixa,2025-02-19,230,82,133,71,62,11,86
+Frequência histórica fixa,2025-02-20,230,66,133,60,73,6,91
+Frequência histórica fixa,2025-02-21,230,72,133,67,66,5,92
+Frequência histórica fixa,2025-02-22,230,90,133,79,54,11,86
+Frequência histórica fixa,2025-02-23,230,89,133,83,50,6,91
+Frequência histórica fixa,2025-02-24,230,87,133,82,51,5,92
+Frequência histórica fixa,2025-02-25,230,70,133,67,66,3,94
+Frequência histórica fixa,2025-02-26,230,72,133,69,64,3,94
+Frequência histórica fixa,2025-02-27,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-02-28,230,74,133,69,64,5,92
+Frequência histórica fixa,2025-03-01,230,90,133,81,52,9,88
+Frequência histórica fixa,2025-03-02,230,78,133,70,63,8,89
+Frequência histórica fixa,2025-03-03,230,68,133,61,72,7,90
+Frequência histórica fixa,2025-03-04,230,73,133,67,66,6,91
+Frequência histórica fixa,2025-03-05,230,73,133,65,68,8,89
+Frequência histórica fixa,2025-03-06,230,76,133,67,66,9,88
+Frequência histórica fixa,2025-03-07,230,77,133,68,65,9,88
+Frequência histórica fixa,2025-03-08,230,88,133,80,53,8,89
+Frequência histórica fixa,2025-03-09,230,89,133,79,54,10,87
+Frequência histórica fixa,2025-03-10,230,76,133,69,64,7,90
+Frequência histórica fixa,2025-03-11,230,77,133,69,64,8,89
+Frequência histórica fixa,2025-03-12,230,78,133,71,62,7,90
+Frequência histórica fixa,2025-03-13,230,72,133,65,68,7,90
+Frequência histórica fixa,2025-03-14,230,77,133,72,61,5,92
+Frequência histórica fixa,2025-03-15,230,85,133,74,59,11,86
+Frequência histórica fixa,2025-03-16,230,89,133,77,56,12,85
+Frequência histórica fixa,2025-03-17,230,86,133,80,53,6,91
+Frequência histórica fixa,2025-03-18,230,75,133,69,64,6,91
+Frequência histórica fixa,2025-03-19,230,74,133,70,63,4,93
+Frequência histórica fixa,2025-03-20,230,72,133,66,67,6,91
+Frequência histórica fixa,2025-03-21,230,81,133,78,55,3,94
+Frequência histórica fixa,2025-03-22,230,85,133,80,53,5,92
+Frequência histórica fixa,2025-03-23,230,82,133,77,56,5,92
+Frequência histórica fixa,2025-03-24,230,79,133,70,63,9,88
+Frequência histórica fixa,2025-03-25,230,79,133,71,62,8,89
+Frequência histórica fixa,2025-03-26,230,73,133,64,69,9,88
+Frequência histórica fixa,2025-03-27,230,79,133,72,61,7,90
+Frequência histórica fixa,2025-03-28,230,76,133,74,59,2,95
+Frequência histórica fixa,2025-03-29,230,88,133,76,57,12,85
+Frequência histórica fixa,2025-03-30,230,83,133,73,60,10,87
+Frequência histórica fixa,2025-03-31,230,65,133,62,71,3,94
+Frequência histórica fixa,2025-04-01,230,65,133,64,69,1,96
+Frequência histórica fixa,2025-04-02,230,74,133,68,65,6,91
+Frequência histórica fixa,2025-04-03,230,72,133,69,64,3,94
+Frequência histórica fixa,2025-04-04,230,84,133,81,52,3,94
+Frequência histórica fixa,2025-04-05,230,89,133,78,55,11,86
+Frequência histórica fixa,2025-04-06,230,82,133,76,57,6,91
+Frequência histórica fixa,2025-04-07,230,77,133,70,63,7,90
+Frequência histórica fixa,2025-04-08,230,72,133,66,67,6,91
+Frequência histórica fixa,2025-04-09,230,78,133,73,60,5,92
+Frequência histórica fixa,2025-04-10,230,79,133,72,61,7,90
+Frequência histórica fixa,2025-04-11,230,95,133,86,47,9,88
+Frequência histórica fixa,2025-04-12,230,78,133,72,61,6,91
+Frequência histórica fixa,2025-04-13,230,89,133,76,57,13,84
+Frequência histórica fixa,2025-04-14,230,73,133,70,63,3,94
+Frequência histórica fixa,2025-04-15,230,76,133,68,65,8,89
+Frequência histórica fixa,2025-04-16,230,75,133,67,66,8,89
+Frequência histórica fixa,2025-04-17,230,89,133,79,54,10,87
+Frequência histórica fixa,2025-04-18,230,83,133,77,56,6,91
+Frequência histórica fixa,2025-04-19,230,81,133,71,62,10,87
+Frequência histórica fixa,2025-04-20,230,76,133,70,63,6,91
+Frequência histórica fixa,2025-04-21,230,93,133,84,49,9,88
+Frequência histórica fixa,2025-04-22,230,79,133,72,61,7,90
+Frequência histórica fixa,2025-04-23,230,69,133,65,68,4,93
+Frequência histórica fixa,2025-04-24,230,72,133,67,66,5,92
+Frequência histórica fixa,2025-04-25,230,76,133,69,64,7,90
+Frequência histórica fixa,2025-04-26,230,84,133,78,55,6,91
+Frequência histórica fixa,2025-04-27,230,84,133,78,55,6,91
+Frequência histórica fixa,2025-04-28,230,78,133,74,59,4,93
+Frequência histórica fixa,2025-04-29,230,75,133,68,65,7,90
+Frequência histórica fixa,2025-04-30,230,85,133,76,57,9,88
+Frequência histórica fixa,2025-05-01,230,77,133,70,63,7,90
+Frequência histórica fixa,2025-05-02,230,82,133,74,59,8,89
+Frequência histórica fixa,2025-05-03,230,82,133,78,55,4,93
+Frequência histórica fixa,2025-05-04,230,77,133,75,58,2,95
+Frequência histórica fixa,2025-05-05,230,82,133,73,60,9,88
+Frequência histórica fixa,2025-05-06,230,72,133,66,67,6,91
+Frequência histórica fixa,2025-05-07,230,68,133,63,70,5,92
+Frequência histórica fixa,2025-05-08,230,72,133,70,63,2,95
+Frequência histórica fixa,2025-05-09,230,82,133,75,58,7,90
+Frequência histórica fixa,2025-05-10,230,91,133,78,55,13,84
+Frequência histórica fixa,2025-05-11,230,90,133,80,53,10,87
+Frequência histórica fixa,2025-05-12,230,89,133,78,55,11,86
+Frequência histórica fixa,2025-05-13,230,69,133,61,72,8,89
+Frequência histórica fixa,2025-05-14,230,80,133,76,57,4,93
+Frequência histórica fixa,2025-05-15,230,79,133,75,58,4,93
+Frequência histórica fixa,2025-05-16,230,74,133,68,65,6,91
+Frequência histórica fixa,2025-05-17,230,91,133,80,53,11,86
+Frequência histórica fixa,2025-05-18,230,94,133,85,48,9,88
+Frequência histórica fixa,2025-05-19,230,84,133,80,53,4,93
+Frequência histórica fixa,2025-05-20,230,80,133,75,58,5,92
+Frequência histórica fixa,2025-05-21,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-05-22,230,74,133,67,66,7,90
+Frequência histórica fixa,2025-05-23,230,88,133,83,50,5,92
+Frequência histórica fixa,2025-05-24,230,83,133,70,63,13,84
+Frequência histórica fixa,2025-05-25,230,88,133,80,53,8,89
+Frequência histórica fixa,2025-05-26,230,83,133,75,58,8,89
+Frequência histórica fixa,2025-05-27,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-05-28,230,75,133,72,61,3,94
+Frequência histórica fixa,2025-05-29,230,72,133,66,67,6,91
+Frequência histórica fixa,2025-05-30,230,85,133,79,54,6,91
+Frequência histórica fixa,2025-05-31,230,96,133,87,46,9,88
+Frequência histórica fixa,2025-06-01,230,88,133,80,53,8,89
+Frequência histórica fixa,2025-06-02,230,73,133,67,66,6,91
+Frequência histórica fixa,2025-06-03,230,72,133,67,66,5,92
+Frequência histórica fixa,2025-06-04,230,79,133,73,60,6,91
+Frequência histórica fixa,2025-06-05,230,83,133,79,54,4,93
+Frequência histórica fixa,2025-06-06,230,92,133,85,48,7,90
+Frequência histórica fixa,2025-06-07,230,96,133,85,48,11,86
+Frequência histórica fixa,2025-06-08,230,94,133,86,47,8,89
+Frequência histórica fixa,2025-06-09,230,80,133,73,60,7,90
+Frequência histórica fixa,2025-06-10,230,72,133,68,65,4,93
+Frequência histórica fixa,2025-06-11,230,82,133,70,63,12,85
+Frequência histórica fixa,2025-06-12,230,85,133,81,52,4,93
+Frequência histórica fixa,2025-06-13,230,83,133,77,56,6,91
+Frequência histórica fixa,2025-06-14,230,79,133,73,60,6,91
+Frequência histórica fixa,2025-06-15,230,82,133,75,58,7,90
+Frequência histórica fixa,2025-06-16,230,73,133,72,61,1,96
+Frequência histórica fixa,2025-06-17,230,77,133,69,64,8,89
+Frequência histórica fixa,2025-06-18,230,71,133,67,66,4,93
+Frequência histórica fixa,2025-06-19,230,77,133,71,62,6,91
+Frequência histórica fixa,2025-06-20,230,77,133,73,60,4,93
+Frequência histórica fixa,2025-06-21,230,80,133,77,56,3,94
+Frequência histórica fixa,2025-06-22,230,87,133,79,54,8,89
+Frequência histórica fixa,2025-06-23,230,82,133,75,58,7,90
+Frequência histórica fixa,2025-06-24,230,79,133,72,61,7,90
+Frequência histórica fixa,2025-06-25,230,72,133,64,69,8,89
+Frequência histórica fixa,2025-06-26,230,79,133,75,58,4,93
+Frequência histórica fixa,2025-06-27,230,89,133,82,51,7,90
+Frequência histórica fixa,2025-06-28,230,83,133,71,62,12,85
+Frequência histórica fixa,2025-06-29,230,87,133,75,58,12,85
+Frequência histórica fixa,2025-06-30,230,83,133,75,58,8,89
+Frequência histórica fixa,2025-07-01,230,83,133,76,57,7,90
+Frequência histórica fixa,2025-07-02,230,82,133,73,60,9,88
+Frequência histórica fixa,2025-07-03,230,77,133,72,61,5,92
+Frequência histórica fixa,2025-07-04,230,86,133,79,54,7,90
+Frequência histórica fixa,2025-07-05,230,91,133,81,52,10,87
+Frequência histórica fixa,2025-07-06,230,81,133,69,64,12,85
+Frequência histórica fixa,2025-07-07,230,85,133,73,60,12,85
+Frequência histórica fixa,2025-07-08,230,79,133,72,61,7,90
+Frequência histórica fixa,2025-07-09,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-07-10,230,81,133,76,57,5,92
+Frequência histórica fixa,2025-07-11,230,80,133,74,59,6,91
+Frequência histórica fixa,2025-07-12,230,96,133,85,48,11,86
+Frequência histórica fixa,2025-07-13,230,94,133,83,50,11,86
+Frequência histórica fixa,2025-07-14,230,84,133,81,52,3,94
+Frequência histórica fixa,2025-07-15,230,85,133,79,54,6,91
+Frequência histórica fixa,2025-07-16,230,79,133,74,59,5,92
+Frequência histórica fixa,2025-07-17,230,72,133,68,65,4,93
+Frequência histórica fixa,2025-07-18,230,88,133,78,55,10,87
+Frequência histórica fixa,2025-07-19,230,91,133,84,49,7,90
+Frequência histórica fixa,2025-07-20,230,93,133,81,52,12,85
+Frequência histórica fixa,2025-07-21,230,87,133,81,52,6,91
+Frequência histórica fixa,2025-07-22,230,80,133,74,59,6,91
+Frequência histórica fixa,2025-07-23,230,78,133,71,62,7,90
+Frequência histórica fixa,2025-07-24,230,76,133,72,61,4,93
+Frequência histórica fixa,2025-07-25,230,87,133,82,51,5,92
+Frequência histórica fixa,2025-07-26,230,90,133,83,50,7,90
+Frequência histórica fixa,2025-07-27,230,90,133,80,53,10,87
+Frequência histórica fixa,2025-07-28,230,71,133,65,68,6,91
+Frequência histórica fixa,2025-07-29,230,70,133,63,70,7,90
+Frequência histórica fixa,2025-07-30,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-07-31,230,76,133,71,62,5,92
+Frequência histórica fixa,2025-08-01,230,89,133,81,52,8,89
+Frequência histórica fixa,2025-08-02,230,86,133,76,57,10,87
+Frequência histórica fixa,2025-08-03,230,85,133,74,59,11,86
+Frequência histórica fixa,2025-08-04,230,78,133,68,65,10,87
+Frequência histórica fixa,2025-08-05,230,81,133,72,61,9,88
+Frequência histórica fixa,2025-08-06,230,87,133,80,53,7,90
+Frequência histórica fixa,2025-08-07,230,88,133,78,55,10,87
+Frequência histórica fixa,2025-08-08,230,81,133,72,61,9,88
+Frequência histórica fixa,2025-08-09,230,99,133,91,42,8,89
+Frequência histórica fixa,2025-08-10,230,90,133,82,51,8,89
+Frequência histórica fixa,2025-08-11,230,79,133,73,60,6,91
+Frequência histórica fixa,2025-08-12,230,69,133,67,66,2,95
+Frequência histórica fixa,2025-08-13,230,85,133,78,55,7,90
+Frequência histórica fixa,2025-08-14,230,80,133,76,57,4,93
+Frequência histórica fixa,2025-08-15,230,78,133,71,62,7,90
+Frequência histórica fixa,2025-08-16,230,84,133,81,52,3,94
+Frequência histórica fixa,2025-08-17,230,86,133,78,55,8,89
+Frequência histórica fixa,2025-08-18,230,71,133,67,66,4,93
+Frequência histórica fixa,2025-08-19,230,82,133,74,59,8,89
+Frequência histórica fixa,2025-08-20,230,68,133,64,69,4,93
+Frequência histórica fixa,2025-08-21,230,79,133,74,59,5,92
+Frequência histórica fixa,2025-08-22,230,75,133,69,64,6,91
+Frequência histórica fixa,2025-08-23,230,88,133,77,56,11,86
+Frequência histórica fixa,2025-08-24,230,90,133,81,52,9,88
+Frequência histórica fixa,2025-08-25,230,74,133,70,63,4,93
+Frequência histórica fixa,2025-08-26,230,77,133,72,61,5,92
+Frequência histórica fixa,2025-08-27,230,77,133,67,66,10,87
+Frequência histórica fixa,2025-08-28,230,78,133,72,61,6,91
+Frequência histórica fixa,2025-08-29,230,77,133,70,63,7,90
+Frequência histórica fixa,2025-08-30,230,97,133,88,45,9,88
+Frequência histórica fixa,2025-08-31,230,81,133,76,57,5,92
+Frequência histórica fixa,2025-09-01,230,72,133,67,66,5,92
+Frequência histórica fixa,2025-09-02,230,74,133,70,63,4,93
+Frequência histórica fixa,2025-09-03,230,69,133,63,70,6,91
+Frequência histórica fixa,2025-09-04,230,74,133,71,62,3,94
+Frequência histórica fixa,2025-09-05,230,87,133,80,53,7,90
+Frequência histórica fixa,2025-09-06,230,96,133,85,48,11,86
+Frequência histórica fixa,2025-09-07,230,85,133,77,56,8,89
+Frequência histórica fixa,2025-09-08,230,74,133,69,64,5,92
+Frequência histórica fixa,2025-09-09,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-09-10,230,70,133,63,70,7,90
+Frequência histórica fixa,2025-09-11,230,84,133,79,54,5,92
+Frequência histórica fixa,2025-09-12,230,97,133,89,44,8,89
+Frequência histórica fixa,2025-09-13,230,90,133,81,52,9,88
+Frequência histórica fixa,2025-09-14,230,89,133,78,55,11,86
+Frequência histórica fixa,2025-09-15,230,80,133,74,59,6,91
+Frequência histórica fixa,2025-09-16,230,76,133,70,63,6,91
+Frequência histórica fixa,2025-09-17,230,71,133,65,68,6,91
+Frequência histórica fixa,2025-09-18,230,78,133,69,64,9,88
+Frequência histórica fixa,2025-09-19,230,83,133,76,57,7,90
+Frequência histórica fixa,2025-09-20,230,101,133,91,42,10,87
+Frequência histórica fixa,2025-09-21,230,92,133,81,52,11,86
+Frequência histórica fixa,2025-09-22,230,87,133,84,49,3,94
+Frequência histórica fixa,2025-09-23,230,73,133,66,67,7,90
+Frequência histórica fixa,2025-09-24,230,75,133,64,69,11,86
+Frequência histórica fixa,2025-09-25,230,73,133,70,63,3,94
+Frequência histórica fixa,2025-09-26,230,76,133,68,65,8,89
+Frequência histórica fixa,2025-09-27,230,83,133,76,57,7,90
+Frequência histórica fixa,2025-09-28,230,87,133,74,59,13,84
+Frequência histórica fixa,2025-09-29,230,76,133,72,61,4,93
+Frequência histórica fixa,2025-09-30,230,75,133,67,66,8,89
+Frequência histórica fixa,2025-10-01,230,79,133,71,62,8,89
+Frequência histórica fixa,2025-10-02,230,77,133,74,59,3,94
+Frequência histórica fixa,2025-10-03,230,86,133,74,59,12,85
+Frequência histórica fixa,2025-10-04,230,84,133,74,59,10,87
+Frequência histórica fixa,2025-10-05,230,85,133,74,59,11,86
+Frequência histórica fixa,2025-10-06,230,80,133,73,60,7,90
+Frequência histórica fixa,2025-10-07,230,77,133,72,61,5,92
+Frequência histórica fixa,2025-10-08,230,76,133,71,62,5,92
+Frequência histórica fixa,2025-10-09,230,74,133,69,64,5,92
+Frequência histórica fixa,2025-10-10,230,100,133,90,43,10,87
+Frequência histórica fixa,2025-10-11,230,91,133,79,54,12,85
+Frequência histórica fixa,2025-10-12,230,95,133,83,50,12,85
+Frequência histórica fixa,2025-10-13,230,77,133,75,58,2,95
+Frequência histórica fixa,2025-10-14,230,78,133,69,64,9,88
+Frequência histórica fixa,2025-10-15,230,72,133,66,67,6,91
+Frequência histórica fixa,2025-10-16,230,74,133,70,63,4,93
+Frequência histórica fixa,2025-10-17,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-10-18,230,77,133,72,61,5,92
+Frequência histórica fixa,2025-10-19,230,91,133,85,48,6,91
+Frequência histórica fixa,2025-10-20,230,83,133,79,54,4,93
+Frequência histórica fixa,2025-10-21,230,79,133,70,63,9,88
+Frequência histórica fixa,2025-10-22,230,73,133,67,66,6,91
+Frequência histórica fixa,2025-10-23,230,80,133,79,54,1,96
+Frequência histórica fixa,2025-10-24,230,90,133,78,55,12,85
+Frequência histórica fixa,2025-10-25,230,87,133,79,54,8,89
+Frequência histórica fixa,2025-10-26,230,90,133,83,50,7,90
+Frequência histórica fixa,2025-10-27,230,74,133,69,64,5,92
+Frequência histórica fixa,2025-10-28,230,71,133,65,68,6,91
+Frequência histórica fixa,2025-10-29,230,70,133,66,67,4,93
+Frequência histórica fixa,2025-10-30,230,75,133,71,62,4,93
+Frequência histórica fixa,2025-10-31,230,85,133,76,57,9,88
+Frequência histórica fixa,2025-11-01,230,84,133,80,53,4,93
+Frequência histórica fixa,2025-11-02,230,82,133,74,59,8,89
+Frequência histórica fixa,2025-11-03,230,77,133,74,59,3,94
+Frequência histórica fixa,2025-11-04,230,73,133,69,64,4,93
+Frequência histórica fixa,2025-11-05,230,65,133,61,72,4,93
+Frequência histórica fixa,2025-11-06,230,68,133,61,72,7,90
+Frequência histórica fixa,2025-11-07,230,80,133,73,60,7,90
+Frequência histórica fixa,2025-11-08,230,88,133,79,54,9,88
+Frequência histórica fixa,2025-11-09,230,85,133,75,58,10,87
+Frequência histórica fixa,2025-11-10,230,82,133,75,58,7,90
+Frequência histórica fixa,2025-11-11,230,72,133,63,70,9,88
+Frequência histórica fixa,2025-11-12,230,82,133,75,58,7,90
+Frequência histórica fixa,2025-11-13,230,79,133,74,59,5,92
+Frequência histórica fixa,2025-11-14,230,99,133,86,47,13,84
+Frequência histórica fixa,2025-11-15,230,89,133,76,57,13,84
+Frequência histórica fixa,2025-11-16,230,88,133,81,52,7,90
+Frequência histórica fixa,2025-11-17,230,72,133,69,64,3,94
+Frequência histórica fixa,2025-11-18,230,77,133,69,64,8,89
+Frequência histórica fixa,2025-11-19,230,80,133,72,61,8,89
+Frequência histórica fixa,2025-11-20,230,82,133,74,59,8,89
+Frequência histórica fixa,2025-11-21,230,84,133,78,55,6,91
+Frequência histórica fixa,2025-11-22,230,80,133,73,60,7,90
+Frequência histórica fixa,2025-11-23,230,92,133,85,48,7,90
+Frequência histórica fixa,2025-11-24,230,68,133,65,68,3,94
+Frequência histórica fixa,2025-11-25,230,66,133,60,73,6,91
+Frequência histórica fixa,2025-11-26,230,69,133,64,69,5,92
+Frequência histórica fixa,2025-11-27,230,83,133,75,58,8,89
+Frequência histórica fixa,2025-11-28,230,83,133,76,57,7,90
+Frequência histórica fixa,2025-11-29,230,98,133,91,42,7,90
+Frequência histórica fixa,2025-11-30,230,84,133,77,56,7,90
+Frequência histórica fixa,2025-12-01,230,79,133,76,57,3,94
+Frequência histórica fixa,2025-12-02,230,69,133,65,68,4,93
+Frequência histórica fixa,2025-12-03,230,83,133,81,52,2,95
+Frequência histórica fixa,2025-12-04,230,80,133,76,57,4,93
+Frequência histórica fixa,2025-12-05,230,86,133,76,57,10,87
+Frequência histórica fixa,2025-12-06,230,82,133,72,61,10,87
+Frequência histórica fixa,2025-12-07,230,91,133,78,55,13,84
+Frequência histórica fixa,2025-12-08,230,90,133,82,51,8,89
+Frequência histórica fixa,2025-12-09,230,78,133,73,60,5,92
+Frequência histórica fixa,2025-12-10,230,77,133,70,63,7,90
+Frequência histórica fixa,2025-12-11,230,75,133,72,61,3,94
+Frequência histórica fixa,2025-12-12,230,89,133,84,49,5,92
+Frequência histórica fixa,2025-12-13,230,99,133,89,44,10,87
+Frequência histórica fixa,2025-12-14,230,93,133,82,51,11,86
+Frequência histórica fixa,2025-12-15,230,76,133,68,65,8,89
+Frequência histórica fixa,2025-12-16,230,77,133,71,62,6,91
+Frequência histórica fixa,2025-12-17,230,80,133,74,59,6,91
+Frequência histórica fixa,2025-12-18,230,81,133,77,56,4,93
+Frequência histórica fixa,2025-12-19,230,92,133,84,49,8,89
+Frequência histórica fixa,2025-12-20,230,105,133,96,37,9,88
+Frequência histórica fixa,2025-12-21,230,94,133,85,48,9,88
+Frequência histórica fixa,2025-12-22,230,87,133,77,56,10,87
+Frequência histórica fixa,2025-12-23,230,84,133,75,58,9,88
+Frequência histórica fixa,2025-12-24,230,81,133,72,61,9,88
+Frequência histórica fixa,2025-12-25,230,80,133,75,58,5,92
+Frequência histórica fixa,2025-12-26,230,75,133,70,63,5,92
+Frequência histórica fixa,2025-12-27,230,70,133,67,66,3,94
+Frequência histórica fixa,2025-12-28,230,87,133,80,53,7,90
+Frequência histórica fixa,2025-12-29,230,84,133,77,56,7,90
+Frequência histórica fixa,2025-12-30,230,71,133,63,70,8,89
+Frequência histórica fixa,2025-12-31,230,79,133,76,57,3,94
+Histórico 30 dias,2025-01-01,230,77,146,72,74,5,79
+Histórico 30 dias,2025-01-02,230,67,146,65,81,2,82
+Histórico 30 dias,2025-01-03,230,66,145,61,84,5,80
+Histórico 30 dias,2025-01-04,230,80,144,76,68,4,82
+Histórico 30 dias,2025-01-05,230,69,144,63,81,6,80
+Histórico 30 dias,2025-01-06,230,72,143,67,76,5,82
+Histórico 30 dias,2025-01-07,230,63,142,58,84,5,83
+Histórico 30 dias,2025-01-08,230,64,140,58,82,6,84
+Histórico 30 dias,2025-01-09,230,69,142,66,76,3,85
+Histórico 30 dias,2025-01-10,230,75,138,67,71,8,84
+Histórico 30 dias,2025-01-11,230,91,139,82,57,9,82
+Histórico 30 dias,2025-01-12,230,82,140,76,64,6,84
+Histórico 30 dias,2025-01-13,230,75,139,72,67,3,88
+Histórico 30 dias,2025-01-14,230,72,138,68,70,4,88
+Histórico 30 dias,2025-01-15,230,86,133,78,55,8,89
+Histórico 30 dias,2025-01-16,230,59,134,57,77,2,94
+Histórico 30 dias,2025-01-17,230,76,134,65,69,11,85
+Histórico 30 dias,2025-01-18,230,80,136,71,65,9,85
+Histórico 30 dias,2025-01-19,230,83,135,78,57,5,90
+Histórico 30 dias,2025-01-20,230,81,133,77,56,4,93
+Histórico 30 dias,2025-01-21,230,64,132,61,71,3,95
+Histórico 30 dias,2025-01-22,230,74,131,67,64,7,92
+Histórico 30 dias,2025-01-23,230,70,128,64,64,6,96
+Histórico 30 dias,2025-01-24,230,69,131,64,67,5,94
+Histórico 30 dias,2025-01-25,230,91,128,81,47,10,92
+Histórico 30 dias,2025-01-26,230,91,130,82,48,9,91
+Histórico 30 dias,2025-01-27,230,71,133,64,69,7,90
+Histórico 30 dias,2025-01-28,230,63,133,57,76,6,91
+Histórico 30 dias,2025-01-29,230,69,133,65,68,4,93
+Histórico 30 dias,2025-01-30,230,71,130,64,66,7,93
+Histórico 30 dias,2025-01-31,230,75,132,69,63,6,92
+Histórico 30 dias,2025-02-01,230,79,132,71,61,8,90
+Histórico 30 dias,2025-02-02,230,84,132,77,55,7,91
+Histórico 30 dias,2025-02-03,230,71,133,66,67,5,92
+Histórico 30 dias,2025-02-04,230,70,133,68,65,2,95
+Histórico 30 dias,2025-02-05,230,77,132,69,63,8,90
+Histórico 30 dias,2025-02-06,230,76,135,66,69,10,85
+Histórico 30 dias,2025-02-07,230,81,135,76,59,5,90
+Histórico 30 dias,2025-02-08,230,91,133,83,50,8,89
+Histórico 30 dias,2025-02-09,230,87,133,80,53,7,90
+Histórico 30 dias,2025-02-10,230,72,134,67,67,5,91
+Histórico 30 dias,2025-02-11,230,78,133,75,58,3,94
+Histórico 30 dias,2025-02-12,230,76,131,68,63,8,91
+Histórico 30 dias,2025-02-13,230,68,134,64,70,4,92
+Histórico 30 dias,2025-02-14,230,77,134,73,61,4,92
+Histórico 30 dias,2025-02-15,230,85,132,77,55,8,90
+Histórico 30 dias,2025-02-16,230,83,135,71,64,12,83
+Histórico 30 dias,2025-02-17,230,84,131,77,54,7,92
+Histórico 30 dias,2025-02-18,230,72,131,62,69,10,89
+Histórico 30 dias,2025-02-19,230,82,131,72,59,10,89
+Histórico 30 dias,2025-02-20,230,66,131,60,71,6,93
+Histórico 30 dias,2025-02-21,230,72,132,66,66,6,92
+Histórico 30 dias,2025-02-22,230,90,130,78,52,12,88
+Histórico 30 dias,2025-02-23,230,89,132,79,53,10,88
+Histórico 30 dias,2025-02-24,230,87,135,81,54,6,89
+Histórico 30 dias,2025-02-25,230,70,138,67,71,3,89
+Histórico 30 dias,2025-02-26,230,72,138,69,69,3,89
+Histórico 30 dias,2025-02-27,230,73,138,72,66,1,91
+Histórico 30 dias,2025-02-28,230,74,137,69,68,5,88
+Histórico 30 dias,2025-03-01,230,90,137,81,56,9,84
+Histórico 30 dias,2025-03-02,230,78,138,71,67,7,85
+Histórico 30 dias,2025-03-03,230,68,139,62,77,6,85
+Histórico 30 dias,2025-03-04,230,73,140,68,72,5,85
+Histórico 30 dias,2025-03-05,230,73,141,66,75,7,82
+Histórico 30 dias,2025-03-06,230,76,140,68,72,8,82
+Histórico 30 dias,2025-03-07,230,77,139,68,71,9,82
+Histórico 30 dias,2025-03-08,230,88,140,78,62,10,80
+Histórico 30 dias,2025-03-09,230,89,143,78,65,11,76
+Histórico 30 dias,2025-03-10,230,76,144,70,74,6,80
+Histórico 30 dias,2025-03-11,230,77,146,70,76,7,77
+Histórico 30 dias,2025-03-12,230,78,146,71,75,7,77
+Histórico 30 dias,2025-03-13,230,72,145,67,78,5,80
+Histórico 30 dias,2025-03-14,230,77,144,73,71,4,82
+Histórico 30 dias,2025-03-15,230,85,144,74,70,11,75
+Histórico 30 dias,2025-03-16,230,89,145,82,63,7,78
+Histórico 30 dias,2025-03-17,230,86,149,79,70,7,74
+Histórico 30 dias,2025-03-18,230,75,150,70,80,5,75
+Histórico 30 dias,2025-03-19,230,74,146,70,76,4,80
+Histórico 30 dias,2025-03-20,230,72,146,68,78,4,80
+Histórico 30 dias,2025-03-21,230,81,145,80,65,1,84
+Histórico 30 dias,2025-03-22,230,85,143,80,63,5,82
+Histórico 30 dias,2025-03-23,230,82,141,77,64,5,84
+Histórico 30 dias,2025-03-24,230,79,141,72,69,7,82
+Histórico 30 dias,2025-03-25,230,79,141,73,68,6,83
+Histórico 30 dias,2025-03-26,230,73,140,67,73,6,84
+Histórico 30 dias,2025-03-27,230,79,143,74,69,5,82
+Histórico 30 dias,2025-03-28,230,76,145,72,73,4,81
+Histórico 30 dias,2025-03-29,230,88,146,80,66,8,76
+Histórico 30 dias,2025-03-30,230,83,145,74,71,9,76
+Histórico 30 dias,2025-03-31,230,65,147,63,84,2,81
+Histórico 30 dias,2025-04-01,230,65,147,65,82,0,83
+Histórico 30 dias,2025-04-02,230,74,146,70,76,4,80
+Histórico 30 dias,2025-04-03,230,72,143,69,74,3,84
+Histórico 30 dias,2025-04-04,230,84,139,79,60,5,86
+Histórico 30 dias,2025-04-05,230,89,138,76,62,13,79
+Histórico 30 dias,2025-04-06,230,82,142,78,64,4,84
+Histórico 30 dias,2025-04-07,230,77,143,72,71,5,82
+Histórico 30 dias,2025-04-08,230,72,143,68,75,4,83
+Histórico 30 dias,2025-04-09,230,78,142,72,70,6,82
+Histórico 30 dias,2025-04-10,230,79,141,71,70,8,81
+Histórico 30 dias,2025-04-11,230,95,141,87,54,8,81
+Histórico 30 dias,2025-04-12,230,78,141,72,69,6,83
+Histórico 30 dias,2025-04-13,230,89,140,76,64,13,77
+Histórico 30 dias,2025-04-14,230,73,142,72,70,1,87
+Histórico 30 dias,2025-04-15,230,76,141,70,71,6,83
+Histórico 30 dias,2025-04-16,230,75,141,68,73,7,82
+Histórico 30 dias,2025-04-17,230,89,137,79,58,10,83
+Histórico 30 dias,2025-04-18,230,83,142,77,65,6,82
+Histórico 30 dias,2025-04-19,230,81,142,73,69,8,80
+Histórico 30 dias,2025-04-20,230,76,142,73,69,3,85
+Histórico 30 dias,2025-04-21,230,93,140,85,55,8,82
+Histórico 30 dias,2025-04-22,230,79,140,72,68,7,83
+Histórico 30 dias,2025-04-23,230,69,140,65,75,4,86
+Histórico 30 dias,2025-04-24,230,72,136,68,68,4,90
+Histórico 30 dias,2025-04-25,230,76,137,70,67,6,87
+Histórico 30 dias,2025-04-26,230,84,136,78,58,6,88
+Histórico 30 dias,2025-04-27,230,84,140,78,62,6,84
+Histórico 30 dias,2025-04-28,230,78,140,75,65,3,87
+Histórico 30 dias,2025-04-29,230,75,139,71,68,4,87
+Histórico 30 dias,2025-04-30,230,85,138,79,59,6,86
+Histórico 30 dias,2025-05-01,230,77,138,71,67,6,86
+Histórico 30 dias,2025-05-02,230,82,137,75,62,7,86
+Histórico 30 dias,2025-05-03,230,82,139,77,62,5,86
+Histórico 30 dias,2025-05-04,230,77,140,74,66,3,87
+Histórico 30 dias,2025-05-05,230,82,140,76,64,6,84
+Histórico 30 dias,2025-05-06,230,72,138,65,73,7,85
+Histórico 30 dias,2025-05-07,230,68,140,65,75,3,87
+Histórico 30 dias,2025-05-08,230,72,140,67,73,5,85
+Histórico 30 dias,2025-05-09,230,82,141,76,65,6,83
+Histórico 30 dias,2025-05-10,230,91,139,81,58,10,81
+Histórico 30 dias,2025-05-11,230,90,141,80,61,10,79
+Histórico 30 dias,2025-05-12,230,89,142,81,61,8,80
+Histórico 30 dias,2025-05-13,230,69,145,63,82,6,79
+Histórico 30 dias,2025-05-14,230,80,142,76,66,4,84
+Histórico 30 dias,2025-05-15,230,79,140,76,64,3,87
+Histórico 30 dias,2025-05-16,230,74,140,68,72,6,84
+Histórico 30 dias,2025-05-17,230,91,142,85,57,6,82
+Histórico 30 dias,2025-05-18,230,94,142,86,56,8,80
+Histórico 30 dias,2025-05-19,230,84,142,79,63,5,83
+Histórico 30 dias,2025-05-20,230,80,142,76,66,4,84
+Histórico 30 dias,2025-05-21,230,73,143,70,73,3,84
+Histórico 30 dias,2025-05-22,230,74,143,68,75,6,81
+Histórico 30 dias,2025-05-23,230,88,141,81,60,7,82
+Histórico 30 dias,2025-05-24,230,83,143,73,70,10,77
+Histórico 30 dias,2025-05-25,230,88,147,82,65,6,77
+Histórico 30 dias,2025-05-26,230,83,147,76,71,7,76
+Histórico 30 dias,2025-05-27,230,73,149,70,79,3,78
+Histórico 30 dias,2025-05-28,230,75,146,71,75,4,80
+Histórico 30 dias,2025-05-29,230,72,147,67,80,5,78
+Histórico 30 dias,2025-05-30,230,85,146,81,65,4,80
+Histórico 30 dias,2025-05-31,230,96,146,87,59,9,75
+Histórico 30 dias,2025-06-01,230,88,149,82,67,6,75
+Histórico 30 dias,2025-06-02,230,73,149,68,81,5,76
+Histórico 30 dias,2025-06-03,230,72,148,71,77,1,81
+Histórico 30 dias,2025-06-04,230,79,146,75,71,4,80
+Histórico 30 dias,2025-06-05,230,83,148,77,71,6,76
+Histórico 30 dias,2025-06-06,230,92,147,89,58,3,80
+Histórico 30 dias,2025-06-07,230,96,146,88,58,8,76
+Histórico 30 dias,2025-06-08,230,94,149,88,61,6,75
+Histórico 30 dias,2025-06-09,230,80,147,74,73,6,77
+Histórico 30 dias,2025-06-10,230,72,147,72,75,0,83
+Histórico 30 dias,2025-06-11,230,82,144,73,71,9,77
+Histórico 30 dias,2025-06-12,230,85,144,82,62,3,83
+Histórico 30 dias,2025-06-13,230,83,145,78,67,5,80
+Histórico 30 dias,2025-06-14,230,79,144,73,71,6,80
+Histórico 30 dias,2025-06-15,230,82,145,75,70,7,78
+Histórico 30 dias,2025-06-16,230,73,147,72,75,1,82
+Histórico 30 dias,2025-06-17,230,77,145,69,76,8,77
+Histórico 30 dias,2025-06-18,230,71,147,67,80,4,79
+Histórico 30 dias,2025-06-19,230,77,146,74,72,3,81
+Histórico 30 dias,2025-06-20,230,77,145,76,69,1,84
+Histórico 30 dias,2025-06-21,230,80,145,78,67,2,83
+Histórico 30 dias,2025-06-22,230,87,144,82,62,5,81
+Histórico 30 dias,2025-06-23,230,82,144,77,67,5,81
+Histórico 30 dias,2025-06-24,230,79,143,72,71,7,80
+Histórico 30 dias,2025-06-25,230,72,143,66,77,6,81
+Histórico 30 dias,2025-06-26,230,79,141,77,64,2,87
+Histórico 30 dias,2025-06-27,230,89,139,86,53,3,88
+Histórico 30 dias,2025-06-28,230,83,138,71,67,12,80
+Histórico 30 dias,2025-06-29,230,87,140,76,64,11,79
+Histórico 30 dias,2025-06-30,230,83,141,76,65,7,82
+Histórico 30 dias,2025-07-01,230,83,142,77,65,6,82
+Histórico 30 dias,2025-07-02,230,82,141,75,66,7,82
+Histórico 30 dias,2025-07-03,230,77,145,76,69,1,84
+Histórico 30 dias,2025-07-04,230,86,143,82,61,4,83
+Histórico 30 dias,2025-07-05,230,91,143,81,62,10,77
+Histórico 30 dias,2025-07-06,230,81,144,71,73,10,76
+Histórico 30 dias,2025-07-07,230,85,146,74,72,11,73
+Histórico 30 dias,2025-07-08,230,79,144,75,69,4,82
+Histórico 30 dias,2025-07-09,230,73,143,70,73,3,84
+Histórico 30 dias,2025-07-10,230,81,143,76,67,5,82
+Histórico 30 dias,2025-07-11,230,80,142,73,69,7,81
+Histórico 30 dias,2025-07-12,230,96,143,87,56,9,78
+Histórico 30 dias,2025-07-13,230,94,142,86,56,8,80
+Histórico 30 dias,2025-07-14,230,84,141,83,58,1,88
+Histórico 30 dias,2025-07-15,230,85,141,79,62,6,83
+Histórico 30 dias,2025-07-16,230,79,142,74,68,5,83
+Histórico 30 dias,2025-07-17,230,72,143,70,73,2,85
+Histórico 30 dias,2025-07-18,230,88,143,81,62,7,80
+Histórico 30 dias,2025-07-19,230,91,143,83,60,8,79
+Histórico 30 dias,2025-07-20,230,93,141,79,62,14,75
+Histórico 30 dias,2025-07-21,230,87,144,80,64,7,79
+Histórico 30 dias,2025-07-22,230,80,144,76,68,4,82
+Histórico 30 dias,2025-07-23,230,78,146,70,76,8,76
+Histórico 30 dias,2025-07-24,230,76,145,72,73,4,81
+Histórico 30 dias,2025-07-25,230,87,143,83,60,4,83
+Histórico 30 dias,2025-07-26,230,90,144,87,57,3,83
+Histórico 30 dias,2025-07-27,230,90,142,82,60,8,80
+Histórico 30 dias,2025-07-28,230,71,141,65,76,6,83
+Histórico 30 dias,2025-07-29,230,70,142,66,76,4,84
+Histórico 30 dias,2025-07-30,230,73,142,68,74,5,83
+Histórico 30 dias,2025-07-31,230,76,141,70,71,6,83
+Histórico 30 dias,2025-08-01,230,89,143,82,61,7,80
+Histórico 30 dias,2025-08-02,230,86,141,77,64,9,80
+Histórico 30 dias,2025-08-03,230,85,142,77,65,8,80
+Histórico 30 dias,2025-08-04,230,78,142,71,71,7,81
+Histórico 30 dias,2025-08-05,230,81,142,71,71,10,78
+Histórico 30 dias,2025-08-06,230,87,144,83,61,4,82
+Histórico 30 dias,2025-08-07,230,88,143,79,64,9,78
+Histórico 30 dias,2025-08-08,230,81,145,75,70,6,79
+Histórico 30 dias,2025-08-09,230,99,144,93,51,6,80
+Histórico 30 dias,2025-08-10,230,90,144,85,59,5,81
+Histórico 30 dias,2025-08-11,230,79,144,76,68,3,83
+Histórico 30 dias,2025-08-12,230,69,145,68,77,1,84
+Histórico 30 dias,2025-08-13,230,85,143,79,64,6,81
+Histórico 30 dias,2025-08-14,230,80,141,74,67,6,83
+Histórico 30 dias,2025-08-15,230,78,143,74,69,4,83
+Histórico 30 dias,2025-08-16,230,84,144,82,62,2,84
+Histórico 30 dias,2025-08-17,230,86,146,79,67,7,77
+Histórico 30 dias,2025-08-18,230,71,145,66,79,5,80
+Histórico 30 dias,2025-08-19,230,82,144,77,67,5,81
+Histórico 30 dias,2025-08-20,230,68,142,66,76,2,86
+Histórico 30 dias,2025-08-21,230,79,141,74,67,5,84
+Histórico 30 dias,2025-08-22,230,75,141,70,71,5,84
+Histórico 30 dias,2025-08-23,230,88,139,78,61,10,81
+Histórico 30 dias,2025-08-24,230,90,140,80,60,10,80
+Histórico 30 dias,2025-08-25,230,74,140,70,70,4,86
+Histórico 30 dias,2025-08-26,230,77,138,70,68,7,85
+Histórico 30 dias,2025-08-27,230,77,139,70,69,7,84
+Histórico 30 dias,2025-08-28,230,78,139,76,63,2,89
+Histórico 30 dias,2025-08-29,230,77,138,71,67,6,86
+Histórico 30 dias,2025-08-30,230,97,135,89,46,8,87
+Histórico 30 dias,2025-08-31,230,81,136,76,60,5,89
+Histórico 30 dias,2025-09-01,230,72,137,67,70,5,88
+Histórico 30 dias,2025-09-02,230,74,136,70,66,4,90
+Histórico 30 dias,2025-09-03,230,69,137,62,75,7,86
+Histórico 30 dias,2025-09-04,230,74,137,68,69,6,87
+Histórico 30 dias,2025-09-05,230,87,137,78,59,9,84
+Histórico 30 dias,2025-09-06,230,96,139,87,52,9,82
+Histórico 30 dias,2025-09-07,230,85,136,82,54,3,91
+Histórico 30 dias,2025-09-08,230,74,135,71,64,3,92
+Histórico 30 dias,2025-09-09,230,73,133,71,62,2,95
+Histórico 30 dias,2025-09-10,230,70,132,65,67,5,93
+Histórico 30 dias,2025-09-11,230,84,131,77,54,7,92
+Histórico 30 dias,2025-09-12,230,97,133,86,47,11,86
+Histórico 30 dias,2025-09-13,230,90,133,80,53,10,87
+Histórico 30 dias,2025-09-14,230,89,134,77,57,12,84
+Histórico 30 dias,2025-09-15,230,80,135,73,62,7,88
+Histórico 30 dias,2025-09-16,230,76,135,68,67,8,87
+Histórico 30 dias,2025-09-17,230,71,135,66,69,5,90
+Histórico 30 dias,2025-09-18,230,78,133,69,64,9,88
+Histórico 30 dias,2025-09-19,230,83,133,73,60,10,87
+Histórico 30 dias,2025-09-20,230,101,135,89,46,12,83
+Histórico 30 dias,2025-09-21,230,92,141,81,60,11,78
+Histórico 30 dias,2025-09-22,230,87,141,84,57,3,86
+Histórico 30 dias,2025-09-23,230,73,142,67,75,6,82
+Histórico 30 dias,2025-09-24,230,75,141,67,74,8,81
+Histórico 30 dias,2025-09-25,230,73,143,69,74,4,83
+Histórico 30 dias,2025-09-26,230,76,143,69,74,7,80
+Histórico 30 dias,2025-09-27,230,83,142,79,63,4,84
+Histórico 30 dias,2025-09-28,230,87,140,76,64,11,79
+Histórico 30 dias,2025-09-29,230,76,141,71,70,5,84
+Histórico 30 dias,2025-09-30,230,75,141,67,74,8,81
+Histórico 30 dias,2025-10-01,230,79,143,70,73,9,78
+Histórico 30 dias,2025-10-02,230,77,145,75,70,2,83
+Histórico 30 dias,2025-10-03,230,86,143,77,66,9,78
+Histórico 30 dias,2025-10-04,230,84,145,73,72,11,74
+Histórico 30 dias,2025-10-05,230,85,150,78,72,7,73
+Histórico 30 dias,2025-10-06,230,80,150,73,77,7,73
+Histórico 30 dias,2025-10-07,230,77,149,73,76,4,77
+Histórico 30 dias,2025-10-08,230,76,147,71,76,5,78
+Histórico 30 dias,2025-10-09,230,74,148,70,78,4,78
+Histórico 30 dias,2025-10-10,230,100,150,95,55,5,75
+Histórico 30 dias,2025-10-11,230,91,151,86,65,5,74
+Histórico 30 dias,2025-10-12,230,95,149,90,59,5,76
+Histórico 30 dias,2025-10-13,230,77,149,77,72,0,81
+Histórico 30 dias,2025-10-14,230,78,149,72,77,6,75
+Histórico 30 dias,2025-10-15,230,72,148,69,79,3,79
+Histórico 30 dias,2025-10-16,230,74,148,69,79,5,77
+Histórico 30 dias,2025-10-17,230,73,148,71,77,2,80
+Histórico 30 dias,2025-10-18,230,77,148,72,76,5,77
+Histórico 30 dias,2025-10-19,230,91,146,85,61,6,78
+Histórico 30 dias,2025-10-20,230,83,145,78,67,5,80
+Histórico 30 dias,2025-10-21,230,79,145,72,73,7,78
+Histórico 30 dias,2025-10-22,230,73,142,69,73,4,84
+Histórico 30 dias,2025-10-23,230,80,144,79,65,1,85
+Histórico 30 dias,2025-10-24,230,90,142,82,60,8,80
+Histórico 30 dias,2025-10-25,230,87,144,80,64,7,79
+Histórico 30 dias,2025-10-26,230,90,143,85,58,5,82
+Histórico 30 dias,2025-10-27,230,74,142,70,72,4,84
+Histórico 30 dias,2025-10-28,230,71,143,65,78,6,81
+Histórico 30 dias,2025-10-29,230,70,143,69,74,1,86
+Histórico 30 dias,2025-10-30,230,75,144,72,72,3,83
+Histórico 30 dias,2025-10-31,230,85,144,78,66,7,79
+Histórico 30 dias,2025-11-01,230,84,146,83,63,1,83
+Histórico 30 dias,2025-11-02,230,82,147,76,71,6,77
+Histórico 30 dias,2025-11-03,230,77,145,74,71,3,82
+Histórico 30 dias,2025-11-04,230,73,143,69,74,4,83
+Histórico 30 dias,2025-11-05,230,65,141,63,78,2,87
+Histórico 30 dias,2025-11-06,230,68,141,65,76,3,86
+Histórico 30 dias,2025-11-07,230,80,141,75,66,5,84
+Histórico 30 dias,2025-11-08,230,88,140,83,57,5,85
+Histórico 30 dias,2025-11-09,230,85,139,77,62,8,83
+Histórico 30 dias,2025-11-10,230,82,140,78,62,4,86
+Histórico 30 dias,2025-11-11,230,72,140,66,74,6,84
+Histórico 30 dias,2025-11-12,230,82,141,75,66,7,82
+Histórico 30 dias,2025-11-13,230,79,143,75,68,4,83
+Histórico 30 dias,2025-11-14,230,99,142,88,54,11,77
+Histórico 30 dias,2025-11-15,230,89,142,80,62,9,79
+Histórico 30 dias,2025-11-16,230,88,141,84,57,4,85
+Histórico 30 dias,2025-11-17,230,72,141,68,73,4,85
+Histórico 30 dias,2025-11-18,230,77,140,70,70,7,83
+Histórico 30 dias,2025-11-19,230,80,139,73,66,7,84
+Histórico 30 dias,2025-11-20,230,82,140,76,64,6,84
+Histórico 30 dias,2025-11-21,230,84,141,75,66,9,80
+Histórico 30 dias,2025-11-22,230,80,141,73,68,7,82
+Histórico 30 dias,2025-11-23,230,92,142,84,58,8,80
+Histórico 30 dias,2025-11-24,230,68,141,67,74,1,88
+Histórico 30 dias,2025-11-25,230,66,141,61,80,5,84
+Histórico 30 dias,2025-11-26,230,69,141,65,76,4,85
+Histórico 30 dias,2025-11-27,230,83,138,76,62,7,85
+Histórico 30 dias,2025-11-28,230,83,140,77,63,6,84
+Histórico 30 dias,2025-11-29,230,98,139,87,52,11,80
+Histórico 30 dias,2025-11-30,230,84,142,78,64,6,82
+Histórico 30 dias,2025-12-01,230,79,142,74,68,5,83
+Histórico 30 dias,2025-12-02,230,69,140,65,75,4,86
+Histórico 30 dias,2025-12-03,230,83,138,76,62,7,85
+Histórico 30 dias,2025-12-04,230,80,140,76,64,4,86
+Histórico 30 dias,2025-12-05,230,86,142,77,65,9,79
+Histórico 30 dias,2025-12-06,230,82,144,73,71,9,77
+Histórico 30 dias,2025-12-07,230,91,142,80,62,11,77
+Histórico 30 dias,2025-12-08,230,90,144,84,60,6,80
+Histórico 30 dias,2025-12-09,230,78,144,75,69,3,83
+Histórico 30 dias,2025-12-10,230,77,142,72,70,5,83
+Histórico 30 dias,2025-12-11,230,75,141,73,68,2,87
+Histórico 30 dias,2025-12-12,230,89,140,84,56,5,85
+Histórico 30 dias,2025-12-13,230,99,141,87,54,12,77
+Histórico 30 dias,2025-12-14,230,93,143,84,59,9,78
+Histórico 30 dias,2025-12-15,230,76,139,72,67,4,87
+Histórico 30 dias,2025-12-16,230,77,138,74,64,3,89
+Histórico 30 dias,2025-12-17,230,80,137,75,62,5,88
+Histórico 30 dias,2025-12-18,230,81,139,77,62,4,87
+Histórico 30 dias,2025-12-19,230,92,138,84,54,8,84
+Histórico 30 dias,2025-12-20,230,105,141,95,46,10,79
+Histórico 30 dias,2025-12-21,230,94,141,86,55,8,81
+Histórico 30 dias,2025-12-22,230,87,143,79,64,8,79
+Histórico 30 dias,2025-12-23,230,84,146,77,69,7,77
+Histórico 30 dias,2025-12-24,230,81,144,74,70,7,79
+Histórico 30 dias,2025-12-25,230,80,146,74,72,6,78
+Histórico 30 dias,2025-12-26,230,75,147,71,76,4,79
+Histórico 30 dias,2025-12-27,230,70,145,67,78,3,82
+Histórico 30 dias,2025-12-28,230,87,144,83,61,4,82
+Histórico 30 dias,2025-12-29,230,84,145,78,67,6,79
+Histórico 30 dias,2025-12-30,230,71,145,65,80,6,79
+Histórico 30 dias,2025-12-31,230,79,144,77,67,2,84
+Histórico com Laplace,2025-01-01,230,77,146,72,74,5,79
+Histórico com Laplace,2025-01-02,230,67,146,65,81,2,82
+Histórico com Laplace,2025-01-03,230,66,145,61,84,5,80
+Histórico com Laplace,2025-01-04,230,80,144,76,68,4,82
+Histórico com Laplace,2025-01-05,230,69,144,63,81,6,80
+Histórico com Laplace,2025-01-06,230,72,143,67,76,5,82
+Histórico com Laplace,2025-01-07,230,63,142,58,84,5,83
+Histórico com Laplace,2025-01-08,230,64,140,58,82,6,84
+Histórico com Laplace,2025-01-09,230,69,142,66,76,3,85
+Histórico com Laplace,2025-01-10,230,75,138,67,71,8,84
+Histórico com Laplace,2025-01-11,230,91,139,82,57,9,82
+Histórico com Laplace,2025-01-12,230,82,140,76,64,6,84
+Histórico com Laplace,2025-01-13,230,75,139,72,67,3,88
+Histórico com Laplace,2025-01-14,230,72,138,68,70,4,88
+Histórico com Laplace,2025-01-15,230,86,133,78,55,8,89
+Histórico com Laplace,2025-01-16,230,59,134,57,77,2,94
+Histórico com Laplace,2025-01-17,230,76,134,65,69,11,85
+Histórico com Laplace,2025-01-18,230,80,136,71,65,9,85
+Histórico com Laplace,2025-01-19,230,83,135,78,57,5,90
+Histórico com Laplace,2025-01-20,230,81,133,77,56,4,93
+Histórico com Laplace,2025-01-21,230,64,132,61,71,3,95
+Histórico com Laplace,2025-01-22,230,74,131,67,64,7,92
+Histórico com Laplace,2025-01-23,230,70,128,64,64,6,96
+Histórico com Laplace,2025-01-24,230,69,131,64,67,5,94
+Histórico com Laplace,2025-01-25,230,91,128,81,47,10,92
+Histórico com Laplace,2025-01-26,230,91,130,82,48,9,91
+Histórico com Laplace,2025-01-27,230,71,133,64,69,7,90
+Histórico com Laplace,2025-01-28,230,63,133,57,76,6,91
+Histórico com Laplace,2025-01-29,230,69,133,65,68,4,93
+Histórico com Laplace,2025-01-30,230,71,130,64,66,7,93
+Histórico com Laplace,2025-01-31,230,75,132,69,63,6,92
+Histórico com Laplace,2025-02-01,230,79,132,71,61,8,90
+Histórico com Laplace,2025-02-02,230,84,132,77,55,7,91
+Histórico com Laplace,2025-02-03,230,71,133,66,67,5,92
+Histórico com Laplace,2025-02-04,230,70,133,68,65,2,95
+Histórico com Laplace,2025-02-05,230,77,132,69,63,8,90
+Histórico com Laplace,2025-02-06,230,76,135,66,69,10,85
+Histórico com Laplace,2025-02-07,230,81,135,76,59,5,90
+Histórico com Laplace,2025-02-08,230,91,133,83,50,8,89
+Histórico com Laplace,2025-02-09,230,87,133,80,53,7,90
+Histórico com Laplace,2025-02-10,230,72,134,67,67,5,91
+Histórico com Laplace,2025-02-11,230,78,133,75,58,3,94
+Histórico com Laplace,2025-02-12,230,76,131,68,63,8,91
+Histórico com Laplace,2025-02-13,230,68,134,64,70,4,92
+Histórico com Laplace,2025-02-14,230,77,134,73,61,4,92
+Histórico com Laplace,2025-02-15,230,85,132,77,55,8,90
+Histórico com Laplace,2025-02-16,230,83,135,71,64,12,83
+Histórico com Laplace,2025-02-17,230,84,131,77,54,7,92
+Histórico com Laplace,2025-02-18,230,72,131,62,69,10,89
+Histórico com Laplace,2025-02-19,230,82,131,72,59,10,89
+Histórico com Laplace,2025-02-20,230,66,131,60,71,6,93
+Histórico com Laplace,2025-02-21,230,72,132,66,66,6,92
+Histórico com Laplace,2025-02-22,230,90,130,78,52,12,88
+Histórico com Laplace,2025-02-23,230,89,132,79,53,10,88
+Histórico com Laplace,2025-02-24,230,87,135,81,54,6,89
+Histórico com Laplace,2025-02-25,230,70,138,67,71,3,89
+Histórico com Laplace,2025-02-26,230,72,138,69,69,3,89
+Histórico com Laplace,2025-02-27,230,73,138,72,66,1,91
+Histórico com Laplace,2025-02-28,230,74,137,69,68,5,88
+Histórico com Laplace,2025-03-01,230,90,137,81,56,9,84
+Histórico com Laplace,2025-03-02,230,78,138,71,67,7,85
+Histórico com Laplace,2025-03-03,230,68,139,62,77,6,85
+Histórico com Laplace,2025-03-04,230,73,140,68,72,5,85
+Histórico com Laplace,2025-03-05,230,73,141,66,75,7,82
+Histórico com Laplace,2025-03-06,230,76,140,68,72,8,82
+Histórico com Laplace,2025-03-07,230,77,139,68,71,9,82
+Histórico com Laplace,2025-03-08,230,88,140,78,62,10,80
+Histórico com Laplace,2025-03-09,230,89,143,78,65,11,76
+Histórico com Laplace,2025-03-10,230,76,144,70,74,6,80
+Histórico com Laplace,2025-03-11,230,77,146,70,76,7,77
+Histórico com Laplace,2025-03-12,230,78,146,71,75,7,77
+Histórico com Laplace,2025-03-13,230,72,145,67,78,5,80
+Histórico com Laplace,2025-03-14,230,77,144,73,71,4,82
+Histórico com Laplace,2025-03-15,230,85,144,74,70,11,75
+Histórico com Laplace,2025-03-16,230,89,145,82,63,7,78
+Histórico com Laplace,2025-03-17,230,86,149,79,70,7,74
+Histórico com Laplace,2025-03-18,230,75,150,70,80,5,75
+Histórico com Laplace,2025-03-19,230,74,146,70,76,4,80
+Histórico com Laplace,2025-03-20,230,72,146,68,78,4,80
+Histórico com Laplace,2025-03-21,230,81,145,80,65,1,84
+Histórico com Laplace,2025-03-22,230,85,143,80,63,5,82
+Histórico com Laplace,2025-03-23,230,82,141,77,64,5,84
+Histórico com Laplace,2025-03-24,230,79,141,72,69,7,82
+Histórico com Laplace,2025-03-25,230,79,141,73,68,6,83
+Histórico com Laplace,2025-03-26,230,73,140,67,73,6,84
+Histórico com Laplace,2025-03-27,230,79,143,74,69,5,82
+Histórico com Laplace,2025-03-28,230,76,145,72,73,4,81
+Histórico com Laplace,2025-03-29,230,88,146,80,66,8,76
+Histórico com Laplace,2025-03-30,230,83,145,74,71,9,76
+Histórico com Laplace,2025-03-31,230,65,147,63,84,2,81
+Histórico com Laplace,2025-04-01,230,65,147,65,82,0,83
+Histórico com Laplace,2025-04-02,230,74,146,70,76,4,80
+Histórico com Laplace,2025-04-03,230,72,143,69,74,3,84
+Histórico com Laplace,2025-04-04,230,84,139,79,60,5,86
+Histórico com Laplace,2025-04-05,230,89,138,76,62,13,79
+Histórico com Laplace,2025-04-06,230,82,142,78,64,4,84
+Histórico com Laplace,2025-04-07,230,77,143,72,71,5,82
+Histórico com Laplace,2025-04-08,230,72,143,68,75,4,83
+Histórico com Laplace,2025-04-09,230,78,142,72,70,6,82
+Histórico com Laplace,2025-04-10,230,79,141,71,70,8,81
+Histórico com Laplace,2025-04-11,230,95,141,87,54,8,81
+Histórico com Laplace,2025-04-12,230,78,141,72,69,6,83
+Histórico com Laplace,2025-04-13,230,89,140,76,64,13,77
+Histórico com Laplace,2025-04-14,230,73,142,72,70,1,87
+Histórico com Laplace,2025-04-15,230,76,141,70,71,6,83
+Histórico com Laplace,2025-04-16,230,75,141,68,73,7,82
+Histórico com Laplace,2025-04-17,230,89,137,79,58,10,83
+Histórico com Laplace,2025-04-18,230,83,142,77,65,6,82
+Histórico com Laplace,2025-04-19,230,81,142,73,69,8,80
+Histórico com Laplace,2025-04-20,230,76,142,73,69,3,85
+Histórico com Laplace,2025-04-21,230,93,140,85,55,8,82
+Histórico com Laplace,2025-04-22,230,79,140,72,68,7,83
+Histórico com Laplace,2025-04-23,230,69,140,65,75,4,86
+Histórico com Laplace,2025-04-24,230,72,136,68,68,4,90
+Histórico com Laplace,2025-04-25,230,76,137,70,67,6,87
+Histórico com Laplace,2025-04-26,230,84,136,78,58,6,88
+Histórico com Laplace,2025-04-27,230,84,140,78,62,6,84
+Histórico com Laplace,2025-04-28,230,78,140,75,65,3,87
+Histórico com Laplace,2025-04-29,230,75,139,71,68,4,87
+Histórico com Laplace,2025-04-30,230,85,138,79,59,6,86
+Histórico com Laplace,2025-05-01,230,77,138,71,67,6,86
+Histórico com Laplace,2025-05-02,230,82,137,75,62,7,86
+Histórico com Laplace,2025-05-03,230,82,139,77,62,5,86
+Histórico com Laplace,2025-05-04,230,77,140,74,66,3,87
+Histórico com Laplace,2025-05-05,230,82,140,76,64,6,84
+Histórico com Laplace,2025-05-06,230,72,138,65,73,7,85
+Histórico com Laplace,2025-05-07,230,68,140,65,75,3,87
+Histórico com Laplace,2025-05-08,230,72,140,67,73,5,85
+Histórico com Laplace,2025-05-09,230,82,141,76,65,6,83
+Histórico com Laplace,2025-05-10,230,91,139,81,58,10,81
+Histórico com Laplace,2025-05-11,230,90,141,80,61,10,79
+Histórico com Laplace,2025-05-12,230,89,142,81,61,8,80
+Histórico com Laplace,2025-05-13,230,69,145,63,82,6,79
+Histórico com Laplace,2025-05-14,230,80,142,76,66,4,84
+Histórico com Laplace,2025-05-15,230,79,140,76,64,3,87
+Histórico com Laplace,2025-05-16,230,74,140,68,72,6,84
+Histórico com Laplace,2025-05-17,230,91,142,85,57,6,82
+Histórico com Laplace,2025-05-18,230,94,142,86,56,8,80
+Histórico com Laplace,2025-05-19,230,84,142,79,63,5,83
+Histórico com Laplace,2025-05-20,230,80,142,76,66,4,84
+Histórico com Laplace,2025-05-21,230,73,143,70,73,3,84
+Histórico com Laplace,2025-05-22,230,74,143,68,75,6,81
+Histórico com Laplace,2025-05-23,230,88,141,81,60,7,82
+Histórico com Laplace,2025-05-24,230,83,143,73,70,10,77
+Histórico com Laplace,2025-05-25,230,88,147,82,65,6,77
+Histórico com Laplace,2025-05-26,230,83,147,76,71,7,76
+Histórico com Laplace,2025-05-27,230,73,149,70,79,3,78
+Histórico com Laplace,2025-05-28,230,75,146,71,75,4,80
+Histórico com Laplace,2025-05-29,230,72,147,67,80,5,78
+Histórico com Laplace,2025-05-30,230,85,146,81,65,4,80
+Histórico com Laplace,2025-05-31,230,96,146,87,59,9,75
+Histórico com Laplace,2025-06-01,230,88,149,82,67,6,75
+Histórico com Laplace,2025-06-02,230,73,149,68,81,5,76
+Histórico com Laplace,2025-06-03,230,72,148,71,77,1,81
+Histórico com Laplace,2025-06-04,230,79,146,75,71,4,80
+Histórico com Laplace,2025-06-05,230,83,148,77,71,6,76
+Histórico com Laplace,2025-06-06,230,92,147,89,58,3,80
+Histórico com Laplace,2025-06-07,230,96,146,88,58,8,76
+Histórico com Laplace,2025-06-08,230,94,149,88,61,6,75
+Histórico com Laplace,2025-06-09,230,80,147,74,73,6,77
+Histórico com Laplace,2025-06-10,230,72,147,72,75,0,83
+Histórico com Laplace,2025-06-11,230,82,144,73,71,9,77
+Histórico com Laplace,2025-06-12,230,85,144,82,62,3,83
+Histórico com Laplace,2025-06-13,230,83,145,78,67,5,80
+Histórico com Laplace,2025-06-14,230,79,144,73,71,6,80
+Histórico com Laplace,2025-06-15,230,82,145,75,70,7,78
+Histórico com Laplace,2025-06-16,230,73,147,72,75,1,82
+Histórico com Laplace,2025-06-17,230,77,145,69,76,8,77
+Histórico com Laplace,2025-06-18,230,71,147,67,80,4,79
+Histórico com Laplace,2025-06-19,230,77,146,74,72,3,81
+Histórico com Laplace,2025-06-20,230,77,145,76,69,1,84
+Histórico com Laplace,2025-06-21,230,80,145,78,67,2,83
+Histórico com Laplace,2025-06-22,230,87,144,82,62,5,81
+Histórico com Laplace,2025-06-23,230,82,144,77,67,5,81
+Histórico com Laplace,2025-06-24,230,79,143,72,71,7,80
+Histórico com Laplace,2025-06-25,230,72,143,66,77,6,81
+Histórico com Laplace,2025-06-26,230,79,141,77,64,2,87
+Histórico com Laplace,2025-06-27,230,89,139,86,53,3,88
+Histórico com Laplace,2025-06-28,230,83,138,71,67,12,80
+Histórico com Laplace,2025-06-29,230,87,140,76,64,11,79
+Histórico com Laplace,2025-06-30,230,83,141,76,65,7,82
+Histórico com Laplace,2025-07-01,230,83,142,77,65,6,82
+Histórico com Laplace,2025-07-02,230,82,141,75,66,7,82
+Histórico com Laplace,2025-07-03,230,77,145,76,69,1,84
+Histórico com Laplace,2025-07-04,230,86,143,82,61,4,83
+Histórico com Laplace,2025-07-05,230,91,143,81,62,10,77
+Histórico com Laplace,2025-07-06,230,81,144,71,73,10,76
+Histórico com Laplace,2025-07-07,230,85,146,74,72,11,73
+Histórico com Laplace,2025-07-08,230,79,144,75,69,4,82
+Histórico com Laplace,2025-07-09,230,73,143,70,73,3,84
+Histórico com Laplace,2025-07-10,230,81,143,76,67,5,82
+Histórico com Laplace,2025-07-11,230,80,142,73,69,7,81
+Histórico com Laplace,2025-07-12,230,96,143,87,56,9,78
+Histórico com Laplace,2025-07-13,230,94,142,86,56,8,80
+Histórico com Laplace,2025-07-14,230,84,141,83,58,1,88
+Histórico com Laplace,2025-07-15,230,85,141,79,62,6,83
+Histórico com Laplace,2025-07-16,230,79,142,74,68,5,83
+Histórico com Laplace,2025-07-17,230,72,143,70,73,2,85
+Histórico com Laplace,2025-07-18,230,88,143,81,62,7,80
+Histórico com Laplace,2025-07-19,230,91,143,83,60,8,79
+Histórico com Laplace,2025-07-20,230,93,141,79,62,14,75
+Histórico com Laplace,2025-07-21,230,87,144,80,64,7,79
+Histórico com Laplace,2025-07-22,230,80,144,76,68,4,82
+Histórico com Laplace,2025-07-23,230,78,146,70,76,8,76
+Histórico com Laplace,2025-07-24,230,76,145,72,73,4,81
+Histórico com Laplace,2025-07-25,230,87,143,83,60,4,83
+Histórico com Laplace,2025-07-26,230,90,144,87,57,3,83
+Histórico com Laplace,2025-07-27,230,90,142,82,60,8,80
+Histórico com Laplace,2025-07-28,230,71,141,65,76,6,83
+Histórico com Laplace,2025-07-29,230,70,142,66,76,4,84
+Histórico com Laplace,2025-07-30,230,73,142,68,74,5,83
+Histórico com Laplace,2025-07-31,230,76,141,70,71,6,83
+Histórico com Laplace,2025-08-01,230,89,143,82,61,7,80
+Histórico com Laplace,2025-08-02,230,86,141,77,64,9,80
+Histórico com Laplace,2025-08-03,230,85,142,77,65,8,80
+Histórico com Laplace,2025-08-04,230,78,142,71,71,7,81
+Histórico com Laplace,2025-08-05,230,81,142,71,71,10,78
+Histórico com Laplace,2025-08-06,230,87,144,83,61,4,82
+Histórico com Laplace,2025-08-07,230,88,143,79,64,9,78
+Histórico com Laplace,2025-08-08,230,81,145,75,70,6,79
+Histórico com Laplace,2025-08-09,230,99,144,93,51,6,80
+Histórico com Laplace,2025-08-10,230,90,144,85,59,5,81
+Histórico com Laplace,2025-08-11,230,79,144,76,68,3,83
+Histórico com Laplace,2025-08-12,230,69,145,68,77,1,84
+Histórico com Laplace,2025-08-13,230,85,143,79,64,6,81
+Histórico com Laplace,2025-08-14,230,80,141,74,67,6,83
+Histórico com Laplace,2025-08-15,230,78,143,74,69,4,83
+Histórico com Laplace,2025-08-16,230,84,144,82,62,2,84
+Histórico com Laplace,2025-08-17,230,86,146,79,67,7,77
+Histórico com Laplace,2025-08-18,230,71,145,66,79,5,80
+Histórico com Laplace,2025-08-19,230,82,144,77,67,5,81
+Histórico com Laplace,2025-08-20,230,68,142,66,76,2,86
+Histórico com Laplace,2025-08-21,230,79,141,74,67,5,84
+Histórico com Laplace,2025-08-22,230,75,141,70,71,5,84
+Histórico com Laplace,2025-08-23,230,88,139,78,61,10,81
+Histórico com Laplace,2025-08-24,230,90,140,80,60,10,80
+Histórico com Laplace,2025-08-25,230,74,140,70,70,4,86
+Histórico com Laplace,2025-08-26,230,77,138,70,68,7,85
+Histórico com Laplace,2025-08-27,230,77,139,70,69,7,84
+Histórico com Laplace,2025-08-28,230,78,139,76,63,2,89
+Histórico com Laplace,2025-08-29,230,77,138,71,67,6,86
+Histórico com Laplace,2025-08-30,230,97,135,89,46,8,87
+Histórico com Laplace,2025-08-31,230,81,136,76,60,5,89
+Histórico com Laplace,2025-09-01,230,72,137,67,70,5,88
+Histórico com Laplace,2025-09-02,230,74,136,70,66,4,90
+Histórico com Laplace,2025-09-03,230,69,137,62,75,7,86
+Histórico com Laplace,2025-09-04,230,74,137,68,69,6,87
+Histórico com Laplace,2025-09-05,230,87,137,78,59,9,84
+Histórico com Laplace,2025-09-06,230,96,139,87,52,9,82
+Histórico com Laplace,2025-09-07,230,85,136,82,54,3,91
+Histórico com Laplace,2025-09-08,230,74,135,71,64,3,92
+Histórico com Laplace,2025-09-09,230,73,133,71,62,2,95
+Histórico com Laplace,2025-09-10,230,70,132,65,67,5,93
+Histórico com Laplace,2025-09-11,230,84,131,77,54,7,92
+Histórico com Laplace,2025-09-12,230,97,133,86,47,11,86
+Histórico com Laplace,2025-09-13,230,90,133,80,53,10,87
+Histórico com Laplace,2025-09-14,230,89,134,77,57,12,84
+Histórico com Laplace,2025-09-15,230,80,135,73,62,7,88
+Histórico com Laplace,2025-09-16,230,76,135,68,67,8,87
+Histórico com Laplace,2025-09-17,230,71,135,66,69,5,90
+Histórico com Laplace,2025-09-18,230,78,133,69,64,9,88
+Histórico com Laplace,2025-09-19,230,83,133,73,60,10,87
+Histórico com Laplace,2025-09-20,230,101,135,89,46,12,83
+Histórico com Laplace,2025-09-21,230,92,141,81,60,11,78
+Histórico com Laplace,2025-09-22,230,87,141,84,57,3,86
+Histórico com Laplace,2025-09-23,230,73,142,67,75,6,82
+Histórico com Laplace,2025-09-24,230,75,141,67,74,8,81
+Histórico com Laplace,2025-09-25,230,73,143,69,74,4,83
+Histórico com Laplace,2025-09-26,230,76,143,69,74,7,80
+Histórico com Laplace,2025-09-27,230,83,142,79,63,4,84
+Histórico com Laplace,2025-09-28,230,87,140,76,64,11,79
+Histórico com Laplace,2025-09-29,230,76,141,71,70,5,84
+Histórico com Laplace,2025-09-30,230,75,141,67,74,8,81
+Histórico com Laplace,2025-10-01,230,79,143,70,73,9,78
+Histórico com Laplace,2025-10-02,230,77,145,75,70,2,83
+Histórico com Laplace,2025-10-03,230,86,143,77,66,9,78
+Histórico com Laplace,2025-10-04,230,84,145,73,72,11,74
+Histórico com Laplace,2025-10-05,230,85,150,78,72,7,73
+Histórico com Laplace,2025-10-06,230,80,150,73,77,7,73
+Histórico com Laplace,2025-10-07,230,77,149,73,76,4,77
+Histórico com Laplace,2025-10-08,230,76,147,71,76,5,78
+Histórico com Laplace,2025-10-09,230,74,148,70,78,4,78
+Histórico com Laplace,2025-10-10,230,100,150,95,55,5,75
+Histórico com Laplace,2025-10-11,230,91,151,86,65,5,74
+Histórico com Laplace,2025-10-12,230,95,149,90,59,5,76
+Histórico com Laplace,2025-10-13,230,77,149,77,72,0,81
+Histórico com Laplace,2025-10-14,230,78,149,72,77,6,75
+Histórico com Laplace,2025-10-15,230,72,148,69,79,3,79
+Histórico com Laplace,2025-10-16,230,74,148,69,79,5,77
+Histórico com Laplace,2025-10-17,230,73,148,71,77,2,80
+Histórico com Laplace,2025-10-18,230,77,148,72,76,5,77
+Histórico com Laplace,2025-10-19,230,91,146,85,61,6,78
+Histórico com Laplace,2025-10-20,230,83,145,78,67,5,80
+Histórico com Laplace,2025-10-21,230,79,145,72,73,7,78
+Histórico com Laplace,2025-10-22,230,73,142,69,73,4,84
+Histórico com Laplace,2025-10-23,230,80,144,79,65,1,85
+Histórico com Laplace,2025-10-24,230,90,142,82,60,8,80
+Histórico com Laplace,2025-10-25,230,87,144,80,64,7,79
+Histórico com Laplace,2025-10-26,230,90,143,85,58,5,82
+Histórico com Laplace,2025-10-27,230,74,142,70,72,4,84
+Histórico com Laplace,2025-10-28,230,71,143,65,78,6,81
+Histórico com Laplace,2025-10-29,230,70,143,69,74,1,86
+Histórico com Laplace,2025-10-30,230,75,144,72,72,3,83
+Histórico com Laplace,2025-10-31,230,85,144,78,66,7,79
+Histórico com Laplace,2025-11-01,230,84,146,83,63,1,83
+Histórico com Laplace,2025-11-02,230,82,147,76,71,6,77
+Histórico com Laplace,2025-11-03,230,77,145,74,71,3,82
+Histórico com Laplace,2025-11-04,230,73,143,69,74,4,83
+Histórico com Laplace,2025-11-05,230,65,141,63,78,2,87
+Histórico com Laplace,2025-11-06,230,68,141,65,76,3,86
+Histórico com Laplace,2025-11-07,230,80,141,75,66,5,84
+Histórico com Laplace,2025-11-08,230,88,140,83,57,5,85
+Histórico com Laplace,2025-11-09,230,85,139,77,62,8,83
+Histórico com Laplace,2025-11-10,230,82,140,78,62,4,86
+Histórico com Laplace,2025-11-11,230,72,140,66,74,6,84
+Histórico com Laplace,2025-11-12,230,82,141,75,66,7,82
+Histórico com Laplace,2025-11-13,230,79,143,75,68,4,83
+Histórico com Laplace,2025-11-14,230,99,142,88,54,11,77
+Histórico com Laplace,2025-11-15,230,89,142,80,62,9,79
+Histórico com Laplace,2025-11-16,230,88,141,84,57,4,85
+Histórico com Laplace,2025-11-17,230,72,141,68,73,4,85
+Histórico com Laplace,2025-11-18,230,77,140,70,70,7,83
+Histórico com Laplace,2025-11-19,230,80,139,73,66,7,84
+Histórico com Laplace,2025-11-20,230,82,140,76,64,6,84
+Histórico com Laplace,2025-11-21,230,84,141,75,66,9,80
+Histórico com Laplace,2025-11-22,230,80,141,73,68,7,82
+Histórico com Laplace,2025-11-23,230,92,142,84,58,8,80
+Histórico com Laplace,2025-11-24,230,68,141,67,74,1,88
+Histórico com Laplace,2025-11-25,230,66,141,61,80,5,84
+Histórico com Laplace,2025-11-26,230,69,141,65,76,4,85
+Histórico com Laplace,2025-11-27,230,83,138,76,62,7,85
+Histórico com Laplace,2025-11-28,230,83,140,77,63,6,84
+Histórico com Laplace,2025-11-29,230,98,139,87,52,11,80
+Histórico com Laplace,2025-11-30,230,84,142,78,64,6,82
+Histórico com Laplace,2025-12-01,230,79,142,74,68,5,83
+Histórico com Laplace,2025-12-02,230,69,140,65,75,4,86
+Histórico com Laplace,2025-12-03,230,83,138,76,62,7,85
+Histórico com Laplace,2025-12-04,230,80,140,76,64,4,86
+Histórico com Laplace,2025-12-05,230,86,142,77,65,9,79
+Histórico com Laplace,2025-12-06,230,82,144,73,71,9,77
+Histórico com Laplace,2025-12-07,230,91,142,80,62,11,77
+Histórico com Laplace,2025-12-08,230,90,144,84,60,6,80
+Histórico com Laplace,2025-12-09,230,78,144,75,69,3,83
+Histórico com Laplace,2025-12-10,230,77,142,72,70,5,83
+Histórico com Laplace,2025-12-11,230,75,141,73,68,2,87
+Histórico com Laplace,2025-12-12,230,89,140,84,56,5,85
+Histórico com Laplace,2025-12-13,230,99,141,87,54,12,77
+Histórico com Laplace,2025-12-14,230,93,143,84,59,9,78
+Histórico com Laplace,2025-12-15,230,76,139,72,67,4,87
+Histórico com Laplace,2025-12-16,230,77,138,74,64,3,89
+Histórico com Laplace,2025-12-17,230,80,137,75,62,5,88
+Histórico com Laplace,2025-12-18,230,81,139,77,62,4,87
+Histórico com Laplace,2025-12-19,230,92,138,84,54,8,84
+Histórico com Laplace,2025-12-20,230,105,141,95,46,10,79
+Histórico com Laplace,2025-12-21,230,94,141,86,55,8,81
+Histórico com Laplace,2025-12-22,230,87,143,79,64,8,79
+Histórico com Laplace,2025-12-23,230,84,146,77,69,7,77
+Histórico com Laplace,2025-12-24,230,81,144,74,70,7,79
+Histórico com Laplace,2025-12-25,230,80,146,74,72,6,78
+Histórico com Laplace,2025-12-26,230,75,147,71,76,4,79
+Histórico com Laplace,2025-12-27,230,70,145,67,78,3,82
+Histórico com Laplace,2025-12-28,230,87,144,83,61,4,82
+Histórico com Laplace,2025-12-29,230,84,145,78,67,6,79
+Histórico com Laplace,2025-12-30,230,71,145,65,80,6,79
+Histórico com Laplace,2025-12-31,230,79,144,77,67,2,84
+Histórico suavizado,2025-01-01,230,77,134,72,62,5,91
+Histórico suavizado,2025-01-02,230,67,134,63,71,4,92
+Histórico suavizado,2025-01-03,230,66,134,59,75,7,89
+Histórico suavizado,2025-01-04,230,80,134,74,60,6,90
+Histórico suavizado,2025-01-05,230,69,134,62,72,7,89
+Histórico suavizado,2025-01-06,230,72,134,68,66,4,92
+Histórico suavizado,2025-01-07,230,63,133,60,73,3,94
+Histórico suavizado,2025-01-08,230,64,133,60,73,4,93
+Histórico suavizado,2025-01-09,230,69,132,65,67,4,94
+Histórico suavizado,2025-01-10,230,75,133,67,66,8,89
+Histórico suavizado,2025-01-11,230,91,134,80,54,11,85
+Histórico suavizado,2025-01-12,230,82,133,75,58,7,90
+Histórico suavizado,2025-01-13,230,75,134,71,63,4,92
+Histórico suavizado,2025-01-14,230,72,133,67,66,5,92
+Histórico suavizado,2025-01-15,230,86,133,78,55,8,89
+Histórico suavizado,2025-01-16,230,59,132,56,76,3,95
+Histórico suavizado,2025-01-17,230,76,132,63,69,13,85
+Histórico suavizado,2025-01-18,230,80,134,70,64,10,86
+Histórico suavizado,2025-01-19,230,83,135,79,56,4,91
+Histórico suavizado,2025-01-20,230,81,134,77,57,4,92
+Histórico suavizado,2025-01-21,230,64,132,62,70,2,96
+Histórico suavizado,2025-01-22,230,74,131,68,63,6,93
+Histórico suavizado,2025-01-23,230,70,130,64,66,6,94
+Histórico suavizado,2025-01-24,230,69,132,65,67,4,94
+Histórico suavizado,2025-01-25,230,91,131,84,47,7,92
+Histórico suavizado,2025-01-26,230,91,130,84,46,7,93
+Histórico suavizado,2025-01-27,230,71,130,65,65,6,94
+Histórico suavizado,2025-01-28,230,63,130,58,72,5,95
+Histórico suavizado,2025-01-29,230,69,129,64,65,5,96
+Histórico suavizado,2025-01-30,230,71,129,65,64,6,95
+Histórico suavizado,2025-01-31,230,75,129,69,60,6,95
+Histórico suavizado,2025-02-01,230,79,128,74,54,5,97
+Histórico suavizado,2025-02-02,230,84,128,76,52,8,94
+Histórico suavizado,2025-02-03,230,71,128,65,63,6,96
+Histórico suavizado,2025-02-04,230,70,129,66,63,4,97
+Histórico suavizado,2025-02-05,230,77,129,70,59,7,94
+Histórico suavizado,2025-02-06,230,76,130,66,64,10,90
+Histórico suavizado,2025-02-07,230,81,131,77,54,4,95
+Histórico suavizado,2025-02-08,230,91,131,82,49,9,90
+Histórico suavizado,2025-02-09,230,87,130,78,52,9,91
+Histórico suavizado,2025-02-10,230,72,130,67,63,5,95
+Histórico suavizado,2025-02-11,230,78,128,76,52,2,100
+Histórico suavizado,2025-02-12,230,76,128,71,57,5,97
+Histórico suavizado,2025-02-13,230,68,129,62,67,6,95
+Histórico suavizado,2025-02-14,230,77,129,74,55,3,98
+Histórico suavizado,2025-02-15,230,85,128,78,50,7,95
+Histórico suavizado,2025-02-16,230,83,128,72,56,11,91
+Histórico suavizado,2025-02-17,230,84,129,77,52,7,94
+Histórico suavizado,2025-02-18,230,72,129,62,67,10,91
+Histórico suavizado,2025-02-19,230,82,130,71,59,11,89
+Histórico suavizado,2025-02-20,230,66,129,60,69,6,95
+Histórico suavizado,2025-02-21,230,72,129,67,62,5,96
+Histórico suavizado,2025-02-22,230,90,129,78,51,12,89
+Histórico suavizado,2025-02-23,230,89,129,83,46,6,95
+Histórico suavizado,2025-02-24,230,87,129,82,47,5,96
+Histórico suavizado,2025-02-25,230,70,129,66,63,4,97
+Histórico suavizado,2025-02-26,230,72,129,69,60,3,98
+Histórico suavizado,2025-02-27,230,73,129,69,60,4,97
+Histórico suavizado,2025-02-28,230,74,130,68,62,6,94
+Histórico suavizado,2025-03-01,230,90,131,81,50,9,90
+Histórico suavizado,2025-03-02,230,78,131,70,61,8,91
+Histórico suavizado,2025-03-03,230,68,131,62,69,6,93
+Histórico suavizado,2025-03-04,230,73,131,67,64,6,93
+Histórico suavizado,2025-03-05,230,73,133,65,68,8,89
+Histórico suavizado,2025-03-06,230,76,131,67,64,9,90
+Histórico suavizado,2025-03-07,230,77,131,67,64,10,89
+Histórico suavizado,2025-03-08,230,88,131,77,54,11,88
+Histórico suavizado,2025-03-09,230,89,131,77,54,12,87
+Histórico suavizado,2025-03-10,230,76,132,70,62,6,92
+Histórico suavizado,2025-03-11,230,77,132,69,63,8,90
+Histórico suavizado,2025-03-12,230,78,132,71,61,7,91
+Histórico suavizado,2025-03-13,230,72,132,65,67,7,91
+Histórico suavizado,2025-03-14,230,77,133,72,61,5,92
+Histórico suavizado,2025-03-15,230,85,133,74,59,11,86
+Histórico suavizado,2025-03-16,230,89,133,78,55,11,86
+Histórico suavizado,2025-03-17,230,86,134,79,55,7,89
+Histórico suavizado,2025-03-18,230,75,135,70,65,5,90
+Histórico suavizado,2025-03-19,230,74,134,70,64,4,92
+Histórico suavizado,2025-03-20,230,72,134,67,67,5,91
+Histórico suavizado,2025-03-21,230,81,134,78,56,3,93
+Histórico suavizado,2025-03-22,230,85,133,79,54,6,91
+Histórico suavizado,2025-03-23,230,82,133,77,56,5,92
+Histórico suavizado,2025-03-24,230,79,132,70,62,9,89
+Histórico suavizado,2025-03-25,230,79,133,71,62,8,89
+Histórico suavizado,2025-03-26,230,73,133,66,67,7,90
+Histórico suavizado,2025-03-27,230,79,132,71,61,8,90
+Histórico suavizado,2025-03-28,230,76,134,74,60,2,94
+Histórico suavizado,2025-03-29,230,88,134,76,58,12,84
+Histórico suavizado,2025-03-30,230,83,133,74,59,9,88
+Histórico suavizado,2025-03-31,230,65,133,62,71,3,94
+Histórico suavizado,2025-04-01,230,65,132,64,68,1,97
+Histórico suavizado,2025-04-02,230,74,132,68,64,6,92
+Histórico suavizado,2025-04-03,230,72,133,68,65,4,93
+Histórico suavizado,2025-04-04,230,84,132,80,52,4,94
+Histórico suavizado,2025-04-05,230,89,132,78,54,11,87
+Histórico suavizado,2025-04-06,230,82,132,76,56,6,92
+Histórico suavizado,2025-04-07,230,77,132,69,63,8,90
+Histórico suavizado,2025-04-08,230,72,131,65,66,7,92
+Histórico suavizado,2025-04-09,230,78,131,73,58,5,94
+Histórico suavizado,2025-04-10,230,79,130,72,58,7,93
+Histórico suavizado,2025-04-11,230,95,130,86,44,9,91
+Histórico suavizado,2025-04-12,230,78,131,71,60,7,92
+Histórico suavizado,2025-04-13,230,89,132,76,56,13,85
+Histórico suavizado,2025-04-14,230,73,132,71,61,2,96
+Histórico suavizado,2025-04-15,230,76,131,68,63,8,91
+Histórico suavizado,2025-04-16,230,75,131,67,64,8,91
+Histórico suavizado,2025-04-17,230,89,131,78,53,11,88
+Histórico suavizado,2025-04-18,230,83,131,76,55,7,92
+Histórico suavizado,2025-04-19,230,81,131,72,59,9,90
+Histórico suavizado,2025-04-20,230,76,131,70,61,6,93
+Histórico suavizado,2025-04-21,230,93,134,85,49,8,88
+Histórico suavizado,2025-04-22,230,79,135,71,64,8,87
+Histórico suavizado,2025-04-23,230,69,134,64,70,5,91
+Histórico suavizado,2025-04-24,230,72,133,67,66,5,92
+Histórico suavizado,2025-04-25,230,76,134,69,65,7,89
+Histórico suavizado,2025-04-26,230,84,133,78,55,6,91
+Histórico suavizado,2025-04-27,230,84,132,76,56,8,90
+Histórico suavizado,2025-04-28,230,78,135,75,60,3,92
+Histórico suavizado,2025-04-29,230,75,134,70,64,5,91
+Histórico suavizado,2025-04-30,230,85,134,76,58,9,87
+Histórico suavizado,2025-05-01,230,77,136,70,66,7,87
+Histórico suavizado,2025-05-02,230,82,137,76,61,6,87
+Histórico suavizado,2025-05-03,230,82,136,78,58,4,90
+Histórico suavizado,2025-05-04,230,77,137,75,62,2,91
+Histórico suavizado,2025-05-05,230,82,138,73,65,9,83
+Histórico suavizado,2025-05-06,230,72,137,67,70,5,88
+Histórico suavizado,2025-05-07,230,68,137,64,73,4,89
+Histórico suavizado,2025-05-08,230,72,138,69,69,3,89
+Histórico suavizado,2025-05-09,230,82,138,77,61,5,87
+Histórico suavizado,2025-05-10,230,91,139,79,60,12,79
+Histórico suavizado,2025-05-11,230,90,139,83,56,7,84
+Histórico suavizado,2025-05-12,230,89,139,81,58,8,83
+Histórico suavizado,2025-05-13,230,69,138,63,75,6,86
+Histórico suavizado,2025-05-14,230,80,138,77,61,3,89
+Histórico suavizado,2025-05-15,230,79,137,76,61,3,90
+Histórico suavizado,2025-05-16,230,74,136,68,68,6,88
+Histórico suavizado,2025-05-17,230,91,137,81,56,10,83
+Histórico suavizado,2025-05-18,230,94,134,86,48,8,88
+Histórico suavizado,2025-05-19,230,84,134,79,55,5,91
+Histórico suavizado,2025-05-20,230,80,134,75,59,5,91
+Histórico suavizado,2025-05-21,230,73,134,69,65,4,92
+Histórico suavizado,2025-05-22,230,74,134,67,67,7,89
+Histórico suavizado,2025-05-23,230,88,134,82,52,6,90
+Histórico suavizado,2025-05-24,230,83,134,71,63,12,84
+Histórico suavizado,2025-05-25,230,88,133,80,53,8,89
+Histórico suavizado,2025-05-26,230,83,133,75,58,8,89
+Histórico suavizado,2025-05-27,230,73,134,68,66,5,91
+Histórico suavizado,2025-05-28,230,75,134,72,62,3,93
+Histórico suavizado,2025-05-29,230,72,134,66,68,6,90
+Histórico suavizado,2025-05-30,230,85,136,79,57,6,88
+Histórico suavizado,2025-05-31,230,96,135,88,47,8,87
+Histórico suavizado,2025-06-01,230,88,134,81,53,7,89
+Histórico suavizado,2025-06-02,230,73,134,67,67,6,90
+Histórico suavizado,2025-06-03,230,72,132,67,65,5,93
+Histórico suavizado,2025-06-04,230,79,132,73,59,6,92
+Histórico suavizado,2025-06-05,230,83,132,78,54,5,93
+Histórico suavizado,2025-06-06,230,92,132,85,47,7,91
+Histórico suavizado,2025-06-07,230,96,132,86,46,10,88
+Histórico suavizado,2025-06-08,230,94,133,85,48,9,88
+Histórico suavizado,2025-06-09,230,80,134,72,62,8,88
+Histórico suavizado,2025-06-10,230,72,135,68,67,4,91
+Histórico suavizado,2025-06-11,230,82,135,71,64,11,84
+Histórico suavizado,2025-06-12,230,85,135,81,54,4,91
+Histórico suavizado,2025-06-13,230,83,134,76,58,7,89
+Histórico suavizado,2025-06-14,230,79,135,73,62,6,89
+Histórico suavizado,2025-06-15,230,82,133,74,59,8,89
+Histórico suavizado,2025-06-16,230,73,133,71,62,2,95
+Histórico suavizado,2025-06-17,230,77,134,69,65,8,88
+Histórico suavizado,2025-06-18,230,71,134,67,67,4,92
+Histórico suavizado,2025-06-19,230,77,134,72,62,5,91
+Histórico suavizado,2025-06-20,230,77,134,73,61,4,92
+Histórico suavizado,2025-06-21,230,80,135,77,58,3,92
+Histórico suavizado,2025-06-22,230,87,134,79,55,8,88
+Histórico suavizado,2025-06-23,230,82,134,75,59,7,89
+Histórico suavizado,2025-06-24,230,79,133,71,62,8,89
+Histórico suavizado,2025-06-25,230,72,134,64,70,8,88
+Histórico suavizado,2025-06-26,230,79,135,76,59,3,92
+Histórico suavizado,2025-06-27,230,89,133,83,50,6,91
+Histórico suavizado,2025-06-28,230,83,135,71,64,12,83
+Histórico suavizado,2025-06-29,230,87,135,77,58,10,85
+Histórico suavizado,2025-06-30,230,83,135,75,60,8,87
+Histórico suavizado,2025-07-01,230,83,135,77,58,6,89
+Histórico suavizado,2025-07-02,230,82,133,74,59,8,89
+Histórico suavizado,2025-07-03,230,77,134,72,62,5,91
+Histórico suavizado,2025-07-04,230,86,134,80,54,6,90
+Histórico suavizado,2025-07-05,230,91,133,80,53,11,86
+Histórico suavizado,2025-07-06,230,81,134,69,65,12,84
+Histórico suavizado,2025-07-07,230,85,134,74,60,11,85
+Histórico suavizado,2025-07-08,230,79,132,73,59,6,92
+Histórico suavizado,2025-07-09,230,73,132,69,63,4,94
+Histórico suavizado,2025-07-10,230,81,131,76,55,5,94
+Histórico suavizado,2025-07-11,230,80,133,73,60,7,90
+Histórico suavizado,2025-07-12,230,96,134,86,48,10,86
+Histórico suavizado,2025-07-13,230,94,135,84,51,10,85
+Histórico suavizado,2025-07-14,230,84,134,82,52,2,94
+Histórico suavizado,2025-07-15,230,85,133,78,55,7,90
+Histórico suavizado,2025-07-16,230,79,134,75,59,4,92
+Histórico suavizado,2025-07-17,230,72,134,69,65,3,93
+Histórico suavizado,2025-07-18,230,88,133,77,56,11,86
+Histórico suavizado,2025-07-19,230,91,134,84,50,7,89
+Histórico suavizado,2025-07-20,230,93,135,80,55,13,82
+Histórico suavizado,2025-07-21,230,87,134,80,54,7,89
+Histórico suavizado,2025-07-22,230,80,134,74,60,6,90
+Histórico suavizado,2025-07-23,230,78,135,69,66,9,86
+Histórico suavizado,2025-07-24,230,76,136,73,63,3,91
+Histórico suavizado,2025-07-25,230,87,136,82,54,5,89
+Histórico suavizado,2025-07-26,230,90,136,84,52,6,88
+Histórico suavizado,2025-07-27,230,90,136,80,56,10,84
+Histórico suavizado,2025-07-28,230,71,135,66,69,5,90
+Histórico suavizado,2025-07-29,230,70,134,64,70,6,90
+Histórico suavizado,2025-07-30,230,73,134,68,66,5,91
+Histórico suavizado,2025-07-31,230,76,135,71,64,5,90
+Histórico suavizado,2025-08-01,230,89,135,81,54,8,87
+Histórico suavizado,2025-08-02,230,86,134,76,58,10,86
+Histórico suavizado,2025-08-03,230,85,134,75,59,10,86
+Histórico suavizado,2025-08-04,230,78,134,69,65,9,87
+Histórico suavizado,2025-08-05,230,81,133,71,62,10,87
+Histórico suavizado,2025-08-06,230,87,133,81,52,6,91
+Histórico suavizado,2025-08-07,230,88,133,77,56,11,86
+Histórico suavizado,2025-08-08,230,81,133,73,60,8,89
+Histórico suavizado,2025-08-09,230,99,133,92,41,7,90
+Histórico suavizado,2025-08-10,230,90,133,82,51,8,89
+Histórico suavizado,2025-08-11,230,79,132,73,59,6,92
+Histórico suavizado,2025-08-12,230,69,133,68,65,1,96
+Histórico suavizado,2025-08-13,230,85,133,78,55,7,90
+Histórico suavizado,2025-08-14,230,80,133,74,59,6,91
+Histórico suavizado,2025-08-15,230,78,133,71,62,7,90
+Histórico suavizado,2025-08-16,230,84,134,81,53,3,93
+Histórico suavizado,2025-08-17,230,86,134,78,56,8,88
+Histórico suavizado,2025-08-18,230,71,135,67,68,4,91
+Histórico suavizado,2025-08-19,230,82,135,76,59,6,89
+Histórico suavizado,2025-08-20,230,68,134,66,68,2,94
+Histórico suavizado,2025-08-21,230,79,134,76,58,3,93
+Histórico suavizado,2025-08-22,230,75,134,69,65,6,90
+Histórico suavizado,2025-08-23,230,88,133,78,55,10,87
+Histórico suavizado,2025-08-24,230,90,132,79,53,11,87
+Histórico suavizado,2025-08-25,230,74,133,71,62,3,94
+Histórico suavizado,2025-08-26,230,77,133,72,61,5,92
+Histórico suavizado,2025-08-27,230,77,132,68,64,9,89
+Histórico suavizado,2025-08-28,230,78,132,73,59,5,93
+Histórico suavizado,2025-08-29,230,77,132,71,61,6,92
+Histórico suavizado,2025-08-30,230,97,131,89,42,8,91
+Histórico suavizado,2025-08-31,230,81,132,75,57,6,92
+Histórico suavizado,2025-09-01,230,72,132,66,66,6,92
+Histórico suavizado,2025-09-02,230,74,132,70,62,4,94
+Histórico suavizado,2025-09-03,230,69,133,63,70,6,91
+Histórico suavizado,2025-09-04,230,74,132,69,63,5,93
+Histórico suavizado,2025-09-05,230,87,133,79,54,8,89
+Histórico suavizado,2025-09-06,230,96,133,86,47,10,87
+Histórico suavizado,2025-09-07,230,85,131,79,52,6,93
+Histórico suavizado,2025-09-08,230,74,133,71,62,3,94
+Histórico suavizado,2025-09-09,230,73,133,71,62,2,95
+Histórico suavizado,2025-09-10,230,70,132,65,67,5,93
+Histórico suavizado,2025-09-11,230,84,132,79,53,5,93
+Histórico suavizado,2025-09-12,230,97,133,87,46,10,87
+Histórico suavizado,2025-09-13,230,90,134,79,55,11,85
+Histórico suavizado,2025-09-14,230,89,135,78,57,11,84
+Histórico suavizado,2025-09-15,230,80,132,75,57,5,93
+Histórico suavizado,2025-09-16,230,76,132,69,63,7,91
+Histórico suavizado,2025-09-17,230,71,133,65,68,6,91
+Histórico suavizado,2025-09-18,230,78,132,70,62,8,90
+Histórico suavizado,2025-09-19,230,83,132,75,57,8,90
+Histórico suavizado,2025-09-20,230,101,133,91,42,10,87
+Histórico suavizado,2025-09-21,230,92,133,81,52,11,86
+Histórico suavizado,2025-09-22,230,87,133,83,50,4,93
+Histórico suavizado,2025-09-23,230,73,133,65,68,8,89
+Histórico suavizado,2025-09-24,230,75,134,64,70,11,85
+Histórico suavizado,2025-09-25,230,73,133,69,64,4,93
+Histórico suavizado,2025-09-26,230,76,133,67,66,9,88
+Histórico suavizado,2025-09-27,230,83,134,77,57,6,90
+Histórico suavizado,2025-09-28,230,87,133,75,58,12,85
+Histórico suavizado,2025-09-29,230,76,135,72,63,4,91
+Histórico suavizado,2025-09-30,230,75,136,68,68,7,87
+Histórico suavizado,2025-10-01,230,79,134,71,63,8,88
+Histórico suavizado,2025-10-02,230,77,134,74,60,3,93
+Histórico suavizado,2025-10-03,230,86,133,75,58,11,86
+Histórico suavizado,2025-10-04,230,84,134,74,60,10,86
+Histórico suavizado,2025-10-05,230,85,134,76,58,9,87
+Histórico suavizado,2025-10-06,230,80,134,71,63,9,87
+Histórico suavizado,2025-10-07,230,77,136,73,63,4,90
+Histórico suavizado,2025-10-08,230,76,135,72,63,4,91
+Histórico suavizado,2025-10-09,230,74,134,69,65,5,91
+Histórico suavizado,2025-10-10,230,100,134,91,43,9,87
+Histórico suavizado,2025-10-11,230,91,135,80,55,11,84
+Histórico suavizado,2025-10-12,230,95,135,84,51,11,84
+Histórico suavizado,2025-10-13,230,77,137,75,62,2,91
+Histórico suavizado,2025-10-14,230,78,134,70,64,8,88
+Histórico suavizado,2025-10-15,230,72,134,66,68,6,90
+Histórico suavizado,2025-10-16,230,74,134,70,64,4,92
+Histórico suavizado,2025-10-17,230,73,133,70,63,3,94
+Histórico suavizado,2025-10-18,230,77,135,74,61,3,92
+Histórico suavizado,2025-10-19,230,91,135,84,51,7,88
+Histórico suavizado,2025-10-20,230,83,134,79,55,4,92
+Histórico suavizado,2025-10-21,230,79,134,70,64,9,87
+Histórico suavizado,2025-10-22,230,73,133,68,65,5,92
+Histórico suavizado,2025-10-23,230,80,133,79,54,1,96
+Histórico suavizado,2025-10-24,230,90,133,79,54,11,86
+Histórico suavizado,2025-10-25,230,87,133,79,54,8,89
+Histórico suavizado,2025-10-26,230,90,135,84,51,6,89
+Histórico suavizado,2025-10-27,230,74,134,69,65,5,91
+Histórico suavizado,2025-10-28,230,71,134,66,68,5,91
+Histórico suavizado,2025-10-29,230,70,134,67,67,3,93
+Histórico suavizado,2025-10-30,230,75,134,72,62,3,93
+Histórico suavizado,2025-10-31,230,85,133,76,57,9,88
+Histórico suavizado,2025-11-01,230,84,133,80,53,4,93
+Histórico suavizado,2025-11-02,230,82,134,74,60,8,88
+Histórico suavizado,2025-11-03,230,77,133,75,58,2,95
+Histórico suavizado,2025-11-04,230,73,134,69,65,4,92
+Histórico suavizado,2025-11-05,230,65,132,61,71,4,94
+Histórico suavizado,2025-11-06,230,68,132,61,71,7,91
+Histórico suavizado,2025-11-07,230,80,132,73,59,7,91
+Histórico suavizado,2025-11-08,230,88,132,80,52,8,90
+Histórico suavizado,2025-11-09,230,85,134,78,56,7,89
+Histórico suavizado,2025-11-10,230,82,132,76,56,6,92
+Histórico suavizado,2025-11-11,230,72,131,63,68,9,90
+Histórico suavizado,2025-11-12,230,82,130,75,55,7,93
+Histórico suavizado,2025-11-13,230,79,129,74,55,5,96
+Histórico suavizado,2025-11-14,230,99,129,85,44,14,87
+Histórico suavizado,2025-11-15,230,89,130,77,53,12,88
+Histórico suavizado,2025-11-16,230,88,133,80,53,8,89
+Histórico suavizado,2025-11-17,230,72,131,69,62,3,96
+Histórico suavizado,2025-11-18,230,77,131,69,62,8,91
+Histórico suavizado,2025-11-19,230,80,131,71,60,9,90
+Histórico suavizado,2025-11-20,230,82,133,77,56,5,92
+Histórico suavizado,2025-11-21,230,84,133,77,56,7,90
+Histórico suavizado,2025-11-22,230,80,133,72,61,8,89
+Histórico suavizado,2025-11-23,230,92,133,84,49,8,89
+Histórico suavizado,2025-11-24,230,68,134,65,69,3,93
+Histórico suavizado,2025-11-25,230,66,133,60,73,6,91
+Histórico suavizado,2025-11-26,230,69,133,65,68,4,93
+Histórico suavizado,2025-11-27,230,83,131,76,55,7,92
+Histórico suavizado,2025-11-28,230,83,131,76,55,7,92
+Histórico suavizado,2025-11-29,230,98,131,90,41,8,91
+Histórico suavizado,2025-11-30,230,84,132,78,54,6,92
+Histórico suavizado,2025-12-01,230,79,132,76,56,3,95
+Histórico suavizado,2025-12-02,230,69,131,64,67,5,94
+Histórico suavizado,2025-12-03,230,83,131,80,51,3,96
+Histórico suavizado,2025-12-04,230,80,130,75,55,5,95
+Histórico suavizado,2025-12-05,230,86,131,76,55,10,89
+Histórico suavizado,2025-12-06,230,82,130,71,59,11,89
+Histórico suavizado,2025-12-07,230,91,131,79,52,12,87
+Histórico suavizado,2025-12-08,230,90,131,82,49,8,91
+Histórico suavizado,2025-12-09,230,78,130,73,57,5,95
+Histórico suavizado,2025-12-10,230,77,130,70,60,7,93
+Histórico suavizado,2025-12-11,230,75,130,72,58,3,97
+Histórico suavizado,2025-12-12,230,89,130,83,47,6,94
+Histórico suavizado,2025-12-13,230,99,131,87,44,12,87
+Histórico suavizado,2025-12-14,230,93,131,82,49,11,88
+Histórico suavizado,2025-12-15,230,76,130,67,63,9,91
+Histórico suavizado,2025-12-16,230,77,132,71,61,6,92
+Histórico suavizado,2025-12-17,230,80,132,75,57,5,93
+Histórico suavizado,2025-12-18,230,81,131,77,54,4,95
+Histórico suavizado,2025-12-19,230,92,131,83,48,9,90
+Histórico suavizado,2025-12-20,230,105,132,96,36,9,89
+Histórico suavizado,2025-12-21,230,94,132,86,46,8,90
+Histórico suavizado,2025-12-22,230,87,132,77,55,10,88
+Histórico suavizado,2025-12-23,230,84,132,76,56,8,90
+Histórico suavizado,2025-12-24,230,81,131,72,59,9,90
+Histórico suavizado,2025-12-25,230,80,132,75,57,5,93
+Histórico suavizado,2025-12-26,230,75,132,70,62,5,93
+Histórico suavizado,2025-12-27,230,70,133,67,66,3,94
+Histórico suavizado,2025-12-28,230,87,133,81,52,6,91
+Histórico suavizado,2025-12-29,230,84,134,76,58,8,88
+Histórico suavizado,2025-12-30,230,71,134,63,71,8,88
+Histórico suavizado,2025-12-31,230,79,134,76,58,3,93
+Regressão Logística,2025-01-01,230,77,132,72,60,5,93
+Regressão Logística,2025-01-02,230,67,132,63,69,4,94
+Regressão Logística,2025-01-03,230,66,135,59,76,7,88
+Regressão Logística,2025-01-04,230,80,157,79,78,1,72
+Regressão Logística,2025-01-05,230,69,159,64,95,5,66
+Regressão Logística,2025-01-06,230,72,124,65,59,7,99
+Regressão Logística,2025-01-07,230,63,126,57,69,6,98
+Regressão Logística,2025-01-08,230,64,128,58,70,6,96
+Regressão Logística,2025-01-09,230,69,131,65,66,4,95
+Regressão Logística,2025-01-10,230,75,133,66,67,9,88
+Regressão Logística,2025-01-11,230,91,152,85,67,6,72
+Regressão Logística,2025-01-12,230,82,155,77,78,5,70
+Regressão Logística,2025-01-13,230,75,124,70,54,5,101
+Regressão Logística,2025-01-14,230,72,126,67,59,5,99
+Regressão Logística,2025-01-15,230,86,126,77,49,9,95
+Regressão Logística,2025-01-16,230,59,130,57,73,2,98
+Regressão Logística,2025-01-17,230,76,133,66,67,10,87
+Regressão Logística,2025-01-18,230,80,147,72,75,8,75
+Regressão Logística,2025-01-19,230,83,149,79,70,4,77
+Regressão Logística,2025-01-20,230,81,122,74,48,7,101
+Regressão Logística,2025-01-21,230,64,125,60,65,4,101
+Regressão Logística,2025-01-22,230,74,125,67,58,7,98
+Regressão Logística,2025-01-23,230,70,124,64,60,6,100
+Regressão Logística,2025-01-24,230,69,126,64,62,5,99
+Regressão Logística,2025-01-25,230,91,141,85,56,6,83
+Regressão Logística,2025-01-26,230,91,144,86,58,5,81
+Regressão Logística,2025-01-27,230,71,119,64,55,7,104
+Regressão Logística,2025-01-28,230,63,120,55,65,8,102
+Regressão Logística,2025-01-29,230,69,121,63,58,6,103
+Regressão Logística,2025-01-30,230,71,124,62,62,9,97
+Regressão Logística,2025-01-31,230,75,127,69,58,6,97
+Regressão Logística,2025-02-01,230,79,150,75,75,4,76
+Regressão Logística,2025-02-02,230,84,151,80,71,4,75
+Regressão Logística,2025-02-03,230,71,123,64,59,7,100
+Regressão Logística,2025-02-04,230,70,127,65,62,5,98
+Regressão Logística,2025-02-05,230,77,130,71,59,6,94
+Regressão Logística,2025-02-06,230,76,129,66,63,10,91
+Regressão Logística,2025-02-07,230,81,134,76,58,5,91
+Regressão Logística,2025-02-08,230,91,146,85,61,6,78
+Regressão Logística,2025-02-09,230,87,151,82,69,5,74
+Regressão Logística,2025-02-10,230,72,121,66,55,6,103
+Regressão Logística,2025-02-11,230,78,124,73,51,5,101
+Regressão Logística,2025-02-12,230,76,126,69,57,7,97
+Regressão Logística,2025-02-13,230,68,129,62,67,6,95
+Regressão Logística,2025-02-14,230,77,133,72,61,5,92
+Regressão Logística,2025-02-15,230,85,145,79,66,6,79
+Regressão Logística,2025-02-16,230,83,146,76,70,7,77
+Regressão Logística,2025-02-17,230,84,122,75,47,9,99
+Regressão Logística,2025-02-18,230,72,124,62,62,10,96
+Regressão Logística,2025-02-19,230,82,126,71,55,11,93
+Regressão Logística,2025-02-20,230,66,128,60,68,6,96
+Regressão Logística,2025-02-21,230,72,127,65,62,7,96
+Regressão Logística,2025-02-22,230,90,142,81,61,9,79
+Regressão Logística,2025-02-23,230,89,151,85,66,4,75
+Regressão Logística,2025-02-24,230,87,120,79,41,8,102
+Regressão Logística,2025-02-25,230,70,121,66,55,4,105
+Regressão Logística,2025-02-26,230,72,123,67,56,5,102
+Regressão Logística,2025-02-27,230,73,125,68,57,5,100
+Regressão Logística,2025-02-28,230,74,132,69,63,5,93
+Regressão Logística,2025-03-01,230,90,154,84,70,6,70
+Regressão Logística,2025-03-02,230,78,159,75,84,3,68
+Regressão Logística,2025-03-03,230,68,128,61,67,7,95
+Regressão Logística,2025-03-04,230,73,130,67,63,6,94
+Regressão Logística,2025-03-05,230,73,131,64,67,9,90
+Regressão Logística,2025-03-06,230,76,135,68,67,8,87
+Regressão Logística,2025-03-07,230,77,137,70,67,7,86
+Regressão Logística,2025-03-08,230,88,156,83,73,5,69
+Regressão Logística,2025-03-09,230,89,160,84,76,5,65
+Regressão Logística,2025-03-10,230,76,128,68,60,8,94
+Regressão Logística,2025-03-11,230,77,130,68,62,9,91
+Regressão Logística,2025-03-12,230,78,132,70,62,8,90
+Regressão Logística,2025-03-13,230,72,134,66,68,6,90
+Regressão Logística,2025-03-14,230,77,137,73,64,4,89
+Regressão Logística,2025-03-15,230,85,153,78,75,7,70
+Regressão Logística,2025-03-16,230,89,158,85,73,4,68
+Regressão Logística,2025-03-17,230,86,128,76,52,10,92
+Regressão Logística,2025-03-18,230,75,131,68,63,7,92
+Regressão Logística,2025-03-19,230,74,130,68,62,6,94
+Regressão Logística,2025-03-20,230,72,133,67,66,5,92
+Regressão Logística,2025-03-21,230,81,134,79,55,2,94
+Regressão Logística,2025-03-22,230,85,153,82,71,3,74
+Regressão Logística,2025-03-23,230,82,154,78,76,4,72
+Regressão Logística,2025-03-24,230,79,124,69,55,10,96
+Regressão Logística,2025-03-25,230,79,128,70,58,9,93
+Regressão Logística,2025-03-26,230,73,131,66,65,7,92
+Regressão Logística,2025-03-27,230,79,134,73,61,6,90
+Regressão Logística,2025-03-28,230,76,135,74,61,2,93
+Regressão Logística,2025-03-29,230,88,146,79,67,9,75
+Regressão Logística,2025-03-30,230,83,154,76,78,7,69
+Regressão Logística,2025-03-31,230,65,126,62,64,3,101
+Regressão Logística,2025-04-01,230,65,130,64,66,1,99
+Regressão Logística,2025-04-02,230,74,132,67,65,7,91
+Regressão Logística,2025-04-03,230,72,135,69,66,3,92
+Regressão Logística,2025-04-04,230,84,136,80,56,4,90
+Regressão Logística,2025-04-05,230,89,150,80,70,9,71
+Regressão Logística,2025-04-06,230,82,153,80,73,2,75
+Regressão Logística,2025-04-07,230,77,126,67,59,10,94
+Regressão Logística,2025-04-08,230,72,128,66,62,6,96
+Regressão Logística,2025-04-09,230,78,131,71,60,7,92
+Regressão Logística,2025-04-10,230,79,132,70,62,9,89
+Regressão Logística,2025-04-11,230,95,137,87,50,8,85
+Regressão Logística,2025-04-12,230,78,151,75,76,3,76
+Regressão Logística,2025-04-13,230,89,152,81,71,8,70
+Regressão Logística,2025-04-14,230,73,129,70,59,3,98
+Regressão Logística,2025-04-15,230,76,132,69,63,7,91
+Regressão Logística,2025-04-16,230,75,131,67,64,8,91
+Regressão Logística,2025-04-17,230,89,133,79,54,10,87
+Regressão Logística,2025-04-18,230,83,135,75,60,8,87
+Regressão Logística,2025-04-19,230,81,149,75,74,6,75
+Regressão Logística,2025-04-20,230,76,152,73,79,3,75
+Regressão Logística,2025-04-21,230,93,123,82,41,11,96
+Regressão Logística,2025-04-22,230,79,130,71,59,8,92
+Regressão Logística,2025-04-23,230,69,132,64,68,5,93
+Regressão Logística,2025-04-24,230,72,131,67,64,5,94
+Regressão Logística,2025-04-25,230,76,135,68,67,8,87
+Regressão Logística,2025-04-26,230,84,146,81,65,3,81
+Regressão Logística,2025-04-27,230,84,153,79,74,5,72
+Regressão Logística,2025-04-28,230,78,124,71,53,7,99
+Regressão Logística,2025-04-29,230,75,126,68,58,7,97
+Regressão Logística,2025-04-30,230,85,128,77,51,8,94
+Regressão Logística,2025-05-01,230,77,137,70,67,7,86
+Regressão Logística,2025-05-02,230,82,141,76,65,6,83
+Regressão Logística,2025-05-03,230,82,153,80,73,2,75
+Regressão Logística,2025-05-04,230,77,157,77,80,0,73
+Regressão Logística,2025-05-05,230,82,134,73,61,9,87
+Regressão Logística,2025-05-06,230,72,133,66,67,6,91
+Regressão Logística,2025-05-07,230,68,136,64,72,4,90
+Regressão Logística,2025-05-08,230,72,138,69,69,3,89
+Regressão Logística,2025-05-09,230,82,139,76,63,6,85
+Regressão Logística,2025-05-10,230,91,152,83,69,8,70
+Regressão Logística,2025-05-11,230,90,153,83,70,7,70
+Regressão Logística,2025-05-12,230,89,132,81,51,8,90
+Regressão Logística,2025-05-13,230,69,133,61,72,8,89
+Regressão Logística,2025-05-14,230,80,133,76,57,4,93
+Regressão Logística,2025-05-15,230,79,137,76,61,3,90
+Regressão Logística,2025-05-16,230,74,138,69,69,5,87
+Regressão Logística,2025-05-17,230,91,153,85,68,6,71
+Regressão Logística,2025-05-18,230,94,153,88,65,6,71
+Regressão Logística,2025-05-19,230,84,128,78,50,6,96
+Regressão Logística,2025-05-20,230,80,130,75,55,5,95
+Regressão Logística,2025-05-21,230,73,129,68,61,5,96
+Regressão Logística,2025-05-22,230,74,131,65,66,9,90
+Regressão Logística,2025-05-23,230,88,136,81,55,7,87
+Regressão Logística,2025-05-24,230,83,148,76,72,7,75
+Regressão Logística,2025-05-25,230,88,155,83,72,5,70
+Regressão Logística,2025-05-26,230,83,127,74,53,9,94
+Regressão Logística,2025-05-27,230,73,129,68,61,5,96
+Regressão Logística,2025-05-28,230,75,130,70,60,5,95
+Regressão Logística,2025-05-29,230,72,132,66,66,6,92
+Regressão Logística,2025-05-30,230,85,136,80,56,5,89
+Regressão Logística,2025-05-31,230,96,148,89,59,7,75
+Regressão Logística,2025-06-01,230,88,159,83,76,5,66
+Regressão Logística,2025-06-02,230,73,132,67,65,6,92
+Regressão Logística,2025-06-03,230,72,132,67,65,5,93
+Regressão Logística,2025-06-04,230,79,138,77,61,2,90
+Regressão Logística,2025-06-05,230,83,138,77,61,6,86
+Regressão Logística,2025-06-06,230,92,141,89,52,3,86
+Regressão Logística,2025-06-07,230,96,154,90,64,6,70
+Regressão Logística,2025-06-08,230,94,157,90,67,4,69
+Regressão Logística,2025-06-09,230,80,134,73,61,7,89
+Regressão Logística,2025-06-10,230,72,134,68,66,4,92
+Regressão Logística,2025-06-11,230,82,136,71,65,11,83
+Regressão Logística,2025-06-12,230,85,138,81,57,4,88
+Regressão Logística,2025-06-13,230,83,139,76,63,7,84
+Regressão Logística,2025-06-14,230,79,152,76,76,3,75
+Regressão Logística,2025-06-15,230,82,156,78,78,4,70
+Regressão Logística,2025-06-16,230,73,133,70,63,3,94
+Regressão Logística,2025-06-17,230,77,132,68,64,9,89
+Regressão Logística,2025-06-18,230,71,134,67,67,4,92
+Regressão Logística,2025-06-19,230,77,138,73,65,4,88
+Regressão Logística,2025-06-20,230,77,142,75,67,2,86
+Regressão Logística,2025-06-21,230,80,149,78,71,2,79
+Regressão Logística,2025-06-22,230,87,152,83,69,4,74
+Regressão Logística,2025-06-23,230,82,127,74,53,8,95
+Regressão Logística,2025-06-24,230,79,132,71,61,8,90
+Regressão Logística,2025-06-25,230,72,134,65,69,7,89
+Regressão Logística,2025-06-26,230,79,135,77,58,2,93
+Regressão Logística,2025-06-27,230,89,136,85,51,4,90
+Regressão Logística,2025-06-28,230,83,150,73,77,10,70
+Regressão Logística,2025-06-29,230,87,153,78,75,9,68
+Regressão Logística,2025-06-30,230,83,129,74,55,9,92
+Regressão Logística,2025-07-01,230,83,134,77,57,6,90
+Regressão Logística,2025-07-02,230,82,134,76,58,6,90
+Regressão Logística,2025-07-03,230,77,136,73,63,4,90
+Regressão Logística,2025-07-04,230,86,139,81,58,5,86
+Regressão Logística,2025-07-05,230,91,154,84,70,7,69
+Regressão Logística,2025-07-06,230,81,159,74,85,7,64
+Regressão Logística,2025-07-07,230,85,133,74,59,11,86
+Regressão Logística,2025-07-08,230,79,132,74,58,5,93
+Regressão Logística,2025-07-09,230,73,134,70,64,3,93
+Regressão Logística,2025-07-10,230,81,136,75,61,6,88
+Regressão Logística,2025-07-11,230,80,138,74,64,6,86
+Regressão Logística,2025-07-12,230,96,153,90,63,6,71
+Regressão Logística,2025-07-13,230,94,156,88,68,6,68
+Regressão Logística,2025-07-14,230,84,128,82,46,2,100
+Regressão Logística,2025-07-15,230,85,129,77,52,8,93
+Regressão Logística,2025-07-16,230,79,134,73,61,6,90
+Regressão Logística,2025-07-17,230,72,138,69,69,3,89
+Regressão Logística,2025-07-18,230,88,138,80,58,8,84
+Regressão Logística,2025-07-19,230,91,152,85,67,6,72
+Regressão Logística,2025-07-20,230,93,157,82,75,11,62
+Regressão Logística,2025-07-21,230,87,127,77,50,10,93
+Regressão Logística,2025-07-22,230,80,131,74,57,6,93
+Regressão Logística,2025-07-23,230,78,133,67,66,11,86
+Regressão Logística,2025-07-24,230,76,136,70,66,6,88
+Regressão Logística,2025-07-25,230,87,140,82,58,5,85
+Regressão Logística,2025-07-26,230,90,156,87,69,3,71
+Regressão Logística,2025-07-27,230,90,155,84,71,6,69
+Regressão Logística,2025-07-28,230,71,127,62,65,9,94
+Regressão Logística,2025-07-29,230,70,129,65,64,5,96
+Regressão Logística,2025-07-30,230,73,131,67,64,6,93
+Regressão Logística,2025-07-31,230,76,133,69,64,7,90
+Regressão Logística,2025-08-01,230,89,144,82,62,7,79
+Regressão Logística,2025-08-02,230,86,159,78,81,8,63
+Regressão Logística,2025-08-03,230,85,161,78,83,7,62
+Regressão Logística,2025-08-04,230,78,131,69,62,9,90
+Regressão Logística,2025-08-05,230,81,132,70,62,11,87
+Regressão Logística,2025-08-06,230,87,138,83,55,4,88
+Regressão Logística,2025-08-07,230,88,139,77,62,11,80
+Regressão Logística,2025-08-08,230,81,143,76,67,5,82
+Regressão Logística,2025-08-09,230,99,157,95,62,4,69
+Regressão Logística,2025-08-10,230,90,160,86,74,4,66
+Regressão Logística,2025-08-11,230,79,134,74,60,5,91
+Regressão Logística,2025-08-12,230,69,135,67,68,2,93
+Regressão Logística,2025-08-13,230,85,136,79,57,6,88
+Regressão Logística,2025-08-14,230,80,139,74,65,6,85
+Regressão Logística,2025-08-15,230,78,139,71,68,7,84
+Regressão Logística,2025-08-16,230,84,149,82,67,2,79
+Regressão Logística,2025-08-17,230,86,153,82,71,4,73
+Regressão Logística,2025-08-18,230,71,131,67,64,4,95
+Regressão Logística,2025-08-19,230,82,133,75,58,7,90
+Regressão Logística,2025-08-20,230,68,134,66,68,2,94
+Regressão Logística,2025-08-21,230,79,135,75,60,4,91
+Regressão Logística,2025-08-22,230,75,138,70,68,5,87
+Regressão Logística,2025-08-23,230,88,151,82,69,6,73
+Regressão Logística,2025-08-24,230,90,153,83,70,7,70
+Regressão Logística,2025-08-25,230,74,125,70,55,4,101
+Regressão Logística,2025-08-26,230,77,127,70,57,7,96
+Regressão Logística,2025-08-27,230,77,129,67,62,10,91
+Regressão Logística,2025-08-28,230,78,130,72,58,6,94
+Regressão Logística,2025-08-29,230,77,137,69,68,8,85
+Regressão Logística,2025-08-30,230,97,150,91,59,6,74
+Regressão Logística,2025-08-31,230,81,151,80,71,1,78
+Regressão Logística,2025-09-01,230,72,131,66,65,6,93
+Regressão Logística,2025-09-02,230,74,134,71,63,3,93
+Regressão Logística,2025-09-03,230,69,135,62,73,7,88
+Regressão Logística,2025-09-04,230,74,137,70,67,4,89
+Regressão Logística,2025-09-05,230,87,137,80,57,7,86
+Regressão Logística,2025-09-06,230,96,156,89,67,7,67
+Regressão Logística,2025-09-07,230,85,155,84,71,1,74
+Regressão Logística,2025-09-08,230,74,129,71,58,3,98
+Regressão Logística,2025-09-09,230,73,128,71,57,2,100
+Regressão Logística,2025-09-10,230,70,130,64,66,6,94
+Regressão Logística,2025-09-11,230,84,132,77,55,7,91
+Regressão Logística,2025-09-12,230,97,137,88,49,9,84
+Regressão Logística,2025-09-13,230,90,150,84,66,6,74
+Regressão Logística,2025-09-14,230,89,155,80,75,9,66
+Regressão Logística,2025-09-15,230,80,128,74,54,6,96
+Regressão Logística,2025-09-16,230,76,129,67,62,9,92
+Regressão Logística,2025-09-17,230,71,132,65,67,6,92
+Regressão Logística,2025-09-18,230,78,136,70,66,8,86
+Regressão Logística,2025-09-19,230,83,136,75,61,8,86
+Regressão Logística,2025-09-20,230,101,155,95,60,6,69
+Regressão Logística,2025-09-21,230,92,159,84,75,8,63
+Regressão Logística,2025-09-22,230,87,129,81,48,6,95
+Regressão Logística,2025-09-23,230,73,131,65,66,8,91
+Regressão Logística,2025-09-24,230,75,133,65,68,10,87
+Regressão Logística,2025-09-25,230,73,138,69,69,4,88
+Regressão Logística,2025-09-26,230,76,141,69,72,7,82
+Regressão Logística,2025-09-27,230,83,152,79,73,4,74
+Regressão Logística,2025-09-28,230,87,156,79,77,8,66
+Regressão Logística,2025-09-29,230,76,130,71,59,5,95
+Regressão Logística,2025-09-30,230,75,128,65,63,10,92
+Regressão Logística,2025-10-01,230,79,137,70,67,9,84
+Regressão Logística,2025-10-02,230,77,138,73,65,4,88
+Regressão Logística,2025-10-03,230,86,145,78,67,8,77
+Regressão Logística,2025-10-04,230,84,158,79,79,5,67
+Regressão Logística,2025-10-05,230,85,161,80,81,5,64
+Regressão Logística,2025-10-06,230,80,133,70,63,10,87
+Regressão Logística,2025-10-07,230,77,139,74,65,3,88
+Regressão Logística,2025-10-08,230,76,140,72,68,4,86
+Regressão Logística,2025-10-09,230,74,144,72,72,2,84
+Regressão Logística,2025-10-10,230,100,143,94,49,6,81
+Regressão Logística,2025-10-11,230,91,157,86,71,5,68
+Regressão Logística,2025-10-12,230,95,157,91,66,4,69
+Regressão Logística,2025-10-13,230,77,135,76,59,1,94
+Regressão Logística,2025-10-14,230,78,135,70,65,8,87
+Regressão Logística,2025-10-15,230,72,137,66,71,6,87
+Regressão Logística,2025-10-16,230,74,139,69,70,5,86
+Regressão Logística,2025-10-17,230,73,141,71,70,2,87
+Regressão Logística,2025-10-18,230,77,153,73,80,4,73
+Regressão Logística,2025-10-19,230,91,154,87,67,4,72
+Regressão Logística,2025-10-20,230,83,131,78,53,5,94
+Regressão Logística,2025-10-21,230,79,132,70,62,9,89
+Regressão Logística,2025-10-22,230,73,135,69,66,4,91
+Regressão Logística,2025-10-23,230,80,139,79,60,1,90
+Regressão Logística,2025-10-24,230,90,140,82,58,8,82
+Regressão Logística,2025-10-25,230,87,149,83,66,4,77
+Regressão Logística,2025-10-26,230,90,152,86,66,4,74
+Regressão Logística,2025-10-27,230,74,128,68,60,6,96
+Regressão Logística,2025-10-28,230,71,130,63,67,8,92
+Regressão Logística,2025-10-29,230,70,132,65,67,5,93
+Regressão Logística,2025-10-30,230,75,136,72,64,3,91
+Regressão Logística,2025-10-31,230,85,138,76,62,9,83
+Regressão Logística,2025-11-01,230,84,159,83,76,1,70
+Regressão Logística,2025-11-02,230,82,161,78,83,4,65
+Regressão Logística,2025-11-03,230,77,134,73,61,4,92
+Regressão Logística,2025-11-04,230,73,136,68,68,5,89
+Regressão Logística,2025-11-05,230,65,137,62,75,3,90
+Regressão Logística,2025-11-06,230,68,140,64,76,4,86
+Regressão Logística,2025-11-07,230,80,141,75,66,5,84
+Regressão Logística,2025-11-08,230,88,151,85,66,3,76
+Regressão Logística,2025-11-09,230,85,158,81,77,4,68
+Regressão Logística,2025-11-10,230,82,131,75,56,7,92
+Regressão Logística,2025-11-11,230,72,131,64,67,8,91
+Regressão Logística,2025-11-12,230,82,133,75,58,7,90
+Regressão Logística,2025-11-13,230,79,134,75,59,4,92
+Regressão Logística,2025-11-14,230,99,140,89,51,10,80
+Regressão Logística,2025-11-15,230,89,149,81,68,8,73
+Regressão Logística,2025-11-16,230,88,156,84,72,4,70
+Regressão Logística,2025-11-17,230,72,129,67,62,5,96
+Regressão Logística,2025-11-18,230,77,130,68,62,9,91
+Regressão Logística,2025-11-19,230,80,135,72,63,8,87
+Regressão Logística,2025-11-20,230,82,135,75,60,7,88
+Regressão Logística,2025-11-21,230,84,136,76,60,8,86
+Regressão Logística,2025-11-22,230,80,157,75,82,5,68
+Regressão Logística,2025-11-23,230,92,161,88,73,4,65
+Regressão Logística,2025-11-24,230,68,128,64,64,4,98
+Regressão Logística,2025-11-25,230,66,129,59,70,7,94
+Regressão Logística,2025-11-26,230,69,132,64,68,5,93
+Regressão Logística,2025-11-27,230,83,132,75,57,8,90
+Regressão Logística,2025-11-28,230,83,136,76,60,7,87
+Regressão Logística,2025-11-29,230,98,151,91,60,7,72
+Regressão Logística,2025-11-30,230,84,152,81,71,3,75
+Regressão Logística,2025-12-01,230,79,135,76,59,3,92
+Regressão Logística,2025-12-02,230,69,135,63,72,6,89
+Regressão Logística,2025-12-03,230,83,137,79,58,4,89
+Regressão Logística,2025-12-04,230,80,139,75,64,5,86
+Regressão Logística,2025-12-05,230,86,142,78,64,8,80
+Regressão Logística,2025-12-06,230,82,159,77,82,5,66
+Regressão Logística,2025-12-07,230,91,161,85,76,6,63
+Regressão Logística,2025-12-08,230,90,130,83,47,7,93
+Regressão Logística,2025-12-09,230,78,132,72,60,6,92
+Regressão Logística,2025-12-10,230,77,132,69,63,8,90
+Regressão Logística,2025-12-11,230,75,137,73,64,2,91
+Regressão Logística,2025-12-12,230,89,142,84,58,5,83
+Regressão Logística,2025-12-13,230,99,157,94,63,5,68
+Regressão Logística,2025-12-14,230,93,163,88,75,5,62
+Regressão Logística,2025-12-15,230,76,125,67,58,9,96
+Regressão Logística,2025-12-16,230,77,130,73,57,4,96
+Regressão Logística,2025-12-17,230,80,131,73,58,7,92
+Regressão Logística,2025-12-18,230,81,135,75,60,6,89
+Regressão Logística,2025-12-19,230,92,137,84,53,8,85
+Regressão Logística,2025-12-20,230,105,155,97,58,8,67
+Regressão Logística,2025-12-21,230,94,156,89,67,5,69
+Regressão Logística,2025-12-22,230,87,129,74,55,13,88
+Regressão Logística,2025-12-23,230,84,132,74,58,10,88
+Regressão Logística,2025-12-24,230,81,135,73,62,8,87
+Regressão Logística,2025-12-25,230,80,139,75,64,5,86
+Regressão Logística,2025-12-26,230,75,141,71,70,4,85
+Regressão Logística,2025-12-27,230,70,155,67,88,3,72
+Regressão Logística,2025-12-28,230,87,156,83,73,4,70
+Regressão Logística,2025-12-29,230,84,129,76,53,8,93
+Regressão Logística,2025-12-30,230,71,130,63,67,8,92
+Regressão Logística,2025-12-31,230,79,131,76,55,3,96
+XGBoost,2025-01-01,230,77,128,70,58,7,95
+XGBoost,2025-01-02,230,67,128,62,66,5,97
+XGBoost,2025-01-03,230,66,132,59,73,7,91
+XGBoost,2025-01-04,230,80,138,77,61,3,89
+XGBoost,2025-01-05,230,69,142,63,79,6,82
+XGBoost,2025-01-06,230,72,130,66,64,6,94
+XGBoost,2025-01-07,230,63,126,56,70,7,97
+XGBoost,2025-01-08,230,64,127,58,69,6,97
+XGBoost,2025-01-09,230,69,126,66,60,3,101
+XGBoost,2025-01-10,230,75,131,67,64,8,91
+XGBoost,2025-01-11,230,91,137,81,56,10,83
+XGBoost,2025-01-12,230,82,144,75,69,7,79
+XGBoost,2025-01-13,230,75,126,72,54,3,101
+XGBoost,2025-01-14,230,72,124,68,56,4,102
+XGBoost,2025-01-15,230,86,121,76,45,10,99
+XGBoost,2025-01-16,230,59,123,54,69,5,102
+XGBoost,2025-01-17,230,76,127,62,65,14,89
+XGBoost,2025-01-18,230,80,141,71,70,9,80
+XGBoost,2025-01-19,230,83,139,79,60,4,87
+XGBoost,2025-01-20,230,81,124,74,50,7,99
+XGBoost,2025-01-21,230,64,121,59,62,5,104
+XGBoost,2025-01-22,230,74,120,65,55,9,101
+XGBoost,2025-01-23,230,70,122,63,59,7,101
+XGBoost,2025-01-24,230,69,129,63,66,6,95
+XGBoost,2025-01-25,230,91,138,84,54,7,85
+XGBoost,2025-01-26,230,91,138,85,53,6,86
+XGBoost,2025-01-27,230,71,127,63,64,8,95
+XGBoost,2025-01-28,230,63,123,57,66,6,101
+XGBoost,2025-01-29,230,69,122,63,59,6,102
+XGBoost,2025-01-30,230,71,126,62,64,9,95
+XGBoost,2025-01-31,230,75,132,69,63,6,92
+XGBoost,2025-02-01,230,79,140,73,67,6,84
+XGBoost,2025-02-02,230,84,142,81,61,3,85
+XGBoost,2025-02-03,230,71,127,64,63,7,96
+XGBoost,2025-02-04,230,70,118,65,53,5,107
+XGBoost,2025-02-05,230,77,122,69,53,8,100
+XGBoost,2025-02-06,230,76,125,66,59,10,95
+XGBoost,2025-02-07,230,81,133,75,58,6,91
+XGBoost,2025-02-08,230,91,143,84,59,7,80
+XGBoost,2025-02-09,230,87,145,81,64,6,79
+XGBoost,2025-02-10,230,72,129,67,62,5,96
+XGBoost,2025-02-11,230,78,122,73,49,5,103
+XGBoost,2025-02-12,230,76,122,67,55,9,99
+XGBoost,2025-02-13,230,68,124,63,61,5,101
+XGBoost,2025-02-14,230,77,131,72,59,5,94
+XGBoost,2025-02-15,230,85,140,79,61,6,84
+XGBoost,2025-02-16,230,83,142,74,68,9,79
+XGBoost,2025-02-17,230,84,126,76,50,8,96
+XGBoost,2025-02-18,230,72,121,60,61,12,97
+XGBoost,2025-02-19,230,82,123,71,52,11,96
+XGBoost,2025-02-20,230,66,125,58,67,8,97
+XGBoost,2025-02-21,230,72,129,66,63,6,95
+XGBoost,2025-02-22,230,90,138,81,57,9,83
+XGBoost,2025-02-23,230,89,139,81,58,8,83
+XGBoost,2025-02-24,230,87,127,80,47,7,96
+XGBoost,2025-02-25,230,70,125,64,61,6,99
+XGBoost,2025-02-26,230,72,127,67,60,5,98
+XGBoost,2025-02-27,230,73,129,70,59,3,98
+XGBoost,2025-02-28,230,74,136,69,67,5,89
+XGBoost,2025-03-01,230,90,142,83,59,7,81
+XGBoost,2025-03-02,230,78,143,72,71,6,81
+XGBoost,2025-03-03,230,68,133,60,73,8,89
+XGBoost,2025-03-04,230,73,128,67,61,6,96
+XGBoost,2025-03-05,230,73,128,65,63,8,94
+XGBoost,2025-03-06,230,76,130,67,63,9,91
+XGBoost,2025-03-07,230,77,136,68,68,9,85
+XGBoost,2025-03-08,230,88,144,80,64,8,78
+XGBoost,2025-03-09,230,89,146,81,65,8,76
+XGBoost,2025-03-10,230,76,133,70,63,6,91
+XGBoost,2025-03-11,230,77,129,68,61,9,92
+XGBoost,2025-03-12,230,78,130,71,59,7,93
+XGBoost,2025-03-13,230,72,131,66,65,6,93
+XGBoost,2025-03-14,230,77,138,72,66,5,87
+XGBoost,2025-03-15,230,85,148,75,73,10,72
+XGBoost,2025-03-16,230,89,148,83,65,6,76
+XGBoost,2025-03-17,230,86,133,78,55,8,89
+XGBoost,2025-03-18,230,75,129,69,60,6,95
+XGBoost,2025-03-19,230,74,130,68,62,6,94
+XGBoost,2025-03-20,230,72,135,67,68,5,90
+XGBoost,2025-03-21,230,81,138,80,58,1,91
+XGBoost,2025-03-22,230,85,146,80,66,5,79
+XGBoost,2025-03-23,230,82,145,77,68,5,80
+XGBoost,2025-03-24,230,79,129,70,59,9,92
+XGBoost,2025-03-25,230,79,129,70,59,9,92
+XGBoost,2025-03-26,230,73,129,64,65,9,92
+XGBoost,2025-03-27,230,79,132,73,59,6,92
+XGBoost,2025-03-28,230,76,138,72,66,4,88
+XGBoost,2025-03-29,230,88,149,80,69,8,73
+XGBoost,2025-03-30,230,83,148,76,72,7,75
+XGBoost,2025-03-31,230,65,136,62,74,3,91
+XGBoost,2025-04-01,230,65,130,61,69,4,96
+XGBoost,2025-04-02,230,74,128,69,59,5,97
+XGBoost,2025-04-03,230,72,133,69,64,3,94
+XGBoost,2025-04-04,230,84,134,78,56,6,90
+XGBoost,2025-04-05,230,89,143,77,66,12,75
+XGBoost,2025-04-06,230,82,150,79,71,3,77
+XGBoost,2025-04-07,230,77,130,69,61,8,92
+XGBoost,2025-04-08,230,72,127,65,62,7,96
+XGBoost,2025-04-09,230,78,128,71,57,7,95
+XGBoost,2025-04-10,230,79,129,70,59,9,92
+XGBoost,2025-04-11,230,95,138,87,51,8,84
+XGBoost,2025-04-12,230,78,143,73,70,5,82
+XGBoost,2025-04-13,230,89,142,76,66,13,75
+XGBoost,2025-04-14,230,73,132,72,60,1,97
+XGBoost,2025-04-15,230,76,126,68,58,8,96
+XGBoost,2025-04-16,230,75,130,67,63,8,92
+XGBoost,2025-04-17,230,89,127,77,50,12,91
+XGBoost,2025-04-18,230,83,135,76,59,7,88
+XGBoost,2025-04-19,230,81,147,74,73,7,76
+XGBoost,2025-04-20,230,76,149,74,75,2,79
+XGBoost,2025-04-21,230,93,131,84,47,9,90
+XGBoost,2025-04-22,230,79,131,72,59,7,92
+XGBoost,2025-04-23,230,69,130,63,67,6,94
+XGBoost,2025-04-24,230,72,131,68,63,4,95
+XGBoost,2025-04-25,230,76,135,69,66,7,88
+XGBoost,2025-04-26,230,84,143,79,64,5,82
+XGBoost,2025-04-27,230,84,143,81,62,3,84
+XGBoost,2025-04-28,230,78,134,74,60,4,92
+XGBoost,2025-04-29,230,75,126,70,56,5,99
+XGBoost,2025-04-30,230,85,129,78,51,7,94
+XGBoost,2025-05-01,230,77,130,71,59,6,94
+XGBoost,2025-05-02,230,82,135,75,60,7,88
+XGBoost,2025-05-03,230,82,145,79,66,3,82
+XGBoost,2025-05-04,230,77,147,76,71,1,82
+XGBoost,2025-05-05,230,82,133,73,60,9,88
+XGBoost,2025-05-06,230,72,132,65,67,7,91
+XGBoost,2025-05-07,230,68,132,63,69,5,93
+XGBoost,2025-05-08,230,72,133,67,66,5,92
+XGBoost,2025-05-09,230,82,140,76,64,6,84
+XGBoost,2025-05-10,230,91,146,82,64,9,75
+XGBoost,2025-05-11,230,90,149,82,67,8,73
+XGBoost,2025-05-12,230,89,136,80,56,9,85
+XGBoost,2025-05-13,230,69,135,62,73,7,88
+XGBoost,2025-05-14,230,80,131,75,56,5,94
+XGBoost,2025-05-15,230,79,134,75,59,4,92
+XGBoost,2025-05-16,230,74,140,68,72,6,84
+XGBoost,2025-05-17,230,91,147,84,63,7,76
+XGBoost,2025-05-18,230,94,148,87,61,7,75
+XGBoost,2025-05-19,230,84,136,79,57,5,89
+XGBoost,2025-05-20,230,80,130,74,56,6,94
+XGBoost,2025-05-21,230,73,129,67,62,6,95
+XGBoost,2025-05-22,230,74,133,67,66,7,90
+XGBoost,2025-05-23,230,88,140,82,58,6,84
+XGBoost,2025-05-24,230,83,142,73,69,10,78
+XGBoost,2025-05-25,230,88,148,82,66,6,76
+XGBoost,2025-05-26,230,83,138,75,63,8,84
+XGBoost,2025-05-27,230,73,127,67,60,6,97
+XGBoost,2025-05-28,230,75,129,68,61,7,94
+XGBoost,2025-05-29,230,72,133,65,68,7,90
+XGBoost,2025-05-30,230,85,141,80,61,5,84
+XGBoost,2025-05-31,230,96,151,89,62,7,72
+XGBoost,2025-06-01,230,88,154,84,70,4,72
+XGBoost,2025-06-02,230,73,136,67,69,6,88
+XGBoost,2025-06-03,230,72,134,68,66,4,92
+XGBoost,2025-06-04,230,79,135,74,61,5,90
+XGBoost,2025-06-05,230,83,136,77,59,6,88
+XGBoost,2025-06-06,230,92,144,89,55,3,83
+XGBoost,2025-06-07,230,96,150,91,59,5,75
+XGBoost,2025-06-08,230,94,150,88,62,6,74
+XGBoost,2025-06-09,230,80,139,73,66,7,84
+XGBoost,2025-06-10,230,72,135,68,67,4,91
+XGBoost,2025-06-11,230,82,134,71,63,11,85
+XGBoost,2025-06-12,230,85,134,81,53,4,92
+XGBoost,2025-06-13,230,83,142,77,65,6,82
+XGBoost,2025-06-14,230,79,153,76,77,3,74
+XGBoost,2025-06-15,230,82,154,77,77,5,71
+XGBoost,2025-06-16,230,73,139,70,69,3,88
+XGBoost,2025-06-17,230,77,136,68,68,9,85
+XGBoost,2025-06-18,230,71,134,67,67,4,92
+XGBoost,2025-06-19,230,77,134,73,61,4,92
+XGBoost,2025-06-20,230,77,144,75,69,2,84
+XGBoost,2025-06-21,230,80,148,78,70,2,80
+XGBoost,2025-06-22,230,87,149,83,66,4,77
+XGBoost,2025-06-23,230,82,135,76,59,6,89
+XGBoost,2025-06-24,230,79,131,71,60,8,91
+XGBoost,2025-06-25,230,72,131,65,66,7,92
+XGBoost,2025-06-26,230,79,133,76,57,3,94
+XGBoost,2025-06-27,230,89,137,86,51,3,90
+XGBoost,2025-06-28,230,83,144,73,71,10,76
+XGBoost,2025-06-29,230,87,146,78,68,9,75
+XGBoost,2025-06-30,230,83,135,75,60,8,87
+XGBoost,2025-07-01,230,83,133,77,56,6,91
+XGBoost,2025-07-02,230,82,132,75,57,7,91
+XGBoost,2025-07-03,230,77,138,74,64,3,89
+XGBoost,2025-07-04,230,86,142,82,60,4,84
+XGBoost,2025-07-05,230,91,147,82,65,9,74
+XGBoost,2025-07-06,230,81,148,73,75,8,74
+XGBoost,2025-07-07,230,85,143,75,68,10,77
+XGBoost,2025-07-08,230,79,138,75,63,4,88
+XGBoost,2025-07-09,230,73,137,69,68,4,89
+XGBoost,2025-07-10,230,81,138,74,64,7,85
+XGBoost,2025-07-11,230,80,144,75,69,5,81
+XGBoost,2025-07-12,230,96,151,89,62,7,72
+XGBoost,2025-07-13,230,94,153,88,65,6,71
+XGBoost,2025-07-14,230,84,136,82,54,2,92
+XGBoost,2025-07-15,230,85,134,78,56,7,89
+XGBoost,2025-07-16,230,79,135,73,62,6,89
+XGBoost,2025-07-17,230,72,137,69,68,3,90
+XGBoost,2025-07-18,230,88,144,82,62,6,80
+XGBoost,2025-07-19,230,91,151,85,66,6,73
+XGBoost,2025-07-20,230,93,150,80,70,13,67
+XGBoost,2025-07-21,230,87,140,79,61,8,82
+XGBoost,2025-07-22,230,80,136,76,60,4,90
+XGBoost,2025-07-23,230,78,136,68,68,10,84
+XGBoost,2025-07-24,230,76,141,72,69,4,85
+XGBoost,2025-07-25,230,87,145,85,60,2,83
+XGBoost,2025-07-26,230,90,153,87,66,3,74
+XGBoost,2025-07-27,230,90,152,83,69,7,71
+XGBoost,2025-07-28,230,71,138,65,73,6,86
+XGBoost,2025-07-29,230,70,136,66,70,4,90
+XGBoost,2025-07-30,230,73,134,67,67,6,90
+XGBoost,2025-07-31,230,76,137,69,68,7,86
+XGBoost,2025-08-01,230,89,143,82,61,7,80
+XGBoost,2025-08-02,230,86,147,78,69,8,75
+XGBoost,2025-08-03,230,85,150,78,72,7,73
+XGBoost,2025-08-04,230,78,137,70,67,8,85
+XGBoost,2025-08-05,230,81,134,70,64,11,85
+XGBoost,2025-08-06,230,87,135,81,54,6,89
+XGBoost,2025-08-07,230,88,137,77,60,11,82
+XGBoost,2025-08-08,230,81,141,75,66,6,83
+XGBoost,2025-08-09,230,99,151,95,56,4,75
+XGBoost,2025-08-10,230,90,153,85,68,5,72
+XGBoost,2025-08-11,230,79,139,75,64,4,87
+XGBoost,2025-08-12,230,69,137,68,69,1,92
+XGBoost,2025-08-13,230,85,136,79,57,6,88
+XGBoost,2025-08-14,230,80,136,73,63,7,87
+XGBoost,2025-08-15,230,78,145,73,72,5,80
+XGBoost,2025-08-16,230,84,151,82,69,2,77
+XGBoost,2025-08-17,230,86,153,81,72,5,72
+XGBoost,2025-08-18,230,71,139,65,74,6,85
+XGBoost,2025-08-19,230,82,132,76,56,6,92
+XGBoost,2025-08-20,230,68,133,65,68,3,94
+XGBoost,2025-08-21,230,79,136,74,62,5,89
+XGBoost,2025-08-22,230,75,139,70,69,5,86
+XGBoost,2025-08-23,230,88,146,81,65,7,77
+XGBoost,2025-08-24,230,90,145,81,64,9,76
+XGBoost,2025-08-25,230,74,136,71,65,3,91
+XGBoost,2025-08-26,230,77,127,70,57,7,96
+XGBoost,2025-08-27,230,77,128,66,62,11,91
+XGBoost,2025-08-28,230,78,133,76,57,2,95
+XGBoost,2025-08-29,230,77,137,70,67,7,86
+XGBoost,2025-08-30,230,97,143,89,54,8,79
+XGBoost,2025-08-31,230,81,149,80,69,1,80
+XGBoost,2025-09-01,230,72,134,67,67,5,91
+XGBoost,2025-09-02,230,74,131,69,62,5,94
+XGBoost,2025-09-03,230,69,131,61,70,8,91
+XGBoost,2025-09-04,230,74,132,68,64,6,92
+XGBoost,2025-09-05,230,87,137,78,59,9,84
+XGBoost,2025-09-06,230,96,146,87,59,9,75
+XGBoost,2025-09-07,230,85,146,82,64,3,81
+XGBoost,2025-09-08,230,74,131,70,61,4,95
+XGBoost,2025-09-09,230,73,128,71,57,2,100
+XGBoost,2025-09-10,230,70,126,65,61,5,99
+XGBoost,2025-09-11,230,84,126,77,49,7,97
+XGBoost,2025-09-12,230,97,135,88,47,9,86
+XGBoost,2025-09-13,230,90,144,84,60,6,80
+XGBoost,2025-09-14,230,89,146,81,65,8,76
+XGBoost,2025-09-15,230,80,130,73,57,7,93
+XGBoost,2025-09-16,230,76,126,67,59,9,95
+XGBoost,2025-09-17,230,71,128,65,63,6,96
+XGBoost,2025-09-18,230,78,132,70,62,8,90
+XGBoost,2025-09-19,230,83,135,73,62,10,85
+XGBoost,2025-09-20,230,101,146,92,54,9,75
+XGBoost,2025-09-21,230,92,148,83,65,9,73
+XGBoost,2025-09-22,230,87,134,83,51,4,92
+XGBoost,2025-09-23,230,73,129,64,65,9,92
+XGBoost,2025-09-24,230,75,133,64,69,11,86
+XGBoost,2025-09-25,230,73,135,69,66,4,91
+XGBoost,2025-09-26,230,76,142,69,73,7,81
+XGBoost,2025-09-27,230,83,147,79,68,4,79
+XGBoost,2025-09-28,230,87,147,78,69,9,74
+XGBoost,2025-09-29,230,76,135,71,64,5,90
+XGBoost,2025-09-30,230,75,129,66,63,9,92
+XGBoost,2025-10-01,230,79,129,68,61,11,90
+XGBoost,2025-10-02,230,77,130,73,57,4,96
+XGBoost,2025-10-03,230,86,144,78,66,8,78
+XGBoost,2025-10-04,230,84,152,78,74,6,72
+XGBoost,2025-10-05,230,85,155,79,76,6,69
+XGBoost,2025-10-06,230,80,137,73,64,7,86
+XGBoost,2025-10-07,230,77,132,72,60,5,93
+XGBoost,2025-10-08,230,76,134,70,64,6,90
+XGBoost,2025-10-09,230,74,137,68,69,6,87
+XGBoost,2025-10-10,230,100,146,95,51,5,79
+XGBoost,2025-10-11,230,91,154,86,68,5,71
+XGBoost,2025-10-12,230,95,153,90,63,5,72
+XGBoost,2025-10-13,230,77,141,76,65,1,88
+XGBoost,2025-10-14,230,78,133,69,64,9,88
+XGBoost,2025-10-15,230,72,137,65,72,7,86
+XGBoost,2025-10-16,230,74,137,69,68,5,88
+XGBoost,2025-10-17,230,73,145,71,74,2,83
+XGBoost,2025-10-18,230,77,152,73,79,4,74
+XGBoost,2025-10-19,230,91,152,86,66,5,73
+XGBoost,2025-10-20,230,83,136,78,58,5,89
+XGBoost,2025-10-21,230,79,132,71,61,8,90
+XGBoost,2025-10-22,230,73,134,68,66,5,91
+XGBoost,2025-10-23,230,80,136,79,57,1,93
+XGBoost,2025-10-24,230,90,140,81,59,9,81
+XGBoost,2025-10-25,230,87,147,81,66,6,77
+XGBoost,2025-10-26,230,90,150,87,63,3,77
+XGBoost,2025-10-27,230,74,133,70,63,4,93
+XGBoost,2025-10-28,230,71,133,64,69,7,90
+XGBoost,2025-10-29,230,70,132,67,65,3,95
+XGBoost,2025-10-30,230,75,135,71,64,4,91
+XGBoost,2025-10-31,230,85,140,77,63,8,82
+XGBoost,2025-11-01,230,84,147,82,65,2,81
+XGBoost,2025-11-02,230,82,152,80,72,2,76
+XGBoost,2025-11-03,230,77,138,74,64,3,89
+XGBoost,2025-11-04,230,73,133,69,64,4,93
+XGBoost,2025-11-05,230,65,132,62,70,3,95
+XGBoost,2025-11-06,230,68,135,63,72,5,90
+XGBoost,2025-11-07,230,80,141,75,66,5,84
+XGBoost,2025-11-08,230,88,145,84,61,4,81
+XGBoost,2025-11-09,230,85,146,79,67,6,78
+XGBoost,2025-11-10,230,82,135,76,59,6,89
+XGBoost,2025-11-11,230,72,134,64,70,8,88
+XGBoost,2025-11-12,230,82,132,74,58,8,90
+XGBoost,2025-11-13,230,79,133,75,58,4,93
+XGBoost,2025-11-14,230,99,139,87,52,12,79
+XGBoost,2025-11-15,230,89,145,80,65,9,76
+XGBoost,2025-11-16,230,88,147,84,63,4,79
+XGBoost,2025-11-17,230,72,137,68,69,4,89
+XGBoost,2025-11-18,230,77,131,69,62,8,91
+XGBoost,2025-11-19,230,80,133,72,61,8,89
+XGBoost,2025-11-20,230,82,135,75,60,7,88
+XGBoost,2025-11-21,230,84,141,75,66,9,80
+XGBoost,2025-11-22,230,80,151,75,76,5,74
+XGBoost,2025-11-23,230,92,154,87,67,5,71
+XGBoost,2025-11-24,230,68,134,64,70,4,92
+XGBoost,2025-11-25,230,66,129,60,69,6,95
+XGBoost,2025-11-26,230,69,130,66,64,3,97
+XGBoost,2025-11-27,230,83,130,75,55,8,92
+XGBoost,2025-11-28,230,83,141,76,65,7,82
+XGBoost,2025-11-29,230,98,147,90,57,8,75
+XGBoost,2025-11-30,230,84,149,80,69,4,77
+XGBoost,2025-12-01,230,79,132,75,57,4,94
+XGBoost,2025-12-02,230,69,128,63,65,6,96
+XGBoost,2025-12-03,230,83,129,77,52,6,95
+XGBoost,2025-12-04,230,80,130,74,56,6,94
+XGBoost,2025-12-05,230,86,139,77,62,9,82
+XGBoost,2025-12-06,230,82,156,74,82,8,66
+XGBoost,2025-12-07,230,91,157,83,74,8,65
+XGBoost,2025-12-08,230,90,137,83,54,7,86
+XGBoost,2025-12-09,230,78,131,73,58,5,94
+XGBoost,2025-12-10,230,77,133,69,64,8,89
+XGBoost,2025-12-11,230,75,133,73,60,2,95
+XGBoost,2025-12-12,230,89,141,85,56,4,85
+XGBoost,2025-12-13,230,99,153,90,63,9,68
+XGBoost,2025-12-14,230,93,156,86,70,7,67
+XGBoost,2025-12-15,230,76,135,69,66,7,88
+XGBoost,2025-12-16,230,77,135,74,61,3,92
+XGBoost,2025-12-17,230,80,133,74,59,6,91
+XGBoost,2025-12-18,230,81,135,77,58,4,91
+XGBoost,2025-12-19,230,92,143,85,58,7,80
+XGBoost,2025-12-20,230,105,154,98,56,7,69
+XGBoost,2025-12-21,230,94,156,89,67,5,69
+XGBoost,2025-12-22,230,87,136,76,60,11,83
+XGBoost,2025-12-23,230,84,135,76,59,8,87
+XGBoost,2025-12-24,230,81,131,72,59,9,90
+XGBoost,2025-12-25,230,80,136,74,62,6,88
+XGBoost,2025-12-26,230,75,138,71,67,4,88
+XGBoost,2025-12-27,230,70,137,67,70,3,90
+XGBoost,2025-12-28,230,87,136,82,54,5,89
+XGBoost,2025-12-29,230,84,129,75,54,9,92
+XGBoost,2025-12-30,230,71,124,61,63,10,96
+XGBoost,2025-12-31,230,79,123,74,49,5,102
+Regra estática (>10%),2025-01-01,230,77,161,76,85,1,68
+Regra estática (>10%),2025-01-02,230,67,161,66,95,1,68
+Regra estática (>10%),2025-01-03,230,66,161,64,97,2,67
+Regra estática (>10%),2025-01-04,230,80,161,76,85,4,65
+Regra estática (>10%),2025-01-05,230,69,161,65,96,4,65
+Regra estática (>10%),2025-01-06,230,72,161,70,91,2,67
+Regra estática (>10%),2025-01-07,230,63,161,60,101,3,66
+Regra estática (>10%),2025-01-08,230,64,161,62,99,2,67
+Regra estática (>10%),2025-01-09,230,69,161,68,93,1,68
+Regra estática (>10%),2025-01-10,230,75,161,70,91,5,64
+Regra estática (>10%),2025-01-11,230,91,161,87,74,4,65
+Regra estática (>10%),2025-01-12,230,82,161,78,83,4,65
+Regra estática (>10%),2025-01-13,230,75,161,74,87,1,68
+Regra estática (>10%),2025-01-14,230,72,161,68,93,4,65
+Regra estática (>10%),2025-01-15,230,86,161,83,78,3,66
+Regra estática (>10%),2025-01-16,230,59,161,58,103,1,68
+Regra estática (>10%),2025-01-17,230,76,161,73,88,3,66
+Regra estática (>10%),2025-01-18,230,80,161,73,88,7,62
+Regra estática (>10%),2025-01-19,230,83,161,81,80,2,67
+Regra estática (>10%),2025-01-20,230,81,161,81,80,0,69
+Regra estática (>10%),2025-01-21,230,64,161,63,98,1,68
+Regra estática (>10%),2025-01-22,230,74,161,72,89,2,67
+Regra estática (>10%),2025-01-23,230,70,161,68,93,2,67
+Regra estática (>10%),2025-01-24,230,69,161,66,95,3,66
+Regra estática (>10%),2025-01-25,230,91,161,89,72,2,67
+Regra estática (>10%),2025-01-26,230,91,161,88,73,3,66
+Regra estática (>10%),2025-01-27,230,71,161,68,93,3,66
+Regra estática (>10%),2025-01-28,230,63,161,61,100,2,67
+Regra estática (>10%),2025-01-29,230,69,161,67,94,2,67
+Regra estática (>10%),2025-01-30,230,71,161,67,94,4,65
+Regra estática (>10%),2025-01-31,230,75,161,74,87,1,68
+Regra estática (>10%),2025-02-01,230,79,161,77,84,2,67
+Regra estática (>10%),2025-02-02,230,84,161,80,81,4,65
+Regra estática (>10%),2025-02-03,230,71,161,69,92,2,67
+Regra estática (>10%),2025-02-04,230,70,161,69,92,1,68
+Regra estática (>10%),2025-02-05,230,77,161,73,88,4,65
+Regra estática (>10%),2025-02-06,230,76,161,75,86,1,68
+Regra estática (>10%),2025-02-07,230,81,161,80,81,1,68
+Regra estática (>10%),2025-02-08,230,91,161,87,74,4,65
+Regra estática (>10%),2025-02-09,230,87,161,83,78,4,65
+Regra estática (>10%),2025-02-10,230,72,161,71,90,1,68
+Regra estática (>10%),2025-02-11,230,78,161,77,84,1,68
+Regra estática (>10%),2025-02-12,230,76,161,75,86,1,68
+Regra estática (>10%),2025-02-13,230,68,161,66,95,2,67
+Regra estática (>10%),2025-02-14,230,77,161,75,86,2,67
+Regra estática (>10%),2025-02-15,230,85,161,82,79,3,66
+Regra estática (>10%),2025-02-16,230,83,161,80,81,3,66
+Regra estática (>10%),2025-02-17,230,84,161,81,80,3,66
+Regra estática (>10%),2025-02-18,230,72,161,69,92,3,66
+Regra estática (>10%),2025-02-19,230,82,161,78,83,4,65
+Regra estática (>10%),2025-02-20,230,66,161,65,96,1,68
+Regra estática (>10%),2025-02-21,230,72,161,71,90,1,68
+Regra estática (>10%),2025-02-22,230,90,161,84,77,6,63
+Regra estática (>10%),2025-02-23,230,89,161,86,75,3,66
+Regra estática (>10%),2025-02-24,230,87,161,86,75,1,68
+Regra estática (>10%),2025-02-25,230,70,161,68,93,2,67
+Regra estática (>10%),2025-02-26,230,72,161,71,90,1,68
+Regra estática (>10%),2025-02-27,230,73,161,72,89,1,68
+Regra estática (>10%),2025-02-28,230,74,161,73,88,1,68
+Regra estática (>10%),2025-03-01,230,90,161,85,76,5,64
+Regra estática (>10%),2025-03-02,230,78,161,75,86,3,66
+Regra estática (>10%),2025-03-03,230,68,161,66,95,2,67
+Regra estática (>10%),2025-03-04,230,73,161,70,91,3,66
+Regra estática (>10%),2025-03-05,230,73,161,70,91,3,66
+Regra estática (>10%),2025-03-06,230,76,161,71,90,5,64
+Regra estática (>10%),2025-03-07,230,77,161,73,88,4,65
+Regra estática (>10%),2025-03-08,230,88,161,85,76,3,66
+Regra estática (>10%),2025-03-09,230,89,161,85,76,4,65
+Regra estática (>10%),2025-03-10,230,76,161,72,89,4,65
+Regra estática (>10%),2025-03-11,230,77,161,72,89,5,64
+Regra estática (>10%),2025-03-12,230,78,161,74,87,4,65
+Regra estática (>10%),2025-03-13,230,72,161,70,91,2,67
+Regra estática (>10%),2025-03-14,230,77,161,74,87,3,66
+Regra estática (>10%),2025-03-15,230,85,161,80,81,5,64
+Regra estática (>10%),2025-03-16,230,89,161,87,74,2,67
+Regra estática (>10%),2025-03-17,230,86,161,82,79,4,65
+Regra estática (>10%),2025-03-18,230,75,161,72,89,3,66
+Regra estática (>10%),2025-03-19,230,74,161,72,89,2,67
+Regra estática (>10%),2025-03-20,230,72,161,70,91,2,67
+Regra estática (>10%),2025-03-21,230,81,161,80,81,1,68
+Regra estática (>10%),2025-03-22,230,85,161,83,78,2,67
+Regra estática (>10%),2025-03-23,230,82,161,78,83,4,65
+Regra estática (>10%),2025-03-24,230,79,161,75,86,4,65
+Regra estática (>10%),2025-03-25,230,79,161,76,85,3,66
+Regra estática (>10%),2025-03-26,230,73,161,72,89,1,68
+Regra estática (>10%),2025-03-27,230,79,161,77,84,2,67
+Regra estática (>10%),2025-03-28,230,76,161,74,87,2,67
+Regra estática (>10%),2025-03-29,230,88,161,84,77,4,65
+Regra estática (>10%),2025-03-30,230,83,161,78,83,5,64
+Regra estática (>10%),2025-03-31,230,65,161,65,96,0,69
+Regra estática (>10%),2025-04-01,230,65,161,65,96,0,69
+Regra estática (>10%),2025-04-02,230,74,161,71,90,3,66
+Regra estática (>10%),2025-04-03,230,72,161,71,90,1,68
+Regra estática (>10%),2025-04-04,230,84,161,82,79,2,67
+Regra estática (>10%),2025-04-05,230,89,161,82,79,7,62
+Regra estática (>10%),2025-04-06,230,82,161,80,81,2,67
+Regra estática (>10%),2025-04-07,230,77,161,74,87,3,66
+Regra estática (>10%),2025-04-08,230,72,161,69,92,3,66
+Regra estática (>10%),2025-04-09,230,78,161,75,86,3,66
+Regra estática (>10%),2025-04-10,230,79,161,76,85,3,66
+Regra estática (>10%),2025-04-11,230,95,161,93,68,2,67
+Regra estática (>10%),2025-04-12,230,78,161,75,86,3,66
+Regra estática (>10%),2025-04-13,230,89,161,84,77,5,64
+Regra estática (>10%),2025-04-14,230,73,161,73,88,0,69
+Regra estática (>10%),2025-04-15,230,76,161,74,87,2,67
+Regra estática (>10%),2025-04-16,230,75,161,70,91,5,64
+Regra estática (>10%),2025-04-17,230,89,161,86,75,3,66
+Regra estática (>10%),2025-04-18,230,83,161,81,80,2,67
+Regra estática (>10%),2025-04-19,230,81,161,77,84,4,65
+Regra estática (>10%),2025-04-20,230,76,161,73,88,3,66
+Regra estática (>10%),2025-04-21,230,93,161,92,69,1,68
+Regra estática (>10%),2025-04-22,230,79,161,76,85,3,66
+Regra estática (>10%),2025-04-23,230,69,161,66,95,3,66
+Regra estática (>10%),2025-04-24,230,72,161,71,90,1,68
+Regra estática (>10%),2025-04-25,230,76,161,72,89,4,65
+Regra estática (>10%),2025-04-26,230,84,161,81,80,3,66
+Regra estática (>10%),2025-04-27,230,84,161,83,78,1,68
+Regra estática (>10%),2025-04-28,230,78,161,76,85,2,67
+Regra estática (>10%),2025-04-29,230,75,161,73,88,2,67
+Regra estática (>10%),2025-04-30,230,85,161,82,79,3,66
+Regra estática (>10%),2025-05-01,230,77,161,75,86,2,67
+Regra estática (>10%),2025-05-02,230,82,161,79,82,3,66
+Regra estática (>10%),2025-05-03,230,82,161,82,79,0,69
+Regra estática (>10%),2025-05-04,230,77,161,76,85,1,68
+Regra estática (>10%),2025-05-05,230,82,161,79,82,3,66
+Regra estática (>10%),2025-05-06,230,72,161,68,93,4,65
+Regra estática (>10%),2025-05-07,230,68,161,66,95,2,67
+Regra estática (>10%),2025-05-08,230,72,161,71,90,1,68
+Regra estática (>10%),2025-05-09,230,82,161,79,82,3,66
+Regra estática (>10%),2025-05-10,230,91,161,85,76,6,63
+Regra estática (>10%),2025-05-11,230,90,161,85,76,5,64
+Regra estática (>10%),2025-05-12,230,89,161,87,74,2,67
+Regra estática (>10%),2025-05-13,230,69,161,64,97,5,64
+Regra estática (>10%),2025-05-14,230,80,161,79,82,1,68
+Regra estática (>10%),2025-05-15,230,79,161,77,84,2,67
+Regra estática (>10%),2025-05-16,230,74,161,71,90,3,66
+Regra estática (>10%),2025-05-17,230,91,161,85,76,6,63
+Regra estática (>10%),2025-05-18,230,94,161,89,72,5,64
+Regra estática (>10%),2025-05-19,230,84,161,82,79,2,67
+Regra estática (>10%),2025-05-20,230,80,161,78,83,2,67
+Regra estática (>10%),2025-05-21,230,73,161,72,89,1,68
+Regra estática (>10%),2025-05-22,230,74,161,70,91,4,65
+Regra estática (>10%),2025-05-23,230,88,161,87,74,1,68
+Regra estática (>10%),2025-05-24,230,83,161,81,80,2,67
+Regra estática (>10%),2025-05-25,230,88,161,84,77,4,65
+Regra estática (>10%),2025-05-26,230,83,161,78,83,5,64
+Regra estática (>10%),2025-05-27,230,73,161,70,91,3,66
+Regra estática (>10%),2025-05-28,230,75,161,74,87,1,68
+Regra estática (>10%),2025-05-29,230,72,161,70,91,2,67
+Regra estática (>10%),2025-05-30,230,85,161,83,78,2,67
+Regra estática (>10%),2025-05-31,230,96,161,92,69,4,65
+Regra estática (>10%),2025-06-01,230,88,161,84,77,4,65
+Regra estática (>10%),2025-06-02,230,73,161,69,92,4,65
+Regra estática (>10%),2025-06-03,230,72,161,71,90,1,68
+Regra estática (>10%),2025-06-04,230,79,161,77,84,2,67
+Regra estática (>10%),2025-06-05,230,83,161,80,81,3,66
+Regra estática (>10%),2025-06-06,230,92,161,91,70,1,68
+Regra estática (>10%),2025-06-07,230,96,161,93,68,3,66
+Regra estática (>10%),2025-06-08,230,94,161,90,71,4,65
+Regra estática (>10%),2025-06-09,230,80,161,77,84,3,66
+Regra estática (>10%),2025-06-10,230,72,161,71,90,1,68
+Regra estática (>10%),2025-06-11,230,82,161,74,87,8,61
+Regra estática (>10%),2025-06-12,230,85,161,84,77,1,68
+Regra estática (>10%),2025-06-13,230,83,161,79,82,4,65
+Regra estática (>10%),2025-06-14,230,79,161,75,86,4,65
+Regra estática (>10%),2025-06-15,230,82,161,79,82,3,66
+Regra estática (>10%),2025-06-16,230,73,161,73,88,0,69
+Regra estática (>10%),2025-06-17,230,77,161,73,88,4,65
+Regra estática (>10%),2025-06-18,230,71,161,67,94,4,65
+Regra estática (>10%),2025-06-19,230,77,161,77,84,0,69
+Regra estática (>10%),2025-06-20,230,77,161,76,85,1,68
+Regra estática (>10%),2025-06-21,230,80,161,78,83,2,67
+Regra estática (>10%),2025-06-22,230,87,161,85,76,2,67
+Regra estática (>10%),2025-06-23,230,82,161,79,82,3,66
+Regra estática (>10%),2025-06-24,230,79,161,77,84,2,67
+Regra estática (>10%),2025-06-25,230,72,161,70,91,2,67
+Regra estática (>10%),2025-06-26,230,79,161,78,83,1,68
+Regra estática (>10%),2025-06-27,230,89,161,88,73,1,68
+Regra estática (>10%),2025-06-28,230,83,161,75,86,8,61
+Regra estática (>10%),2025-06-29,230,87,161,81,80,6,63
+Regra estática (>10%),2025-06-30,230,83,161,79,82,4,65
+Regra estática (>10%),2025-07-01,230,83,161,79,82,4,65
+Regra estática (>10%),2025-07-02,230,82,161,80,81,2,67
+Regra estática (>10%),2025-07-03,230,77,161,76,85,1,68
+Regra estática (>10%),2025-07-04,230,86,161,84,77,2,67
+Regra estática (>10%),2025-07-05,230,91,161,87,74,4,65
+Regra estática (>10%),2025-07-06,230,81,161,74,87,7,62
+Regra estática (>10%),2025-07-07,230,85,161,80,81,5,64
+Regra estática (>10%),2025-07-08,230,79,161,79,82,0,69
+Regra estática (>10%),2025-07-09,230,73,161,70,91,3,66
+Regra estática (>10%),2025-07-10,230,81,161,79,82,2,67
+Regra estática (>10%),2025-07-11,230,80,161,77,84,3,66
+Regra estática (>10%),2025-07-12,230,96,161,91,70,5,64
+Regra estática (>10%),2025-07-13,230,94,161,91,70,3,66
+Regra estática (>10%),2025-07-14,230,84,161,83,78,1,68
+Regra estática (>10%),2025-07-15,230,85,161,81,80,4,65
+Regra estática (>10%),2025-07-16,230,79,161,77,84,2,67
+Regra estática (>10%),2025-07-17,230,72,161,70,91,2,67
+Regra estática (>10%),2025-07-18,230,88,161,82,79,6,63
+Regra estática (>10%),2025-07-19,230,91,161,88,73,3,66
+Regra estática (>10%),2025-07-20,230,93,161,85,76,8,61
+Regra estática (>10%),2025-07-21,230,87,161,84,77,3,66
+Regra estática (>10%),2025-07-22,230,80,161,77,84,3,66
+Regra estática (>10%),2025-07-23,230,78,161,72,89,6,63
+Regra estática (>10%),2025-07-24,230,76,161,75,86,1,68
+Regra estática (>10%),2025-07-25,230,87,161,86,75,1,68
+Regra estática (>10%),2025-07-26,230,90,161,86,75,4,65
+Regra estática (>10%),2025-07-27,230,90,161,86,75,4,65
+Regra estática (>10%),2025-07-28,230,71,161,67,94,4,65
+Regra estática (>10%),2025-07-29,230,70,161,69,92,1,68
+Regra estática (>10%),2025-07-30,230,73,161,71,90,2,67
+Regra estática (>10%),2025-07-31,230,76,161,75,86,1,68
+Regra estática (>10%),2025-08-01,230,89,161,85,76,4,65
+Regra estática (>10%),2025-08-02,230,86,161,78,83,8,61
+Regra estática (>10%),2025-08-03,230,85,161,79,82,6,63
+Regra estática (>10%),2025-08-04,230,78,161,74,87,4,65
+Regra estática (>10%),2025-08-05,230,81,161,76,85,5,64
+Regra estática (>10%),2025-08-06,230,87,161,83,78,4,65
+Regra estática (>10%),2025-08-07,230,88,161,85,76,3,66
+Regra estática (>10%),2025-08-08,230,81,161,77,84,4,65
+Regra estática (>10%),2025-08-09,230,99,161,96,65,3,66
+Regra estática (>10%),2025-08-10,230,90,161,86,75,4,65
+Regra estática (>10%),2025-08-11,230,79,161,77,84,2,67
+Regra estática (>10%),2025-08-12,230,69,161,69,92,0,69
+Regra estática (>10%),2025-08-13,230,85,161,81,80,4,65
+Regra estática (>10%),2025-08-14,230,80,161,78,83,2,67
+Regra estática (>10%),2025-08-15,230,78,161,75,86,3,66
+Regra estática (>10%),2025-08-16,230,84,161,83,78,1,68
+Regra estática (>10%),2025-08-17,230,86,161,83,78,3,66
+Regra estática (>10%),2025-08-18,230,71,161,68,93,3,66
+Regra estática (>10%),2025-08-19,230,82,161,78,83,4,65
+Regra estática (>10%),2025-08-20,230,68,161,66,95,2,67
+Regra estática (>10%),2025-08-21,230,79,161,77,84,2,67
+Regra estática (>10%),2025-08-22,230,75,161,73,88,2,67
+Regra estática (>10%),2025-08-23,230,88,161,81,80,7,62
+Regra estática (>10%),2025-08-24,230,90,161,84,77,6,63
+Regra estática (>10%),2025-08-25,230,74,161,72,89,2,67
+Regra estática (>10%),2025-08-26,230,77,161,74,87,3,66
+Regra estática (>10%),2025-08-27,230,77,161,73,88,4,65
+Regra estática (>10%),2025-08-28,230,78,161,77,84,1,68
+Regra estática (>10%),2025-08-29,230,77,161,74,87,3,66
+Regra estática (>10%),2025-08-30,230,97,161,92,69,5,64
+Regra estática (>10%),2025-08-31,230,81,161,81,80,0,69
+Regra estática (>10%),2025-09-01,230,72,161,70,91,2,67
+Regra estática (>10%),2025-09-02,230,74,161,73,88,1,68
+Regra estática (>10%),2025-09-03,230,69,161,66,95,3,66
+Regra estática (>10%),2025-09-04,230,74,161,73,88,1,68
+Regra estática (>10%),2025-09-05,230,87,161,84,77,3,66
+Regra estática (>10%),2025-09-06,230,96,161,89,72,7,62
+Regra estática (>10%),2025-09-07,230,85,161,83,78,2,67
+Regra estática (>10%),2025-09-08,230,74,161,72,89,2,67
+Regra estática (>10%),2025-09-09,230,73,161,73,88,0,69
+Regra estática (>10%),2025-09-10,230,70,161,67,94,3,66
+Regra estática (>10%),2025-09-11,230,84,161,83,78,1,68
+Regra estática (>10%),2025-09-12,230,97,161,94,67,3,66
+Regra estática (>10%),2025-09-13,230,90,161,88,73,2,67
+Regra estática (>10%),2025-09-14,230,89,161,83,78,6,63
+Regra estática (>10%),2025-09-15,230,80,161,78,83,2,67
+Regra estática (>10%),2025-09-16,230,76,161,73,88,3,66
+Regra estática (>10%),2025-09-17,230,71,161,68,93,3,66
+Regra estática (>10%),2025-09-18,230,78,161,75,86,3,66
+Regra estática (>10%),2025-09-19,230,83,161,79,82,4,65
+Regra estática (>10%),2025-09-20,230,101,161,98,63,3,66
+Regra estática (>10%),2025-09-21,230,92,161,84,77,8,61
+Regra estática (>10%),2025-09-22,230,87,161,86,75,1,68
+Regra estática (>10%),2025-09-23,230,73,161,70,91,3,66
+Regra estática (>10%),2025-09-24,230,75,161,70,91,5,64
+Regra estática (>10%),2025-09-25,230,73,161,72,89,1,68
+Regra estática (>10%),2025-09-26,230,76,161,70,91,6,63
+Regra estática (>10%),2025-09-27,230,83,161,79,82,4,65
+Regra estática (>10%),2025-09-28,230,87,161,80,81,7,62
+Regra estática (>10%),2025-09-29,230,76,161,74,87,2,67
+Regra estática (>10%),2025-09-30,230,75,161,71,90,4,65
+Regra estática (>10%),2025-10-01,230,79,161,76,85,3,66
+Regra estática (>10%),2025-10-02,230,77,161,75,86,2,67
+Regra estática (>10%),2025-10-03,230,86,161,82,79,4,65
+Regra estática (>10%),2025-10-04,230,84,161,79,82,5,64
+Regra estática (>10%),2025-10-05,230,85,161,82,79,3,66
+Regra estática (>10%),2025-10-06,230,80,161,77,84,3,66
+Regra estática (>10%),2025-10-07,230,77,161,74,87,3,66
+Regra estática (>10%),2025-10-08,230,76,161,75,86,1,68
+Regra estática (>10%),2025-10-09,230,74,161,71,90,3,66
+Regra estática (>10%),2025-10-10,230,100,161,96,65,4,65
+Regra estática (>10%),2025-10-11,230,91,161,84,77,7,62
+Regra estática (>10%),2025-10-12,230,95,161,91,70,4,65
+Regra estática (>10%),2025-10-13,230,77,161,76,85,1,68
+Regra estática (>10%),2025-10-14,230,78,161,74,87,4,65
+Regra estática (>10%),2025-10-15,230,72,161,70,91,2,67
+Regra estática (>10%),2025-10-16,230,74,161,72,89,2,67
+Regra estática (>10%),2025-10-17,230,73,161,73,88,0,69
+Regra estática (>10%),2025-10-18,230,77,161,74,87,3,66
+Regra estática (>10%),2025-10-19,230,91,161,89,72,2,67
+Regra estática (>10%),2025-10-20,230,83,161,81,80,2,67
+Regra estática (>10%),2025-10-21,230,79,161,75,86,4,65
+Regra estática (>10%),2025-10-22,230,73,161,70,91,3,66
+Regra estática (>10%),2025-10-23,230,80,161,80,81,0,69
+Regra estática (>10%),2025-10-24,230,90,161,82,79,8,61
+Regra estática (>10%),2025-10-25,230,87,161,85,76,2,67
+Regra estática (>10%),2025-10-26,230,90,161,87,74,3,66
+Regra estática (>10%),2025-10-27,230,74,161,73,88,1,68
+Regra estática (>10%),2025-10-28,230,71,161,68,93,3,66
+Regra estática (>10%),2025-10-29,230,70,161,69,92,1,68
+Regra estática (>10%),2025-10-30,230,75,161,75,86,0,69
+Regra estática (>10%),2025-10-31,230,85,161,79,82,6,63
+Regra estática (>10%),2025-11-01,230,84,161,81,80,3,66
+Regra estática (>10%),2025-11-02,230,82,161,80,81,2,67
+Regra estática (>10%),2025-11-03,230,77,161,77,84,0,69
+Regra estática (>10%),2025-11-04,230,73,161,70,91,3,66
+Regra estática (>10%),2025-11-05,230,65,161,63,98,2,67
+Regra estática (>10%),2025-11-06,230,68,161,65,96,3,66
+Regra estática (>10%),2025-11-07,230,80,161,78,83,2,67
+Regra estática (>10%),2025-11-08,230,88,161,85,76,3,66
+Regra estática (>10%),2025-11-09,230,85,161,81,80,4,65
+Regra estática (>10%),2025-11-10,230,82,161,79,82,3,66
+Regra estática (>10%),2025-11-11,230,72,161,68,93,4,65
+Regra estática (>10%),2025-11-12,230,82,161,78,83,4,65
+Regra estática (>10%),2025-11-13,230,79,161,76,85,3,66
+Regra estática (>10%),2025-11-14,230,99,161,94,67,5,64
+Regra estática (>10%),2025-11-15,230,89,161,85,76,4,65
+Regra estática (>10%),2025-11-16,230,88,161,86,75,2,67
+Regra estática (>10%),2025-11-17,230,72,161,71,90,1,68
+Regra estática (>10%),2025-11-18,230,77,161,73,88,4,65
+Regra estática (>10%),2025-11-19,230,80,161,74,87,6,63
+Regra estática (>10%),2025-11-20,230,82,161,80,81,2,67
+Regra estática (>10%),2025-11-21,230,84,161,80,81,4,65
+Regra estática (>10%),2025-11-22,230,80,161,76,85,4,65
+Regra estática (>10%),2025-11-23,230,92,161,89,72,3,66
+Regra estática (>10%),2025-11-24,230,68,161,67,94,1,68
+Regra estática (>10%),2025-11-25,230,66,161,64,97,2,67
+Regra estática (>10%),2025-11-26,230,69,161,67,94,2,67
+Regra estática (>10%),2025-11-27,230,83,161,79,82,4,65
+Regra estática (>10%),2025-11-28,230,83,161,80,81,3,66
+Regra estática (>10%),2025-11-29,230,98,161,93,68,5,64
+Regra estática (>10%),2025-11-30,230,84,161,82,79,2,67
+Regra estática (>10%),2025-12-01,230,79,161,78,83,1,68
+Regra estática (>10%),2025-12-02,230,69,161,67,94,2,67
+Regra estática (>10%),2025-12-03,230,83,161,82,79,1,68
+Regra estática (>10%),2025-12-04,230,80,161,79,82,1,68
+Regra estática (>10%),2025-12-05,230,86,161,83,78,3,66
+Regra estática (>10%),2025-12-06,230,82,161,78,83,4,65
+Regra estática (>10%),2025-12-07,230,91,161,86,75,5,64
+Regra estática (>10%),2025-12-08,230,90,161,89,72,1,68
+Regra estática (>10%),2025-12-09,230,78,161,76,85,2,67
+Regra estática (>10%),2025-12-10,230,77,161,74,87,3,66
+Regra estática (>10%),2025-12-11,230,75,161,74,87,1,68
+Regra estática (>10%),2025-12-12,230,89,161,86,75,3,66
+Regra estática (>10%),2025-12-13,230,99,161,96,65,3,66
+Regra estática (>10%),2025-12-14,230,93,161,86,75,7,62
+Regra estática (>10%),2025-12-15,230,76,161,72,89,4,65
+Regra estática (>10%),2025-12-16,230,77,161,76,85,1,68
+Regra estática (>10%),2025-12-17,230,80,161,79,82,1,68
+Regra estática (>10%),2025-12-18,230,81,161,80,81,1,68
+Regra estática (>10%),2025-12-19,230,92,161,89,72,3,66
+Regra estática (>10%),2025-12-20,230,105,161,100,61,5,64
+Regra estática (>10%),2025-12-21,230,94,161,90,71,4,65
+Regra estática (>10%),2025-12-22,230,87,161,85,76,2,67
+Regra estática (>10%),2025-12-23,230,84,161,81,80,3,66
+Regra estática (>10%),2025-12-24,230,81,161,78,83,3,66
+Regra estática (>10%),2025-12-25,230,80,161,76,85,4,65
+Regra estática (>10%),2025-12-26,230,75,161,73,88,2,67
+Regra estática (>10%),2025-12-27,230,70,161,67,94,3,66
+Regra estática (>10%),2025-12-28,230,87,161,84,77,3,66
+Regra estática (>10%),2025-12-29,230,84,161,80,81,4,65
+Regra estática (>10%),2025-12-30,230,71,161,67,94,4,65
+Regra estática (>10%),2025-12-31,230,79,161,78,83,1,68
