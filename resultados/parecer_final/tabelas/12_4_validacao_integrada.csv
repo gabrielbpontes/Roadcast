@@ -1,0 +1,13 @@
+secao,componente,quantidade_esperada,quantidade_validada,validado
+12.1,Resultados inferenciais originais,12,12,True
+12.1,Registros bootstrap originais,4000,4000,True
+12.1,Novos contrastes envolvendo S,6,6,True
+12.2,Perfis históricos semanais,1610,1610,True
+12.2,Probabilidades de validação,84180,84180,True
+12.2,Probabilidades de teste,83950,83950,True
+12.2,Avaliações intrarrodovia de W,428,428,True
+12.3,Unidades rodoviárias elegíveis,214,214,True
+12.3,Estimativas bootstrap,70000,70000,True
+12.3,Estimativas jackknife,1498,1498,True
+12.3,Intervalos de confiança,21,21,True
+12.3,Contrastes com concordância inferencial,7,7,True
