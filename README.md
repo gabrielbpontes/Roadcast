@@ -32,6 +32,7 @@ Fonte: [Dados Abertos da PRF](https://www.gov.br/prf/pt-br/acesso-a-informacao/d
 - H: frequência dos 30 dias anteriores.
 - L: Laplace, (dias positivos + 1)/32.
 - S: suavização inspirada em Bayes Empírico, (dias positivos + 60 × F)/90; k selecionado na validação.
+- W: frequência por UF × BR e dia da semana, estimada no treino (análise pós-hoc).
 - RL: regressão logística; XGB: XGBoost.
 
 ### Resultados registrados no teste de 2025
@@ -41,6 +42,7 @@ Fonte: [Dados Abertos da PRF](https://www.gov.br/prf/pt-br/acesso-a-informacao/d
 | F | 0,8832 | 0,5000 | 0,127602 |
 | H | 0,8789 | 0,4871 | 0,129231 |
 | S | 0,8846 | 0,4871 | 0,126654 |
+| W (pós-hoc) | 0,8841 | 0,5466 | 0,127166 |
 | RL | 0,8812 | 0,5259 | 0,128108 |
 | XGB | 0,8833 | 0,5225 | 0,126999 |
 
@@ -63,47 +65,26 @@ Seções 11.1–11.9:
 
 ## Estrutura
 
-```text
-Roadcast/
-├── data/                     # CSVs locais, não versionados
-├── notebooks/roadcast_pipeline.ipynb
-├── resultados/
-│   ├── tabelas/              # CSVs e texto das saídas persistidas
-│   ├── figuras_notebook/
-│   ├── figuras_monografia/
-│   └── manifesto.csv
-├── scripts/checksums.py
-├── docs/REPRODUTIBILIDADE.md
-├── MODEL_CARD.md
-├── CHECKSUMS.txt              # hashes de referência dos nove CSVs
-├── requirements.txt
-├── .gitignore
-└── LICENSE
-```
+- `data/`: nove CSVs anuais da PRF.
+- `notebooks/roadcast_pipeline.ipynb`: fluxo científico.
+- `resultados/`: tabelas e figuras de referência.
+- `docs/`: protocolo de reprodução e model card.
+- `requirements.txt`: dependências.
 
 ## Reprodução
 
-Python 3.11.2 (metadados do notebook). Na raiz do projeto:
+Use Python 3.11.2. Na raiz do projeto, crie um ambiente virtual e instale:
 
 ```bash
-python -m venv .venv
-# Linux/macOS: source .venv/bin/activate
-# Windows PowerShell: .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
 
-Baixe os nove CSVs agrupados por ocorrência e coloque em `data/datatran2017.csv` até `data/datatran2025.csv`. O notebook espera separador `;` e codificação cp1252. A primeira etapa gera `data/acidentes_prf_2017_2025.csv`.
+Coloque os nove arquivos `datatran2017.csv` a `datatran2025.csv` em `data/` (separador `;`, cp1252). A primeira célula consolida os dados. Abra o notebook em Jupyter ou VS Code/Cursor, selecione o kernel e execute Run All. A última seção exporta os resultados finais. Consulte `docs/REPRODUTIBILIDADE.md`.
 
-```bash
-python scripts/checksums.py verificar
-```
-
-Abra o notebook em um editor Jupyter com o kernel do ambiente virtual, reinicie o kernel e execute todas as células em ordem. Para execução automatizada, consulte [o protocolo de reprodução](docs/REPRODUTIBILIDADE.md).
-
-**Estado:** execução integral em ambiente virtual isolado (Windows, Python 3.11.2) concluída em 04/12/2026, com equivalência das métricas exibidas e das 30 figuras RGB. Consulte o [relatório de reprodutibilidade](docs/RELATORIO_REPRODUTIBILIDADE.md). Os resultados exportados continuam sendo snapshots da execução original. Reprodução independente e multiplataforma não realizadas.
+A versão refatorada foi verificada estaticamente, mas ainda não foi executada integralmente. As tabelas e imagens distribuídas são referências da execução anterior. A referência W é pós-hoc; intervalos básicos são a análise principal, com percentílico e BCa como sensibilidade.
 
 ## Limitações e uso responsável
 
 O alvo é registro de sinistro, não risco por veículo ou quilômetro. A granularidade UF × BR não localiza pontos críticos. Ausência de registro não prova ausência de ocorrência; há possíveis vieses de cobertura e fiscalização. O universo fixado em 2017 limita extrapolação. Não utilizar isoladamente para alocação de recursos, fiscalização ou decisões de segurança viária. A importância preditiva não implica causalidade.
 
-Consulte [MODEL_CARD.md](MODEL_CARD.md) para detalhes e `LICENSE` para a licença do código. Os dados são provenientes da PRF e sujeitos às condições da fonte.
+Consulte [MODEL_CARD.md](docs/MODEL_CARD.md) para detalhes e `LICENSE` para a licença do código. Os dados são provenientes da PRF e sujeitos às condições da fonte.

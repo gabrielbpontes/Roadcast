@@ -1,6 +1,0 @@
-painel,elemento,comparacoes,comparacoes_validadas,maior_diferenca_absoluta,validado
-A,Verdadeiros positivos,8,8,0,True
-A,Falsos positivos,8,8,1.4210854715202004e-14,True
-A,Posição inicial dos FP,8,8,0,True
-A,Total de alertas,8,8,2.8421709430404007e-14,True
-B,Falsos negativos,8,8,0,True

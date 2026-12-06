@@ -17,3 +17,5 @@ matplotlib==3.10.0
 
 # Ambiente Jupyter
 ipykernel==6.25.0
+
+scipy==1.17.1

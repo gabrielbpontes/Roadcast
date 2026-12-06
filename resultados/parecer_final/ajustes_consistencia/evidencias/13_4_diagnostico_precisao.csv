@@ -1,9 +1,0 @@
-conjunto,representacao,dtype,log_loss,diferenca_secao_122,diferenca_secao_134,maior_diferenca_probabilidades,reproduz_secao_122,reproduz_secao_134
-validacao,Original,float32,0.3953523753953298,0,1.3860346204097596e-10,0,True,False
-validacao,Float32,float32,0.3953523753953298,0,1.3860346204097596e-10,0,True,False
-validacao,Float64,float64,0.39535237553393326,1.3860346204097596e-10,0,0,False,True
-validacao,Calibração 13.4,float64,0.39535237553393326,1.3860346204097596e-10,0,0,False,True
-teste,Original,float32,0.3952525625536043,0,2.7453261886023483e-11,0,True,False
-teste,Float32,float32,0.3952525625536043,0,2.7453261886023483e-11,0,True,False
-teste,Float64,float64,0.39525256258105756,2.7453261886023483e-11,0,0,False,True
-teste,Calibração 13.4,float64,0.39525256258105756,2.7453261886023483e-11,0,0,False,True

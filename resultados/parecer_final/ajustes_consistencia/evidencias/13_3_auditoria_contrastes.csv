@@ -1,5 +1,0 @@
-modelo,referencia,delta_vp_original,delta_fp_original,delta_fn_original,delta_vn_original,delta_alertas_original,delta_vp_reconstruido,delta_fp_reconstruido,delta_fn_reconstruido,delta_vn_reconstruido,delta_alertas_reconstruido,_merge
-Regressão Logística,Frequência histórica fixa,281,1722,-281,-1722,2003,281,1722,-281,-1722,2003,both
-Regressão Logística,Histórico 30 dias,-4,-930,4,930,-934,-4,-930,4,930,-934,both
-XGBoost,Frequência histórica fixa,179,1272,-179,-1272,1451,179,1272,-179,-1272,1451,both
-XGBoost,Histórico 30 dias,-106,-1380,106,1380,-1486,-106,-1380,106,1380,-1486,both
